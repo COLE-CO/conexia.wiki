@@ -3,4 +3,4 @@
 ## Project description
 
 ## Main documentation
-- Deliverable for Sprint 0
+* [Deliverable for Sprint 0](url)
