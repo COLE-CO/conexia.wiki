@@ -1,0 +1,136 @@
+# Definición del Producto
+
+---
+
+## 1. Generalidades del Proyecto
+
+### 1.1 Descripción del Problema y su Solución Software
+Breve descripción del problema que se intenta resolver, acorde a los retos planteados durante la clase, y un resumen del software que se considera como solución a la necesidad detectada.
+
+### 1.2 Personas y Roles del Proyecto
+Tabla que lista los integrantes del equipo, incluyendo:
+- Nombre
+- Correo institucional
+- Foto
+- Rol dentro del proyecto
+
+### 1.3 Público Objetivo y Contexto
+Descripción del tipo de personas que van a interactuar con el sistema que se va a desarrollar.
+
+Incluir:
+- Características del público objetivo
+- Sistemas de software y hardware con los que interactuará el sistema
+
+**Recomendación:** Elaborar un diagrama de contexto.
+
+### 1.4 Descripción del Proceso de Interacción
+Descripción del sistema a través de un diagrama de flujo que demuestre cómo **cada tipo de usuario** interactúa con el sistema.
+
+### 1.5 Glosario de Términos
+Identificación y definición de los conceptos, términos o expresiones particulares del dominio del problema.
+
+---
+
+## 2. Determinación de Necesidades
+
+### 2.1 Requisitos Funcionales
+Utilizar técnicas para la **Elicitación de Requerimientos** con el fin de determinar los principales requisitos funcionales del sistema.
+
+Se debe documentar todo el proceso, incluyendo:
+- Técnicas utilizadas
+- Participantes
+- Fecha de realización
+- Evidencias del proceso
+
+### 2.2 Análisis de la Competencia
+Identificación de al menos **tres (3) aplicaciones** que tengan funcionalidades similares a las que se planea implementar en el proyecto.
+
+Para cada aplicación se debe indicar:
+- Empresa que la ofrece
+- Costo
+- Breve descripción
+- Factor diferenciador frente a la solución propuesta
+
+---
+
+## 3. User Story Mapping y Backlog del Producto
+
+### 3.1 Story Mapping
+Realización del **User Story Mapping** del sistema a desarrollar.
+
+Puede realizarse utilizando herramientas externas como **Canva** o **Miro**.
+
+### 3.2 Backlog del Producto
+Diligenciamiento del **Backlog del Producto** en la plataforma de gestión de proyectos.
+
+Condiciones:
+- Mínimo **20 historias de usuario**
+- Agrupadas en al menos **3 épicas**
+- Incluir enlace al backlog en la Wiki del proyecto
+
+### 3.3 Sprint 1 Planning
+Detalle de las historias de usuario asignadas para el **Sprint 1**.
+
+Cada historia debe incluir:
+- Lista de tareas
+- Criterios de aceptación
+- Estimación de esfuerzo
+- Responsable
+
+---
+
+## 4. Diseño de la Arquitectura
+
+### 4.1 Alcance
+Definición del alcance que tendrá el **MVP** a desarrollar con respecto a la solución completa planteada.
+
+### 4.2 Dimensiones del Sistema y Requisitos No Funcionales
+Descripción de:
+- Tiempos de respuesta esperados
+- Cantidad de usuarios
+- Peticiones por segundo
+- Otras métricas relevantes del sistema
+
+Incluir requisitos no funcionales como:
+- Seguridad
+- Accesibilidad
+- Usabilidad
+- Escalabilidad
+
+### 4.3 Modelado del Dominio
+Enumeración y descripción de las principales entidades que componen el dominio del negocio y la solución propuesta.
+
+Incluir al menos un diagrama, por ejemplo:
+- Diagrama de clases
+- Diagrama entidad–relación
+- Diagrama de contexto acotado
+
+### 4.4 Descripción de los Componentes
+Enumeración y descripción de los componentes y subsistemas de la arquitectura del proyecto.
+
+Para cada componente:
+- Función dentro del sistema
+- Tecnologías a utilizar
+
+Un componente es una parte modular del sistema que interactúa con otros componentes a través de interfaces.
+
+### 4.5 Diagrama de Componentes del Sistema
+Diagrama que muestre la solución arquitectónica propuesta.
+
+Justificación del diseño de acuerdo con:
+- Tipo de aplicación
+- Requisitos no funcionales prioritarios
+
+---
+
+## 5. Diseño de Interfaces
+
+### 5.1 Prototipo
+Presentación de un **prototipo dinámico** (mockup interactivo) que permita realizar las primeras pruebas de aceptación por parte del usuario.
+
+### 5.2 Prueba de Prototipo
+Inclusión de una sección con **casos de prueba iniciales** para la aplicación.
+
+Indicar si el usuario ha aceptado:
+- El diseño
+- El desarrollo propuesto
