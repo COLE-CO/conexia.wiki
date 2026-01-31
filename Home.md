@@ -3,4 +3,4 @@
 ## Project description
 
 ## Main documentation
-* [Deliverable for Sprint 0](url)
+* [Deliverable for Sprint 0]('https://github.com/COLE-CO/Project/wiki/Sprint-0')
