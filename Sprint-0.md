@@ -8,11 +8,14 @@
 Breve descripción del problema que se intenta resolver, acorde a los retos planteados durante la clase, y un resumen del software que se considera como solución a la necesidad detectada.
 
 ### 1.2 Personas y Roles del Proyecto
-Tabla que lista los integrantes del equipo, incluyendo:
-- Nombre
-- Correo institucional
-- Foto
-- Rol dentro del proyecto
+
+| Nombre                         | Correo institucional        | Foto      | Rol dentro del proyecto                     |
+|--------------------------------|-----------------------------|-----------|---------------------------------------------|
+| Santiago Ramírez Ramírez       | sramirez3@eafit.edu.co    | Pendiente | Pendiente      |
+| Samuel Herrera Hoyos           | sherrerah3@eafit.edu.co    | Pendiente | Pendiente                       |
+| Mateo Villada Higuita          | mvilladah@eafit.edu.co    | Pendiente |    Pendiente                     |
+| Juan Carlos Fernández Vanoy    | jcfernandv@eafit.edu.co    | Pendiente |   Pendiente                  |
+
 
 ### 1.3 Público Objetivo y Contexto
 Descripción del tipo de personas que van a interactuar con el sistema que se va a desarrollar.
