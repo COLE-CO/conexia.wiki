@@ -5,7 +5,10 @@
 ## 1. Generalidades del Proyecto
 
 ### 1.1 Descripción del Problema y su Solución Software
-Breve descripción del problema que se intenta resolver, acorde a los retos planteados durante la clase, y un resumen del software que se considera como solución a la necesidad detectada.
+El buffet cuenta con un área denominada **Family Office**, responsable de la gestión de procesos administrativos, contables y de tesorería. Actualmente, gran parte de estas actividades se ejecutan mediante herramientas manuales, principalmente hojas de cálculo y correos electrónicos.
+
+La ausencia de un sistema centralizado dificulta el seguimiento de obligaciones, la organización de tareas y la reutilización eficiente de la información financiera, generando reprocesos, dependencia del trabajo manual y riesgo de errores u omisiones.
+
 
 ### 1.2 Personas y Roles del Proyecto
 
@@ -18,13 +21,29 @@ Breve descripción del problema que se intenta resolver, acorde a los retos plan
 
 
 ### 1.3 Público Objetivo y Contexto
-Descripción del tipo de personas que van a interactuar con el sistema que se va a desarrollar.
+- Contadores  
+- Personal administrativo  
+- Administradores del sistema 
 
-Incluir:
-- Características del público objetivo
-- Sistemas de software y hardware con los que interactuará el sistema
+### Características del público objetivo
 
-**Recomendación:** Elaborar un diagrama de contexto.
+- Profesionales del área administrativa, contable y financiera.
+- Uso frecuente de hojas de cálculo y documentos financieros.
+- Requieren acceso rápido y organizado a la información.
+- Necesitan seguimiento de tareas, recordatorios y control de vencimientos.
+- Buscan optimizar el tiempo y reducir errores operativos.- Sistemas de software y hardware con los que interactuará el sistema
+### Sistemas de software y hardware involucrados
+
+**Software:**
+- Base de datos centralizada
+- Archivos Excel para carga de información financiera
+
+**Hardware:**
+- Computadores de escritorio o portátiles
+- Dispositivos móviles 
+- Servidor en la nube o infraestructura local
+
+Elaborar un diagrama de contexto(Viernes).
 
 ### 1.4 Descripción del Proceso de Interacción
 Descripción del sistema a través de un diagrama de flujo que demuestre cómo **cada tipo de usuario** interactúa con el sistema.
