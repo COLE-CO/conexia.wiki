@@ -113,7 +113,23 @@ Cada historia debe incluir:
 ## 4. Diseño de la Arquitectura
 
 ### 4.1 Alcance
-Definición del alcance que tendrá el **MVP** a desarrollar con respecto a la solución completa planteada.
+El presente proyecto tiene como objetivo el desarrollo de una plataforma web de gestión administrativa, contable y de tesorería orientada al área de Family Office de un buffet de abogados, con el fin de centralizar y optimizar procesos operativos que actualmente se realizan de forma manual.
+
+El alcance del sistema, en su primera versión (MVP), se enfoca en la organización, seguimiento y control de tareas administrativas, obligaciones recurrentes, vencimientos legales y pagos, permitiendo reducir reprocesos, mejorar la trazabilidad de la información y disminuir el riesgo de errores u omisiones.
+
+La plataforma permitirá:
+
+- Registrar y gestionar tareas administrativas y operativas.
+- Asignar fechas de vencimiento y realizar seguimiento del estado de las tareas.
+- Configurar tareas y obligaciones recurrentes.
+- Gestionar obligaciones legales y administrativas con alertas y recordatorios automáticos.
+- Registrar y hacer seguimiento a pagos y facturas por pagar.
+- Centralizar información financiera básica para su reutilización en análisis y procesos internos.
+- Visualizar de forma consolidada las tareas, obligaciones y pagos pendientes.
+
+El sistema contará con diferentes roles de usuario, permitiendo que los usuarios autorizados registren, consulten y actualicen la información de acuerdo con sus responsabilidades operativas.
+
+El desarrollo del sistema se realizará bajo una arquitectura basada en microservicios, iniciando con una implementación funcional que permita su evolución futura, integración con otros sistemas y ampliación de capacidades conforme a nuevas necesidades del negocio.
 
 ### 4.2 Dimensiones del Sistema y Requisitos No Funcionales
 Descripción de:
