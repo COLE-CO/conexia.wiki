@@ -130,48 +130,49 @@ El sistema contará con diferentes roles de usuario, permitiendo que los usuario
 El desarrollo del sistema se realizará bajo una arquitectura basada en microservicios, iniciando con una implementación funcional que permita su evolución futura, integración con otros sistemas y ampliación de capacidades conforme a nuevas necesidades del negocio.
 
 ### 4.2 Dimensiones del Sistema y Requisitos No Funcionales
-**Dimensiones del Sistema**
+#### Dimensiones del Sistema
+
 El sistema está diseñado para soportar inicialmente una carga operativa moderada, acorde al tamaño del área de Family Office.
 
-Usuarios
+**Usuarios**
 - Uso inicial por un administrador y entre 1 y 5 usuarios operativos.
 - Posibilidad de crecimiento moderado en número de usuarios en el futuro.
 
-Carga del Sistema
+**Carga del Sistema**
 - Registro y consulta frecuente de tareas, obligaciones y pagos.
 - Generación de recordatorios diarios por vencimientos.
 - Carga ocasional de información financiera básica para consulta y reutilización.
 
-Tiempos de Respuesta Esperados
+**Tiempos de Respuesta Esperados**
 - Operaciones de registro y actualización de información: respuesta inmediata o inferior a 2 segundos.
 - Consultas y visualización de listados y tableros: inferior a 5 segundos.
 - Generación de alertas y recordatorios: en tiempo real o mediante procesos programados.
 
-**Requisitos No Funcionales**
+#### Requisitos No Funcionales
 
-Usabilidad
+**Usabilidad**
 - La plataforma debe ser intuitiva y de fácil uso.
 - No debe requerir capacitaciones complejas para los usuarios finales.
 - Las funcionalidades principales deben ser accesibles desde un tablero central.
 
-Seguridad
+**Seguridad**
 - El sistema debe contar con autenticación de usuarios.
 - Los accesos deben estar controlados por roles.
 - La información almacenada debe estar protegida frente a accesos no autorizados.
 
-Disponibilidad
+**Disponibilidad**
 - El sistema debe estar disponible durante el horario laboral.
 - Se deben minimizar interrupciones del servicio.
 
-Rendimiento
+**Rendimiento**
 - El sistema debe responder de manera eficiente ante las operaciones diarias del usuario.
 - Debe soportar múltiples consultas concurrentes sin degradación perceptible.
 
-Escalabilidad
+**Escalabilidad**
 - La arquitectura debe permitir la incorporación de nuevas funcionalidades y servicios en el futuro.
 - El sistema debe poder escalar en número de usuarios y volumen de información sin afectar su estabilidad.
 
-Mantenibilidad
+**Mantenibilidad**
 - El diseño debe facilitar el mantenimiento y la evolución del sistema.
 - La separación de responsabilidades entre componentes debe permitir cambios controlados y aislados.
 
