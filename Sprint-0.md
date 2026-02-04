@@ -87,9 +87,7 @@ Para cada aplicación se debe indicar:
 ## 3. User Story Mapping y Backlog del Producto
 
 ### 3.1 Story Mapping
-Realización del **User Story Mapping** del sistema a desarrollar.
-
-Puede realizarse utilizando herramientas externas como **Canva** o **Miro**.
+[User story mapping](https://miro.com/welcomeonboard/a212alNEeUdhbHRzei9TNHpreEtRTm5LcDhPOTF1b0YxY0hWcldXSmdKWnoxcFNaT3FXNkxYZmJVOC85K0FwMDBFc3laZ1RFMnlMMXFaZ0RWQXVjelRzNW5JaTh5RDhXUG1rbmdvZi9CaVlDWU5EOTM5U0N1dDRXc2xxWW9BRU9Bd044SHFHaVlWYWk0d3NxeHNmeG9BPT0hdjE=?share_link_id=407320791556)
 
 ### 3.2 Backlog del Producto
 Diligenciamiento del **Backlog del Producto** en la plataforma de gestión de proyectos.
@@ -132,17 +130,50 @@ El sistema contará con diferentes roles de usuario, permitiendo que los usuario
 El desarrollo del sistema se realizará bajo una arquitectura basada en microservicios, iniciando con una implementación funcional que permita su evolución futura, integración con otros sistemas y ampliación de capacidades conforme a nuevas necesidades del negocio.
 
 ### 4.2 Dimensiones del Sistema y Requisitos No Funcionales
-Descripción de:
-- Tiempos de respuesta esperados
-- Cantidad de usuarios
-- Peticiones por segundo
-- Otras métricas relevantes del sistema
+**Dimensiones del Sistema**
+El sistema está diseñado para soportar inicialmente una carga operativa moderada, acorde al tamaño del área de Family Office.
 
-Incluir requisitos no funcionales como:
-- Seguridad
-- Accesibilidad
-- Usabilidad
-- Escalabilidad
+Usuarios
+- Uso inicial por un administrador y entre 1 y 5 usuarios operativos.
+- Posibilidad de crecimiento moderado en número de usuarios en el futuro.
+
+Carga del Sistema
+- Registro y consulta frecuente de tareas, obligaciones y pagos.
+- Generación de recordatorios diarios por vencimientos.
+- Carga ocasional de información financiera básica para consulta y reutilización.
+
+Tiempos de Respuesta Esperados
+- Operaciones de registro y actualización de información: respuesta inmediata o inferior a 2 segundos.
+- Consultas y visualización de listados y tableros: inferior a 5 segundos.
+- Generación de alertas y recordatorios: en tiempo real o mediante procesos programados.
+
+**Requisitos No Funcionales**
+
+Usabilidad
+- La plataforma debe ser intuitiva y de fácil uso.
+- No debe requerir capacitaciones complejas para los usuarios finales.
+- Las funcionalidades principales deben ser accesibles desde un tablero central.
+
+Seguridad
+- El sistema debe contar con autenticación de usuarios.
+- Los accesos deben estar controlados por roles.
+- La información almacenada debe estar protegida frente a accesos no autorizados.
+
+Disponibilidad
+- El sistema debe estar disponible durante el horario laboral.
+- Se deben minimizar interrupciones del servicio.
+
+Rendimiento
+- El sistema debe responder de manera eficiente ante las operaciones diarias del usuario.
+- Debe soportar múltiples consultas concurrentes sin degradación perceptible.
+
+Escalabilidad
+- La arquitectura debe permitir la incorporación de nuevas funcionalidades y servicios en el futuro.
+- El sistema debe poder escalar en número de usuarios y volumen de información sin afectar su estabilidad.
+
+Mantenibilidad
+- El diseño debe facilitar el mantenimiento y la evolución del sistema.
+- La separación de responsabilidades entre componentes debe permitir cambios controlados y aislados.
 
 ### 4.3 Modelado del Dominio
 Enumeración y descripción de las principales entidades que componen el dominio del negocio y la solución propuesta.
