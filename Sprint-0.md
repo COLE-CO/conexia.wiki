@@ -49,7 +49,16 @@ Elaborar un diagrama de contexto(Viernes).
 Descripción del sistema a través de un diagrama de flujo que demuestre cómo **cada tipo de usuario** interactúa con el sistema.
 
 ### 1.5 Glosario de Términos
-Identificación y definición de los conceptos, términos o expresiones particulares del dominio del problema.
+| Término | Definición |
+|-----------|-----------|
+| Family Office | Área encargada de la gestión administrativa, contable y financiera de los clientes |
+| Caso | Conjunto de actividades o gestiones asociadas a un cliente |
+| Obligación recurrente | Pago o trámite que se repite periódicamente |
+| Vencimiento | Fecha límite para cumplir una obligación |
+| Estado financiero | Documento contable que refleja la situación económica de una entidad |
+| Papel de trabajo | Documento auxiliar utilizado para análisis o preparación de declaraciones |
+| Tesorería | Gestión de pagos, cobros y flujo de efectivo |
+| Trazabilidad | Capacidad de rastrear el historial de una actividad o proceso |
 
 ---
 
