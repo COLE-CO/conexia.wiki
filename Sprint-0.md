@@ -177,6 +177,9 @@ El sistema está diseñado para soportar inicialmente una carga operativa modera
 - La separación de responsabilidades entre componentes debe permitir cambios controlados y aislados.
 
 ### 4.3 Modelado del Dominio
+
+![Diagrama Entidad Relacion](https://github.com/user-attachments/assets/f1443ec0-ad65-4c42-9ce1-7ac7e1569804)
+
 Enumeración y descripción de las principales entidades que componen el dominio del negocio y la solución propuesta.
 
 Incluir al menos un diagrama, por ejemplo:
