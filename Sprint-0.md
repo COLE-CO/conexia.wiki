@@ -114,7 +114,7 @@ Cada historia debe incluir:
 ## 4. Diseño de la Arquitectura
 
 ### 4.1 Alcance
-El presente proyecto tiene como objetivo el desarrollo de una plataforma web de gestión administrativa, contable y de tesorería orientada al área de Family Office de un buffet de abogados, con el fin de centralizar y optimizar procesos operativos que actualmente se realizan de forma manual.
+El presente proyecto tiene como objetivo el desarrollo de una plataforma web de gestión administrativa, contable y de tesorería orientada a las áreas de Family Office y gestión financiera interna de un buffet de abogados, con el fin de centralizar y optimizar procesos operativos que actualmente se realizan de forma manual.
 
 El alcance del sistema, en su primera versión (MVP), se enfoca en la organización, seguimiento y control de tareas administrativas, obligaciones recurrentes, vencimientos legales y pagos, permitiendo reducir reprocesos, mejorar la trazabilidad de la información y disminuir el riesgo de errores u omisiones.
 
@@ -123,14 +123,17 @@ La plataforma permitirá:
 - Registrar y gestionar tareas administrativas y operativas.
 - Asignar fechas de vencimiento y realizar seguimiento del estado de las tareas.
 - Configurar tareas y obligaciones recurrentes.
-- Gestionar obligaciones legales y administrativas con alertas y recordatorios automáticos.
+- Gestionar obligaciones legales y administrativas mediante alertas y recordatorios automáticos.
+- Enviar notificaciones por correo electrónico asociadas a recordatorios y vencimientos, dirigidas tanto a los responsables internos (contadores y administradores) como a las empresas o clientes correspondientes.
 - Registrar y hacer seguimiento a pagos y facturas por pagar.
-- Centralizar información financiera básica para su reutilización en análisis y procesos internos.
-- Visualizar de forma consolidada las tareas, obligaciones y pagos pendientes.
+- Cargar documentos financieros por empresa (por ejemplo, balances generales en formatos como PDF o Excel).
+- Procesar y normalizar la información financiera contenida en los documentos cargados para su reutilización interna.
+- Generar informes descriptivos y analíticos apoyados en servicios de inteligencia artificial a partir de la información financiera cargada, sin almacenar los informes generados, permitiendo su regeneración cuando sea necesario.
+- Visualizar de forma consolidada las tareas, obligaciones, pagos pendientes y reportes básicos mediante tableros y gráficos.
 
-El sistema contará con diferentes roles de usuario, permitiendo que los usuarios autorizados registren, consulten y actualicen la información de acuerdo con sus responsabilidades operativas.
+El sistema contará con diferentes roles de usuario, permitiendo que los usuarios autorizados registren, consulten y actualicen la información de acuerdo con sus responsabilidades operativas y el módulo al que pertenezcan.
 
-El desarrollo del sistema se realizará bajo una arquitectura basada en microservicios, iniciando con una implementación funcional que permita su evolución futura, integración con otros sistemas y ampliación de capacidades conforme a nuevas necesidades del negocio.
+El desarrollo del sistema se realizará bajo una arquitectura basada en microservicios, iniciando con una implementación funcional que permita su evolución futura, escalabilidad e integración con otros sistemas conforme a nuevas necesidades del negocio.
 
 ### 4.2 Dimensiones del Sistema y Requisitos No Funcionales
 #### Dimensiones del Sistema
