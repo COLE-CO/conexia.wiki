@@ -5,9 +5,11 @@
 ## 1. Generalidades del Proyecto
 
 ### 1.1 Descripción del Problema y su Solución Software
-El buffet cuenta con un área denominada **Family Office**, responsable de la gestión de procesos administrativos, contables y de tesorería. Actualmente, gran parte de estas actividades se ejecutan mediante herramientas manuales, principalmente hojas de cálculo y correos electrónicos.
+El buffet cuenta con distintas áreas encargadas de la gestión administrativa, contable y financiera de sus clientes, entre ellas el Family Office y el área interna de Cole&Co. Actualmente, gran parte de estos procesos se realizan de manera manual mediante hojas de cálculo, correos electrónicos y documentos dispersos, lo que dificulta la trazabilidad, el control de vencimientos y la reutilización eficiente de la información financiera.
 
-La ausencia de un sistema centralizado dificulta el seguimiento de obligaciones, la organización de tareas y la reutilización eficiente de la información financiera, generando reprocesos, dependencia del trabajo manual y riesgo de errores u omisiones.
+La falta de una plataforma centralizada genera reprocesos frecuentes, dependencia del trabajo manual y un alto riesgo de errores u omisiones, especialmente en el seguimiento de obligaciones, la consolidación de información financiera y la elaboración de informes para la toma de decisiones.
+
+Como solución, se propone el desarrollo de una plataforma web que centralice y automatice los procesos administrativos y financieros, permitiendo la gestión organizada de tareas, obligaciones y datos financieros por empresa. El sistema facilitará la carga y procesamiento de información contable, la generación de alertas y recordatorios, y el análisis de datos mediante reportes y visualizaciones, apoyando la eficiencia operativa y la toma de decisiones tanto en el Family Office como en el área financiera de Cole&Co.
 
 
 ### 1.2 Personas y Roles del Proyecto
@@ -23,7 +25,7 @@ La ausencia de un sistema centralizado dificulta el seguimiento de obligaciones,
 ### 1.3 Público Objetivo y Contexto
 - Contadores  
 - Personal administrativo  
-- Administradores del sistema 
+- Administradores del sistema
 
 ### Características del público objetivo
 
@@ -32,6 +34,7 @@ La ausencia de un sistema centralizado dificulta el seguimiento de obligaciones,
 - Requieren acceso rápido y organizado a la información.
 - Necesitan seguimiento de tareas, recordatorios y control de vencimientos.
 - Buscan optimizar el tiempo y reducir errores operativos.- Sistemas de software y hardware con los que interactuará el sistema
+
 ### Sistemas de software y hardware involucrados
 
 **Software:**
