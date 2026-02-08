@@ -151,83 +151,49 @@ El sistema está diseñado para soportar inicialmente una carga operativa modera
   - Tareas administrativas.
   - Obligaciones recurrentes y vencimientos.
   - Pagos y facturas por pagar.
+* Generación diaria de alertas y recordatorios automáticos, incluyendo notificaciones por correo electrónico.
+* Carga ocasional de documentos financieros (PDF y Excel) para procesamiento, normalización y generación de informes apoyados en IA.
+* Consultas periódicas a tableros y gráficos para visualización de información operativa y financiera.
 
-Generación diaria de alertas y recordatorios automáticos, incluyendo notificaciones por correo electrónico.
+**Tiempos de Respuesta Esperados**
+* Operaciones de registro y actualización de información: ≤ 2 segundos.
+* Consultas, listados y visualización de tableros: ≤ 5 segundos.
+* Generación de alertas y recordatorios: En tiempo real o mediante procesos programados en segundo plano.
+* Procesamiento de documentos financieros y generación de informes con IA: Ejecución asíncrona, sin afectar la experiencia de uso del sistema.
 
-Carga ocasional de documentos financieros (PDF y Excel) para procesamiento, normalización y generación de informes apoyados en IA.
+#### Requisitos No Funcionales
 
-Consultas periódicas a tableros y gráficos para visualización de información operativa y financiera.
+**Usabilidad**
+* La plataforma debe ser intuitiva y de fácil uso.
+* No debe requerir capacitaciones complejas para los usuarios finales.
+* Las funcionalidades principales deben ser accesibles desde un tablero central.
+* La navegación debe permitir cambiar fácilmente entre empresas y módulos según el rol del usuario.
 
-Tiempos de Respuesta Esperados
+**Seguridad**
+* El sistema debe contar con autenticación de usuarios.
+* El acceso a funcionalidades y datos debe estar controlado por roles.
+* La información financiera y administrativa debe estar protegida frente a accesos no autorizados.
+* Los datos deben mantenerse segregados por empresa para evitar cruces de información entre clientes.
 
-Operaciones de registro y actualización de información:
-≤ 2 segundos.
+**Disponibilidad**
+* El sistema debe estar disponible durante el horario laboral.
+* Las interrupciones del servicio deben minimizarse y gestionarse de forma controlada.
+* Los procesos críticos (alertas y vencimientos) no deben verse afectados por fallos temporales de otros componentes.
 
-Consultas, listados y visualización de tableros:
-≤ 5 segundos.
+**Rendimiento**
+* El sistema debe responder de manera eficiente ante las operaciones diarias del usuario.
+* Debe soportar múltiples consultas concurrentes sin degradación perceptible del desempeño.
+* Los procesos intensivos (envío de correos, generación de informes, procesamiento de archivos) deben ejecutarse de forma desacoplada.
 
-Generación de alertas y recordatorios:
-En tiempo real o mediante procesos programados en segundo plano.
-
-Procesamiento de documentos financieros y generación de informes con IA:
-Ejecución asíncrona, sin afectar la experiencia de uso del sistema.
-
-Requisitos No Funcionales
-Usabilidad
-
-La plataforma debe ser intuitiva y de fácil uso.
-
-No debe requerir capacitaciones complejas para los usuarios finales.
-
-Las funcionalidades principales deben ser accesibles desde un tablero central.
-
-La navegación debe permitir cambiar fácilmente entre empresas y módulos según el rol del usuario.
-
-Seguridad
-
-El sistema debe contar con autenticación de usuarios.
-
-El acceso a funcionalidades y datos debe estar controlado por roles.
-
-La información financiera y administrativa debe estar protegida frente a accesos no autorizados.
-
-Los datos deben mantenerse segregados por empresa para evitar cruces de información entre clientes.
-
-Disponibilidad
-
-El sistema debe estar disponible durante el horario laboral.
-
-Las interrupciones del servicio deben minimizarse y gestionarse de forma controlada.
-
-Los procesos críticos (alertas y vencimientos) no deben verse afectados por fallos temporales de otros componentes.
-
-Rendimiento
-
-El sistema debe responder de manera eficiente ante las operaciones diarias del usuario.
-
-Debe soportar múltiples consultas concurrentes sin degradación perceptible del desempeño.
-
-Los procesos intensivos (envío de correos, generación de informes, procesamiento de archivos) deben ejecutarse de forma desacoplada.
-
-Escalabilidad
-
-La arquitectura debe permitir la incorporación de nuevos módulos y servicios en el futuro.
-
-El sistema debe poder escalar en número de usuarios, empresas y volumen de información sin afectar su estabilidad.
-
-La adopción de microservicios permitirá escalar componentes específicos según la demanda.
-
-Mantenibilidad
-
-El diseño debe facilitar el mantenimiento y la evolución del sistema.
-
-La separación de responsabilidades entre componentes debe permitir cambios controlados y aislados.
-
-El sistema debe permitir ajustes funcionales y técnicos sin impactar el funcionamiento global.
+**Escalabilidad**
+* La arquitectura debe permitir la incorporación de nuevos módulos y servicios en el futuro.
+* El sistema debe poder escalar en número de usuarios, empresas y volumen de información sin afectar su estabilidad.
+* La adopción de microservicios permitirá escalar componentes específicos según la demanda.
 
 **Mantenibilidad**
-- El diseño debe facilitar el mantenimiento y la evolución del sistema.
-- La separación de responsabilidades entre componentes debe permitir cambios controlados y aislados.
+* El diseño debe facilitar el mantenimiento y la evolución del sistema.
+* La separación de responsabilidades entre componentes debe permitir cambios controlados y aislados.
+* El sistema debe permitir ajustes funcionales y técnicos sin impactar el funcionamiento global.
 
 ### 4.3 Modelado del Dominio
 
