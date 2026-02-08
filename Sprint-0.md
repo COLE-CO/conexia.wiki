@@ -138,45 +138,92 @@ El desarrollo del sistema se realizará bajo una arquitectura basada en microser
 ### 4.2 Dimensiones del Sistema y Requisitos No Funcionales
 #### Dimensiones del Sistema
 
-El sistema está diseñado para soportar inicialmente una carga operativa moderada, acorde al tamaño del área de Family Office.
+El sistema está diseñado para soportar inicialmente una carga operativa moderada, acorde con las necesidades actuales de las áreas de Family Office y gestión financiera interna, con posibilidad de crecimiento progresivo.
 
 **Usuarios**
-- Uso inicial por un administrador y entre 1 y 5 usuarios operativos.
-- Posibilidad de crecimiento moderado en número de usuarios en el futuro.
+* Uso inicial por:
+  - 1 o 2 administradores generales.
+  - Entre 5 y 10 usuarios operativos (contadores y responsables de módulos).
+* Posibilidad de crecimiento moderado en número de usuarios y empresas gestionadas sin requerir rediseños estructurales.
 
 **Carga del Sistema**
-- Registro y consulta frecuente de tareas, obligaciones y pagos.
-- Generación de recordatorios diarios por vencimientos.
-- Carga ocasional de información financiera básica para consulta y reutilización.
+* Registro y consulta frecuente de:
+  - Tareas administrativas.
+  - Obligaciones recurrentes y vencimientos.
+  - Pagos y facturas por pagar.
 
-**Tiempos de Respuesta Esperados**
-- Operaciones de registro y actualización de información: respuesta inmediata o inferior a 2 segundos.
-- Consultas y visualización de listados y tableros: inferior a 5 segundos.
-- Generación de alertas y recordatorios: en tiempo real o mediante procesos programados.
+Generación diaria de alertas y recordatorios automáticos, incluyendo notificaciones por correo electrónico.
 
-#### Requisitos No Funcionales
+Carga ocasional de documentos financieros (PDF y Excel) para procesamiento, normalización y generación de informes apoyados en IA.
 
-**Usabilidad**
-- La plataforma debe ser intuitiva y de fácil uso.
-- No debe requerir capacitaciones complejas para los usuarios finales.
-- Las funcionalidades principales deben ser accesibles desde un tablero central.
+Consultas periódicas a tableros y gráficos para visualización de información operativa y financiera.
 
-**Seguridad**
-- El sistema debe contar con autenticación de usuarios.
-- Los accesos deben estar controlados por roles.
-- La información almacenada debe estar protegida frente a accesos no autorizados.
+Tiempos de Respuesta Esperados
 
-**Disponibilidad**
-- El sistema debe estar disponible durante el horario laboral.
-- Se deben minimizar interrupciones del servicio.
+Operaciones de registro y actualización de información:
+≤ 2 segundos.
 
-**Rendimiento**
-- El sistema debe responder de manera eficiente ante las operaciones diarias del usuario.
-- Debe soportar múltiples consultas concurrentes sin degradación perceptible.
+Consultas, listados y visualización de tableros:
+≤ 5 segundos.
 
-**Escalabilidad**
-- La arquitectura debe permitir la incorporación de nuevas funcionalidades y servicios en el futuro.
-- El sistema debe poder escalar en número de usuarios y volumen de información sin afectar su estabilidad.
+Generación de alertas y recordatorios:
+En tiempo real o mediante procesos programados en segundo plano.
+
+Procesamiento de documentos financieros y generación de informes con IA:
+Ejecución asíncrona, sin afectar la experiencia de uso del sistema.
+
+Requisitos No Funcionales
+Usabilidad
+
+La plataforma debe ser intuitiva y de fácil uso.
+
+No debe requerir capacitaciones complejas para los usuarios finales.
+
+Las funcionalidades principales deben ser accesibles desde un tablero central.
+
+La navegación debe permitir cambiar fácilmente entre empresas y módulos según el rol del usuario.
+
+Seguridad
+
+El sistema debe contar con autenticación de usuarios.
+
+El acceso a funcionalidades y datos debe estar controlado por roles.
+
+La información financiera y administrativa debe estar protegida frente a accesos no autorizados.
+
+Los datos deben mantenerse segregados por empresa para evitar cruces de información entre clientes.
+
+Disponibilidad
+
+El sistema debe estar disponible durante el horario laboral.
+
+Las interrupciones del servicio deben minimizarse y gestionarse de forma controlada.
+
+Los procesos críticos (alertas y vencimientos) no deben verse afectados por fallos temporales de otros componentes.
+
+Rendimiento
+
+El sistema debe responder de manera eficiente ante las operaciones diarias del usuario.
+
+Debe soportar múltiples consultas concurrentes sin degradación perceptible del desempeño.
+
+Los procesos intensivos (envío de correos, generación de informes, procesamiento de archivos) deben ejecutarse de forma desacoplada.
+
+Escalabilidad
+
+La arquitectura debe permitir la incorporación de nuevos módulos y servicios en el futuro.
+
+El sistema debe poder escalar en número de usuarios, empresas y volumen de información sin afectar su estabilidad.
+
+La adopción de microservicios permitirá escalar componentes específicos según la demanda.
+
+Mantenibilidad
+
+El diseño debe facilitar el mantenimiento y la evolución del sistema.
+
+La separación de responsabilidades entre componentes debe permitir cambios controlados y aislados.
+
+El sistema debe permitir ajustes funcionales y técnicos sin impactar el funcionamiento global.
 
 **Mantenibilidad**
 - El diseño debe facilitar el mantenimiento y la evolución del sistema.
