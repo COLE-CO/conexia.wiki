@@ -232,7 +232,9 @@ Justificación del diseño de acuerdo con:
 ## 5. Diseño de Interfaces
 
 ### 5.1 Prototipo
-Presentación de un **prototipo dinámico** (mockup interactivo) que permita realizar las primeras pruebas de aceptación por parte del usuario.
+[Prototipo](https://v0-cole-and-co.vercel.app/)
+
+_(Como es un prototipo el login sirve con cualquier credencial pero debe tener @)_
 
 ### 5.2 Prueba de Prototipo
 Inclusión de una sección con **casos de prueba iniciales** para la aplicación.
