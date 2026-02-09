@@ -53,7 +53,7 @@ El sistema permite la interacción de los usuarios de acuerdo con su rol operati
 
 El flujo de interacción inicia con la autenticación del usuario y continúa a través del Dashboard, desde donde el contador accede únicamente a los módulos relacionados con su área de responsabilidad.
 
-<img width="2076" height="1086" alt="diagrama-flujo" src="https://github.com/user-attachments/assets/5d5f8a92-5207-4df6-9a6a-668795228bf3" />
+<img width="1500" height="1086" alt="diagrama-flujo" src="https://github.com/user-attachments/assets/5d5f8a92-5207-4df6-9a6a-668795228bf3" />
 
 
 ### 1.5 Glosario de Términos
