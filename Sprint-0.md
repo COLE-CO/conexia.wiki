@@ -73,13 +73,28 @@ El flujo de interacción inicia con la autenticación del usuario y continúa a 
 ## 2. Determinación de Necesidades
 
 ### 2.1 Requisitos Funcionales
-Utilizar técnicas para la **Elicitación de Requerimientos** con el fin de determinar los principales requisitos funcionales del sistema.
 
-Se debe documentar todo el proceso, incluyendo:
-- Técnicas utilizadas
-- Participantes
-- Fecha de realización
-- Evidencias del proceso
+### 1. Gestión de Usuarios y Accesos
+* **RF-01: Autenticación de Usuarios:** El sistema debe permitir el ingreso seguro mediante credenciales (usuario y contraseña) diferenciando los roles de Administrador, Contador y Personal Administrativo.
+* **RF-02: Control de Permisos por Rol:** El sistema debe restringir el acceso a módulos específicos según el perfil del usuario (ej. solo administradores o contadores pueden cargar información financiera).
+* **RF-03: Registro de Actividad (Log):** El sistema debe registrar automáticamente qué usuario realizó cada acción (carga de archivo, creación de alerta, modificación de datos) con fecha y hora exacta para garantizar la trazabilidad.
+
+### 2. Administración de Empresas y Archivos
+* **RF-04: Gestión de Perfiles de Empresa:** El sistema debe permitir la creación, edición y visualización de empresas de forma independiente, asegurando que la información de una empresa no se mezcle con otra.
+* **RF-05: Carga y Almacenamiento de Documentos:** El sistema debe permitir a los usuarios subir archivos (Excel, PDF, documentos) vinculándolos directamente a una empresa específica.
+* **RF-06: Repositorio Centralizado por Empresa:** El sistema debe listar y organizar cronológicamente todos los archivos cargados para permitir su consulta y descarga por los usuarios autorizados.
+* **RF-07: Categorización de Documentos:** El sistema debe permitir etiquetar los archivos cargados por categorías (ej: Impuestos, Nómina, Bancos, Legal) para organizar el repositorio de cada empresa.
+
+### 3. Módulo de Obligaciones y Alertas
+* **RF-08: Configuración Personalizada de Vencimientos:** El sistema debe permitir al usuario crear recordatorios de obligaciones asignando fechas y plazos específicos según la necesidad de cada empresa.
+* **RF-09: Sistema de Notificaciones:** El sistema debe generar alertas visuales dentro de la plataforma o correos electrónicos automáticos basados en los plazos configurados por el usuario.
+* **RF-10: Indicadores de Urgencia:** El sistema debe resaltar visualmente (mediante colores como rojo, amarillo o verde) el nivel de urgencia de las obligaciones según la proximidad de la fecha límite.
+
+### 4. Análisis y Reportes
+* **RF-11: Generación de Reportes en PDF:** El sistema debe permitir la exportación de informes sobre el estado de las tareas y obligaciones cargadas exclusivamente en **formato PDF**.
+* **RF-12: Seguimiento de Estatus:** El sistema debe permitir marcar las obligaciones o tareas como "Pendiente", "En Proceso" o "Finalizada" para conocer el avance real de cada gestión.
+* **RF-13: Tablero de Control (Dashboard):** El sistema debe ofrecer un panel principal donde se muestre de forma gráfica el resumen de la información cargada y los hitos financieros próximos.
+
 
 ### 2.2 Análisis de la Competencia
 Identificación de al menos **tres (3) aplicaciones** que tengan funcionalidades similares a las que se planea implementar en el proyecto.
