@@ -14,12 +14,12 @@ Como solución, se propone el desarrollo de una plataforma web que centralice y 
 
 ### 1.2 Personas y Roles del Proyecto
 
-| Nombre                         | Correo institucional        | Foto      | Rol dentro del proyecto                     |
-|--------------------------------|-----------------------------|-----------|---------------------------------------------|
-| Santiago Ramírez Ramírez       | sramirez3@eafit.edu.co    | Pendiente | Pendiente      |
-| Samuel Herrera Hoyos           | sherrerah3@eafit.edu.co    | Pendiente | Pendiente                       |
-| Mateo Villada Higuita          | mvilladah@eafit.edu.co    | Pendiente |    Pendiente                     |
-| Juan Carlos Fernández Vanoy    | jcfernandv@eafit.edu.co    | Pendiente |   Pendiente                  |
+| Nombre                         | Correo institucional        |  Rol dentro del proyecto                     |
+|--------------------------------|-----------------------------|---------------------------------------------|
+| Santiago Ramírez Ramírez       | sramirez3@eafit.edu.co    | Pendiente      |
+| Samuel Herrera Hoyos           | sherrerah3@eafit.edu.co    |  Pendiente                       |
+| Mateo Villada Higuita          | mvilladah@eafit.edu.co    |     Pendiente                     |
+| Juan Carlos Fernández Vanoy    | jcfernandv@eafit.edu.co    |  Pendiente                  |
 
 
 ### 1.3 Público Objetivo y Contexto
