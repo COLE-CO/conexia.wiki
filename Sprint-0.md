@@ -252,9 +252,9 @@ Justificación del diseño de acuerdo con:
 _(Como es un prototipo el login sirve con cualquier credencial pero debe tener @)_
 
 ### 5.2 Prueba de Prototipo
-Inclusión de una sección con **casos de prueba iniciales** para la aplicación.
 
-# Pruebas de Prototipo: Cole&CO - Plataforma de Control Operativo
+
+### Pruebas de Prototipo: Cole&CO - Plataforma de Control Operativo
 
 | ID de Caso | Escenario | Pasos de Prueba | Resultado Esperado | Resultado Obtenido | Estatus | Comentarios |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
