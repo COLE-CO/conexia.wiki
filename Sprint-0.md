@@ -254,6 +254,14 @@ _(Como es un prototipo el login sirve con cualquier credencial pero debe tener @
 ### 5.2 Prueba de Prototipo
 Inclusión de una sección con **casos de prueba iniciales** para la aplicación.
 
-Indicar si el usuario ha aceptado:
-- El diseño
-- El desarrollo propuesto
+# Pruebas de Prototipo: Cole&CO - Plataforma de Control Operativo
+
+| ID de Caso | Escenario | Pasos de Prueba | Resultado Esperado | Resultado Obtenido | Estatus | Comentarios |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **HU-01-CP1** | Acceso seguro al sistema. | 1. Ingresar credenciales en el Login.<br>2. Presionar 'Iniciar sesión'. | Validación de perfil y acceso al Dashboard. | El sistema mostró "Ingresando..." y redirigió correctamente. | **Aprobado** | Autenticación fluida. |
+| **HU-02-CP1** | Resumen operativo en Dashboard. | 1. Visualizar contadores superiores. | Métricas visibles de vencimientos, pagos y alertas. | Se observan indicadores numéricos dinámicos. | **Aprobado** | Visión general clara de la operación. |
+| **HU-03-CP1** | Gestión de obligaciones. | 1. Ir a 'Obligaciones'.<br>2. Confirmar cumplimiento de una pendiente. | Cambio de estado a 'Cumplido' y actualización de contador. | La etiqueta cambió de color y el sistema registró el cumplimiento. | **Aprobado** | Control eficiente de plazos. |
+| **HU-04-CP1** | Control de pagos y tesorería. | 1. Ir a 'Pagos'.<br>2. Marcar un ítem como pagado. | El monto pendiente debe bajar y el pagado subir. | Los totales en S/. se recalcularon inmediatamente. | **Aprobado** | Actualización de saldos precisa. |
+| **HU-05-CP1** | Visualización de notificaciones. | 1. Abrir el panel lateral de notificaciones. | Listado de alertas recientes y eventos críticos. | Se despliega el historial de alertas leídas y no leídas. | **Aprobado** | Seguimiento de hitos en tiempo real. |
+| **HU-06-CP1** | Configuración de alertas. | 1. Ir a 'Ajustes'.<br>2. Modificar switches de notificación. | Personalización de las alertas que recibe el usuario. | Los controles de configuración responden correctamente. | **Aprobado** | Cumple con la personalización de usuario. |
+| **HU-08-CP1** | Filtros en Reportes. | 1. Navegar a 'Reportes'.<br>2. Cambiar entre Vencimientos/Pagos. | La tabla debe actualizarse según la categoría. | Cambio instantáneo de datos según la pestaña seleccionada. | **Aprobado** | Segmentación de datos intuitiva. |
