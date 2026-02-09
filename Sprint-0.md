@@ -49,7 +49,12 @@ Como solución, se propone el desarrollo de una plataforma web que centralice y 
 Elaborar un diagrama de contexto(Viernes).
 
 ### 1.4 Descripción del Proceso de Interacción
-Descripción del sistema a través de un diagrama de flujo que demuestre cómo **cada tipo de usuario** interactúa con el sistema.
+El sistema permite la interacción de los usuarios de acuerdo con su rol operativo, separando claramente los procesos del Family Office y del Flujo de Caja. Para efectos de visualización y claridad, el proceso de interacción se describe únicamente para los dos perfiles de contadores, dado que el rol administrador cuenta con acceso completo a todos los módulos del sistema.
+
+El flujo de interacción inicia con la autenticación del usuario y continúa a través del Dashboard, desde donde el contador accede únicamente a los módulos relacionados con su área de responsabilidad.
+
+<img width="2076" height="1086" alt="diagrama-flujo" src="https://github.com/user-attachments/assets/5d5f8a92-5207-4df6-9a6a-668795228bf3" />
+
 
 ### 1.5 Glosario de Términos
 | Término | Definición |
