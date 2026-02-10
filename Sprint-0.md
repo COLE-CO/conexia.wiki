@@ -110,7 +110,7 @@ Para cada aplicación se debe indicar:
 ## 3. User Story Mapping y Backlog del Producto
 
 ### 3.1 Story Mapping
-[User story mapping](https://miro.com/welcomeonboard/a212alNEeUdhbHRzei9TNHpreEtRTm5LcDhPOTF1b0YxY0hWcldXSmdKWnoxcFNaT3FXNkxYZmJVOC85K0FwMDBFc3laZ1RFMnlMMXFaZ0RWQXVjelRzNW5JaTh5RDhXUG1rbmdvZi9CaVlDWU5EOTM5U0N1dDRXc2xxWW9BRU9Bd044SHFHaVlWYWk0d3NxeHNmeG9BPT0hdjE=?share_link_id=407320791556)
+[User story mapping](https://miro.com/app/board/uXjVGDe1HAc=/?share_link_id=831456044089)
 
 ### 3.2 Backlog del Producto
 Diligenciamiento del **Backlog del Producto** en la plataforma de gestión de proyectos.
