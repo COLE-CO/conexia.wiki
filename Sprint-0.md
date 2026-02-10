@@ -134,97 +134,223 @@ Cada historia debe incluir:
 ## 4. Diseño de la Arquitectura
 
 ### 4.1 Alcance
-El presente proyecto tiene como objetivo el desarrollo de una plataforma web de gestión administrativa, contable y de tesorería orientada a las áreas de Family Office y gestión financiera interna de un buffet de abogados, con el fin de centralizar y optimizar procesos operativos que actualmente se realizan de forma manual.
 
-El alcance del sistema, en su primera versión (MVP), se enfoca en la organización, seguimiento y control de tareas administrativas, obligaciones recurrentes, vencimientos legales y pagos, permitiendo reducir reprocesos, mejorar la trazabilidad de la información y disminuir el riesgo de errores u omisiones.
+El presente proyecto tiene como objetivo el desarrollo de una plataforma web de gestión administrativa, contable y financiera, orientada a las áreas de Family Office y gestión financiera interna (Cole&Co) de un buffet de abogados, con el fin de centralizar y optimizar procesos operativos que actualmente se realizan de forma manual mediante hojas de cálculo y documentos dispersos.
+
+El alcance del sistema, en su primera versión (MVP), se enfoca en la centralización, organización y análisis de información financiera, así como en la automatización de procesos clave relacionados con el seguimiento financiero, la cartera y la generación de reportes, permitiendo reducir reprocesos, mejorar la trazabilidad de la información y disminuir el riesgo de errores u omisiones.
 
 La plataforma permitirá:
 
-- Registrar y gestionar tareas administrativas y operativas.
-- Asignar fechas de vencimiento y realizar seguimiento del estado de las tareas.
-- Configurar tareas y obligaciones recurrentes.
-- Gestionar obligaciones legales y administrativas mediante alertas y recordatorios automáticos.
-- Enviar notificaciones por correo electrónico asociadas a recordatorios y vencimientos, dirigidas tanto a los responsables internos (contadores y administradores) como a las empresas o clientes correspondientes.
-- Registrar y hacer seguimiento a pagos y facturas por pagar.
-- Cargar documentos financieros por empresa (por ejemplo, balances generales en formatos como PDF o Excel).
-- Procesar y normalizar la información financiera contenida en los documentos cargados para su reutilización interna.
-- Generar informes descriptivos y analíticos apoyados en servicios de inteligencia artificial a partir de la información financiera cargada, sin almacenar los informes generados, permitiendo su regeneración cuando sea necesario.
-- Visualizar de forma consolidada las tareas, obligaciones, pagos pendientes y reportes básicos mediante tableros y gráficos.
+* Gestionar información financiera organizada por empresa, manteniendo separación lógica entre clientes y módulos.
+* Cargar documentos financieros por empresa (por ejemplo, balances generales en formatos como PDF o Excel).
+* Procesar, limpiar y normalizar la información financiera contenida en los documentos cargados para su reutilización interna.
+* Generar informes descriptivos y analíticos apoyados en servicios de inteligencia artificial, a partir de la información financiera cargada, sin almacenar los informes generados, permitiendo su regeneración bajo demanda.
+* Consolidar información financiera histórica para facilitar análisis comparativos y validaciones internas.
+* Gestionar información relacionada con flujo de caja, incluyendo ingresos, egresos y cartera, permitiendo el cálculo de saldos mensuales y acumulados.
+* Visualizar la información financiera mediante tableros y gráficos, con reportes diferenciados según el rol del usuario.
+* Enviar notificaciones y alertas por correo electrónico asociadas a eventos relevantes del sistema, dirigidas a los responsables internos según su rol.
 
-El sistema contará con diferentes roles de usuario, permitiendo que los usuarios autorizados registren, consulten y actualicen la información de acuerdo con sus responsabilidades operativas y el módulo al que pertenezcan.
+El sistema contará con diferentes roles de usuario, permitiendo que los usuarios autorizados registren, consulten y visualicen la información de acuerdo con sus responsabilidades operativas y el módulo al que pertenezcan, garantizando el aislamiento de la información entre módulos y empresas.
 
-El desarrollo del sistema se realizará bajo una arquitectura basada en microservicios, iniciando con una implementación funcional que permita su evolución futura, escalabilidad e integración con otros sistemas conforme a nuevas necesidades del negocio.
+El desarrollo del sistema se realizará bajo una arquitectura basada en microservicios, iniciando con una implementación funcional que permita su evolución futura, escalabilidad y adaptación a nuevas necesidades del negocio, así como la incorporación de funcionalidades adicionales en etapas posteriores.
 
 ### 4.2 Dimensiones del Sistema y Requisitos No Funcionales
-#### Dimensiones del Sistema
+#### 4.2.1 Dimensiones del Sistema
 
-El sistema está diseñado para soportar inicialmente una carga operativa moderada, acorde con las necesidades actuales de las áreas de Family Office y gestión financiera interna, con posibilidad de crecimiento progresivo.
+El sistema está diseñado como una plataforma web modular, orientada a la gestión financiera y contable, con separación lógica por módulos funcionales, roles y empresas, permitiendo su evolución futura hacia un modelo SaaS.
 
 **Usuarios**
+* Administrador general
+  - Acceso completo a todos los módulos.
+  - Visualización de información consolidada.
+* Contador Family Office
+  - Acceso exclusivo al módulo Family Office.
+  - Consulta de información financiera, balances, reportes y dashboards.
+* Contador Cole&Co
+  - Acceso exclusivo al módulo de flujo de caja y cartera.
+
+**Escalabilidad de usuarios:**
+
 * Uso inicial por:
   - 1 o 2 administradores generales.
-  - Entre 5 y 10 usuarios operativos (contadores y responsables de módulos).
+  - Entre 4 y 6 usuarios operativos (contadores y responsables de módulos).
 * Posibilidad de crecimiento moderado en número de usuarios y empresas gestionadas sin requerir rediseños estructurales.
 
 **Carga del Sistema**
-* Registro y consulta frecuente de:
-  - Tareas administrativas.
-  - Obligaciones recurrentes y vencimientos.
-  - Pagos y facturas por pagar.
-* Generación diaria de alertas y recordatorios automáticos, incluyendo notificaciones por correo electrónico.
-* Carga ocasional de documentos financieros (PDF y Excel) para procesamiento, normalización y generación de informes apoyados en IA.
-* Consultas periódicas a tableros y gráficos para visualización de información operativa y financiera.
+* Carga y almacenamiento de:
+  - Balances generales (PDF y Excel).
+  - Información financiera normalizada.
+* Procesamiento asistido por IA para:
+  - Limpieza y estructuración de datos financieros.
+  - Generación de informes analíticos bajo demanda.
+* Consultas frecuentes de:
+  - Dashboards financieros.
+  - Flujos de caja mensuales y diarios.
+  - Cartera y saldos.
+
+**Separación de la Información**
+* La información se organiza por empresa, no por usuario.
+* Un mismo usuario puede estar asociado a múltiples empresas sin duplicar información crítica.
+* Cada empresa actúa como una unidad lógica aislada dentro del sistema.
+* Los módulos de Family Office y Cole&Co mantienen independencia funcional y de datos, aunque puedan compartir conceptos financieros comunes.
 
 **Tiempos de Respuesta Esperados**
-* Operaciones de registro y actualización de información: ≤ 2 segundos.
-* Consultas, listados y visualización de tableros: ≤ 5 segundos.
-* Generación de alertas y recordatorios: En tiempo real o mediante procesos programados en segundo plano.
-* Procesamiento de documentos financieros y generación de informes con IA: Ejecución asíncrona, sin afectar la experiencia de uso del sistema.
+* Operaciones CRUD básicas: < 2 segundos
+* Consultas de dashboards y reportes: < 5 segundos
+* Procesos con IA (análisis y generación de informes): Procesamiento asíncrono con notificación al usuario.
+* Envío de alertas y correos: Ejecución mediante jobs programados.
 
-#### Requisitos No Funcionales
-
+#### 4.2.2 Requisitos No Funcionales
 **Usabilidad**
-* La plataforma debe ser intuitiva y de fácil uso.
-* No debe requerir capacitaciones complejas para los usuarios finales.
-* Las funcionalidades principales deben ser accesibles desde un tablero central.
-* La navegación debe permitir cambiar fácilmente entre empresas y módulos según el rol del usuario.
+* Interfaz clara, profesional y orientada a usuarios no técnicos.
+* Navegación basada en módulos:
+  - Family Office
+  - Cole&Co (flujo de caja y cartera)
+* Dashboards con:
+  - Máximo 3 visualizaciones clave por rol contador.
+  - 1–2 visualizaciones adicionales para el administrador.
+* No se requiere capacitación técnica para su uso básico.
 
 **Seguridad**
-* El sistema debe contar con autenticación de usuarios.
-* El acceso a funcionalidades y datos debe estar controlado por roles.
-* La información financiera y administrativa debe estar protegida frente a accesos no autorizados.
-* Los datos deben mantenerse segregados por empresa para evitar cruces de información entre clientes.
+* Autenticación basada en credenciales de usuario.
+* Autorización por roles y módulos.
+* Aislamiento de datos por empresa.
+* Protección de archivos financieros cargados.
+* Registro de acciones relevantes para trazabilidad (auditoría básica).
 
 **Disponibilidad**
-* El sistema debe estar disponible durante el horario laboral.
-* Las interrupciones del servicio deben minimizarse y gestionarse de forma controlada.
-* Los procesos críticos (alertas y vencimientos) no deben verse afectados por fallos temporales de otros componentes.
+* Disponibilidad garantizada durante horario laboral.
+* Arquitectura preparada para despliegue en infraestructura en la nube.
+* Soporte para procesos asíncronos sin afectar la experiencia del usuario.
 
 **Rendimiento**
-* El sistema debe responder de manera eficiente ante las operaciones diarias del usuario.
-* Debe soportar múltiples consultas concurrentes sin degradación perceptible del desempeño.
-* Los procesos intensivos (envío de correos, generación de informes, procesamiento de archivos) deben ejecutarse de forma desacoplada.
+* Manejo eficiente de consultas concurrentes.
+* Separación de servicios críticos (IA, reportes, notificaciones).
+* No bloqueo del sistema durante procesos de análisis pesado.
 
 **Escalabilidad**
-* La arquitectura debe permitir la incorporación de nuevos módulos y servicios en el futuro.
-* El sistema debe poder escalar en número de usuarios, empresas y volumen de información sin afectar su estabilidad.
-* La adopción de microservicios permitirá escalar componentes específicos según la demanda.
+* Arquitectura basada en microservicios, permitiendo:
+  - Escalar módulos de forma independiente.
+  - Incorporar nuevos clientes y empresas sin impacto global.
+* Preparado para:
+  - Nuevos módulos.
+  - Nuevas integraciones futuras.
+  - Evolución a un producto SaaS.
 
 **Mantenibilidad**
-* El diseño debe facilitar el mantenimiento y la evolución del sistema.
-* La separación de responsabilidades entre componentes debe permitir cambios controlados y aislados.
-* El sistema debe permitir ajustes funcionales y técnicos sin impactar el funcionamiento global.
+* Separación clara de responsabilidades:
+  - Gestión de empresas
+  - Family Office
+  - Flujo de caja y cartera
+  - IA y análisis
+  - Notificaciones y correos
+* Código desacoplado y orientado a microservicios.
+* Posibilidad de modificar o reemplazar el componente de IA sin afectar el núcleo del sistema.
 
+**Integración y Procesamiento Inteligent**e
+* El sistema permitirá:
+  - Cargar balances generales externos.
+  - Normalizar y estructurar la información financiera.
+  - Generar informes asistidos por IA sin almacenar el informe final, solo los datos base.
+* Comparación futura entre:
+  - Información financiera anual consolidada.
+  - Documentos oficiales (ej. informes tributarios).
+ 
 ### 4.3 Modelado del Dominio
+#### 4.3.1 Dominio del Negocio (Conceptual)
 
-![Diagrama Entidad Relacion](https://github.com/user-attachments/assets/f1443ec0-ad65-4c42-9ce1-7ac7e1569804)
+El dominio del sistema corresponde a la gestión financiera y contable operativa de un buffet de abogados, con énfasis en los procesos desarrollados por el área de Family Office y la gestión financiera interna (Cole&Co).
+El sistema se estructura alrededor de los siguientes conceptos clave:
 
-Enumeración y descripción de las principales entidades que componen el dominio del negocio y la solución propuesta.
+**Usuario**
+Representa a las personas que interactúan con la plataforma.
+* Se clasifican por rol, lo que determina el acceso a los distintos módulos del sistema.
+* Un usuario puede estar asociado a una o varias empresas, dependiendo de su responsabilidad operativa.
 
-Incluir al menos un diagrama, por ejemplo:
-- Diagrama de clases
-- Diagrama entidad–relación
-- Diagrama de contexto acotado
+**Rol**
+Define los permisos y alcances dentro del sistema.
+* Administrador general
+* Contador Family Office
+* Administrador / Contador Cole&Co
+El rol controla:
+**Acceso a módulos.**
+**Visualización de información financiera.**
+**Acceso a reportes y dashboards.**
+
+**Empresa**
+Representa cada entidad jurídica gestionada por el buffet.
+* Es la unidad central de organización de la información.
+* Toda la información financiera, documental y analítica se encuentra asociada a una empresa.
+* Una empresa puede tener múltiples documentos financieros y registros históricos.
+
+**Módulo**
+Corresponde a una división funcional del sistema.
+* Family Office
+* Gestión financiera interna (Cole&Co)
+Cada módulo:
+* Maneja su propia lógica de negocio.
+* Define qué información es accesible según el rol del usuario.
+* Puede evolucionar de forma independiente.
+
+**Documento Financiero**
+Representa los archivos cargados al sistema con información contable.
+* Ejemplos: balances generales, estados financieros.
+* Puede estar en formatos como PDF o Excel.
+* Se asocia a una empresa y a un periodo específico.
+
+**Información Financiera Normalizada**
+Corresponde a los datos estructurados obtenidos a partir del procesamiento de los documentos financieros.
+* Se utiliza para análisis, comparaciones y generación de reportes.
+* Se almacena de forma persistente.
+* Es independiente del formato original del documento.
+
+**Informe Analítico**
+Resultado de un proceso de análisis apoyado en servicios de inteligencia artificial.
+* Se genera bajo demanda.
+* No se almacena de forma persistente.
+* Se basa en la información financiera normalizada.
+* Su objetivo es apoyar la toma de decisiones internas.
+
+**Flujo de Caja**
+Representa la información financiera relacionada con la gestión interna del buffet.
+Incluye:
+* Ingresos
+* Egresos
+* Saldo inicial
+* Saldo final
+Se organiza por periodos (mensual y diario) y se asocia al módulo Cole&Co.
+
+**Cartera**
+Corresponde a los valores pendientes de cobro por parte del buffet.
+* No se considera como ingreso efectivo hasta su recaudo.
+* Se gestiona de forma independiente al flujo de caja.
+* Se utiliza para análisis financiero y toma de decisiones.
+
+**Dashboard y Reportes**
+Conjunto de visualizaciones que presentan información financiera relevante.
+* Gráficos y reportes diferenciados por rol.
+* Máximo de visualizaciones definidas para contadores y administradores.
+* Basados en información histórica y consolidada.
+
+**Notificación**
+Representa los eventos de comunicación generados por el sistema.
+* Envío de correos electrónicos.
+* Asociados a eventos relevantes del negocio.
+* Dirigidos a usuarios internos según su rol.
+
+**Relaciones Clave del Dominio (visión conceptual)**
+* Un usuario tiene uno o varios roles.
+* Un usuario puede estar asociado a múltiples empresas.
+* Una empresa posee múltiples documentos financieros.
+* Un documento financiero genera información financiera normalizada.
+* La información financiera normalizada puede ser utilizada para:
+  - Dashboards
+  - Reportes
+  - Informes analíticos con IA
+* El flujo de caja y la cartera pertenecen al módulo Cole&Co.
+* Las notificaciones se disparan por eventos del sistema.
+
+[Diagrama Entidad Relación](https://miro.com/app/board/uXjVGDdvNKI=/?focusWidget=3458764644104707977)
 
 ### 4.4 Descripción de los Componentes
 Enumeración y descripción de los componentes y subsistemas de la arquitectura del proyecto.
