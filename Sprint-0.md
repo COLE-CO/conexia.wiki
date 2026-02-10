@@ -383,11 +383,15 @@ Tecnologías a utilizar:
   * Validación de datos con Pydantic.
 
 3. Servicio de Gestión de Empresas y Usuarios
+
 Función dentro del sistema:
+
   * Administrar la información de empresas.
   * Gestionar la relación entre usuarios y empresas.
   * Controlar qué usuarios pueden acceder a qué empresas.
+
 Tecnologías a utilizar:
+
   * FastAPI.
   * PostgreSQL como base de datos principal.
   * SQLAlchemy como ORM.
