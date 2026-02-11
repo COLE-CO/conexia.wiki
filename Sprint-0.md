@@ -16,10 +16,10 @@ Como solución, se propone el desarrollo de una plataforma web que centralice y 
 
 | Nombre                         | Correo institucional        |  Rol dentro del proyecto                     |
 |--------------------------------|-----------------------------|---------------------------------------------|
-| Santiago Ramírez Ramírez       | sramirez3@eafit.edu.co    | Pendiente      |
-| Samuel Herrera Hoyos           | sherrerah3@eafit.edu.co    |  Pendiente                       |
-| Mateo Villada Higuita          | mvilladah@eafit.edu.co    |     Pendiente                     |
-| Juan Carlos Fernández Vanoy    | jcfernandv@eafit.edu.co    |  Pendiente                  |
+| Santiago Ramírez Ramírez       | sramirez3@eafit.edu.co    | Tester      |
+| Samuel Herrera Hoyos           | sherrerah3@eafit.edu.co    |  Frontend / Backend                       |
+| Mateo Villada Higuita          | mvilladah@eafit.edu.co    |     Backend                     |
+| Juan Carlos Fernández Vanoy    | jcfernandv@eafit.edu.co    |  Frontend / Backend                  |
 
 
 ### 1.3 Público Objetivo y Contexto
