@@ -383,28 +383,28 @@ Tecnologías a utilizar:
   * Validación de datos con Pydantic.
 
 3. Servicio de Gestión de Empresas y Usuarios
-  Función dentro del sistema:
+  * Función dentro del sistema:
     * Administrar la información de empresas.
     * Gestionar la relación entre usuarios y empresas.
     * Controlar qué usuarios pueden acceder a qué empresas.
-  Tecnologías a utilizar:
+  * Tecnologías a utilizar:
     * FastAPI.
     * PostgreSQL como base de datos principal.
     * SQLAlchemy como ORM.
     * Alembic para migraciones de esquema.
 
 4. Servicio Family Office
-Función dentro del sistema:
-  * Gestionar documentos financieros por empresa.
-  * Permitir la carga de balances generales y estados financieros.
-  * Coordinar el procesamiento y normalización de información financiera.
-  * Exponer información estructurada para análisis y reportes.
-Tecnologías a utilizar:
-  * FastAPI.
-  * Procesamiento de archivos PDF y Excel (por ejemplo, pandas, openpyxl).
-  * PostgreSQL para información financiera normalizada.
-  * Almacenamiento de archivos en sistema de archivos o almacenamiento tipo S3-compatible.
-  * Procesos asíncronos para carga y preprocesamiento.
+  *Función dentro del sistema:
+    * Gestionar documentos financieros por empresa.
+    * Permitir la carga de balances generales y estados financieros.
+    * Coordinar el procesamiento y normalización de información financiera.
+    * Exponer información estructurada para análisis y reportes.
+  * Tecnologías a utilizar:
+    * FastAPI.
+    * Procesamiento de archivos PDF y Excel (por ejemplo, pandas, openpyxl).
+    * PostgreSQL para información financiera normalizada.
+    * Almacenamiento de archivos en sistema de archivos o almacenamiento tipo S3-compatible.
+    * Procesos asíncronos para carga y preprocesamiento.
 
 5. Servicio de Flujo de Caja y Cartera (Cole&Co)
 Función dentro del sistema:
