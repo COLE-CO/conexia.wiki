@@ -98,6 +98,7 @@ El flujo de interacción inicia con la autenticación del usuario y continúa a 
 
 ### 2.2 Análisis de la Competencia
 <img width="610" height="777" alt="image" src="https://github.com/user-attachments/assets/7147684e-2e92-414f-af8f-609a39f8f4b6" />
+
 (Informacion tomada de [holded.com], [quickbooks.intuit.com] y [agicap.com])
 
 Nuestra solución se diferenciará porque está pensada **a partir de las necesidades reales y puntuales de la empresa**, no como un software genérico para todo tipo de negocios. A diferencia de plataformas como Holded, QuickBooks o Agicap, que ofrecen muchas funcionalidades avanzadas pero a costa de una mayor complejidad y **costos mensuales elevados**, la propuesta se enfocará en **resolver problemas concretos del día a día**, como la **generación automática de reportes del Family Office**, el control claro de vencimientos y pagos, y la gestión del flujo de caja. Esto permitirá que los usuarios trabajen de forma más eficiente con una herramienta más simple, directa y accesible en precio, alineada con la operación real de la empresa y no con un modelo “todo en uno” sobredimensionado. 
