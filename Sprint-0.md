@@ -359,28 +359,28 @@ Esta separación permite mejorar la mantenibilidad, escalabilidad y evolución f
 
 **Componentes del Sistema**
 1. Frontend Web (User Interface)
-Función dentro del sistema:
-  * Proveer la interfaz gráfica para la interacción de los usuarios.
-  * Permitir el acceso a los distintos módulos según el rol del usuario.
-  * Visualizar dashboards, reportes y resultados de análisis.
-  * Gestionar carga de documentos financieros.
-Tecnologías a utilizar:
-  * React (SPA).
-  * Consumo de APIs REST.
-  * Librerías de visualización de datos (por ejemplo, Chart.js o Recharts).
-  * Manejo de estado (Context API o Redux).
+  * Función dentro del sistema:
+    * Proveer la interfaz gráfica para la interacción de los usuarios.
+    * Permitir el acceso a los distintos módulos según el rol del usuario.
+    * Visualizar dashboards, reportes y resultados de análisis.
+    * Gestionar carga de documentos financieros.
+  * Tecnologías a utilizar:
+    * React (SPA).
+    * Consumo de APIs REST.
+    * Librerías de visualización de datos (por ejemplo, Chart.js o Recharts).
+    * Manejo de estado (Context API o Redux).
 
 2. Servicio de Autenticación y Autorización
-Función dentro del sistema:
-  * Gestionar el inicio de sesión de los usuarios.
-  * Validar credenciales.
-  * Controlar el acceso a funcionalidades según el rol del usuario.
-  * Garantizar el aislamiento de información por empresa.
-Tecnologías a utilizar:
-  * FastAPI como framework backend.
-  * Autenticación basada en JWT.
-  * Hash de contraseñas (bcrypt).
-  * Validación de datos con Pydantic.
+  * Función dentro del sistema:
+    * Gestionar el inicio de sesión de los usuarios.
+    * Validar credenciales.
+    * Controlar el acceso a funcionalidades según el rol del usuario.
+    * Garantizar el aislamiento de información por empresa.
+  * Tecnologías a utilizar:
+    * FastAPI como framework backend.
+    * Autenticación basada en JWT.
+    * Hash de contraseñas (bcrypt).
+    * Validación de datos con Pydantic.
 
 3. Servicio de Gestión de Empresas y Usuarios
   * Función dentro del sistema:
@@ -407,57 +407,57 @@ Tecnologías a utilizar:
     * Procesos asíncronos para carga y preprocesamiento.
 
 5. Servicio de Flujo de Caja y Cartera (Cole&Co)
-Función dentro del sistema:
-  * Registrar ingresos, egresos y saldos.
-  * Gestionar cartera (cuentas por cobrar).
-  * Calcular saldos iniciales y finales por periodo.
-  * Proveer información para dashboards financieros internos.
-Tecnologías a utilizar:
-  * FastAPI.
-  * PostgreSQL.
-  * Lógica de negocio para cálculos financieros.
-  * Consultas agregadas para dashboards.
+  * Función dentro del sistema:
+    * Registrar ingresos, egresos y saldos.
+    * Gestionar cartera (cuentas por cobrar).
+    * Calcular saldos iniciales y finales por periodo.
+    * Proveer información para dashboards financieros internos.
+  * Tecnologías a utilizar:
+    * FastAPI.
+    * PostgreSQL.
+    * Lógica de negocio para cálculos financieros.
+    * Consultas agregadas para dashboards.
 
 6. Servicio de Análisis e Inteligencia Artificial
-Función dentro del sistema:
-  * Procesar información financiera normalizada.
-  * Generar informes analíticos bajo demanda.
-  * Realizar comparaciones entre información financiera histórica y documentos externos.
-  * No almacenar los informes generados, solo los datos base.
-Tecnologías a utilizar:
-  * FastAPI.
-  * Integración con APIs externas de IA.
-  * Procesamiento asíncrono (Background Tasks o Celery).
-  * MongoDB (opcional) para almacenar resultados intermedios o datos no estructurados.
+  * Función dentro del sistema:
+    * Procesar información financiera normalizada.
+    * Generar informes analíticos bajo demanda.
+    * Realizar comparaciones entre información financiera histórica y documentos externos.
+    * No almacenar los informes generados, solo los datos base.
+  * Tecnologías a utilizar:
+    * FastAPI.
+    * Integración con APIs externas de IA.
+    * Procesamiento asíncrono (Background Tasks o Celery).
+    * MongoDB (opcional) para almacenar resultados intermedios o datos no estructurados.
 
 7. Servicio de Notificaciones
-Función dentro del sistema:
-  * Gestionar el envío de notificaciones por correo electrónico.
-  * Notificar eventos relevantes del sistema a usuarios internos.
-  * Ejecutar envíos programados o bajo demanda.
-Tecnologías a utilizar:
-  * FastAPI.
-  * Envío de correos mediante SMTP o proveedor externo.
-  * Tareas programadas (jobs asíncronos).
+  * Función dentro del sistema:
+    * Gestionar el envío de notificaciones por correo electrónico.
+    * Notificar eventos relevantes del sistema a usuarios internos.
+    * Ejecutar envíos programados o bajo demanda.
+  * Tecnologías a utilizar:
+    * FastAPI.
+    * Envío de correos mediante SMTP o proveedor externo.
+    * Tareas programadas (jobs asíncronos).
 
 8. Base de Datos
-Función dentro del sistema:
-  * Almacenar información de usuarios, empresas y roles.
-  * Persistir información financiera normalizada.
-  * Guardar datos de flujo de caja y cartera.
-Tecnologías a utilizar:
-  * PostgreSQL como base de datos relacional principal.
-  * Separación lógica por módulos y servicios.
-  * Soporte para consultas analíticas básicas.
+  * Función dentro del sistema:
+    * Almacenar información de usuarios, empresas y roles.
+    * Persistir información financiera normalizada.
+    * Guardar datos de flujo de caja y cartera.
+  * Tecnologías a utilizar:
+    * PostgreSQL como base de datos relacional principal.
+    * Separación lógica por módulos y servicios.
+    * Soporte para consultas analíticas básicas.
 
 9. Almacenamiento de Archivos
-Función dentro del sistema:
-  * Almacenar documentos financieros cargados por los usuarios.
-  * Garantizar disponibilidad y seguridad de los archivos.
-Tecnologías a utilizar:
-  * Sistema de archivos gestionado o almacenamiento en la nube tipo S3-compatible.
-  * Control de acceso y validación de archivos.
-  * Integración directa con el Servicio Family Office.
+  * Función dentro del sistema:
+    * Almacenar documentos financieros cargados por los usuarios.
+    * Garantizar disponibilidad y seguridad de los archivos.
+  * Tecnologías a utilizar:
+    * Sistema de archivos gestionado o almacenamiento en la nube tipo S3-compatible.
+    * Control de acceso y validación de archivos.
+    * Integración directa con el Servicio Family Office.
 
 ### 4.5 Diagrama de Componentes del Sistema
 Diagrama que muestre la solución arquitectónica propuesta.
