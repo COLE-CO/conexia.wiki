@@ -97,7 +97,15 @@ El flujo de interacción inicia con la autenticación del usuario y continúa a 
 
 
 ### 2.2 Análisis de la Competencia
-<img width="610" height="777" alt="image" src="https://github.com/user-attachments/assets/7147684e-2e92-414f-af8f-609a39f8f4b6" />
+| Criterios        | Holded                                                                 | QuickBooks                                                                 | Agicap                                                                 |
+|------------------|------------------------------------------------------------------------|----------------------------------------------------------------------------|------------------------------------------------------------------------|
+| Funcionalidad    | Plataforma de gestión empresarial con facturación, contabilidad automatizada y conciliación bancaria. | Contabilidad en la nube con facturación, gastos, informes y visibilidad de flujo de caja. | Software especializado de gestión y previsión de tesorería y flujo de caja en tiempo real. |
+| UX               | Interfaz intuitiva y fácil de usar para pymes y autónomos.              | Interfaz funcional con acceso en la nube y uso colaborativo para pymes.    | Interfaz clara centrada en datos de tesorería con panel conectado a bancos. |
+| Tecnologías      | SaaS en la nube con integraciones a bancos y terceros (ERP en la nube). | SaaS en la nube con almacenamiento y acceso remoto a datos contables.      | SaaS en la nube con sincronización bancaria y análisis financiero.     |
+| Modelo de Negocio| Suscripción de software en la nube.                                     | Suscripción de contabilidad en la nube (planes escalables por tamaño de empresa). | SaaS de gestión de tesorería con licencias pagadas generalmente por empresa/usuario. |
+| Seguridad        | Datos en la nube con medidas estándar de cifrado y protección (propias de SaaS). | Contabilidad en la nube con seguridad de nivel bancario y acceso protegido. | Plataforma segura en la nube para datos financieros y acceso multiusuario. |
+| Rendimiento      | Rendimiento estable para pymes con paneles, automatización e informes en tiempo real. | Rendimiento fiable con capacidad de procesamiento de informes y tareas contables en la nube. | Alto rendimiento en procesamiento de flujo de caja y previsiones financieras. |
+
 
 (Informacion tomada de [holded.com], [quickbooks.intuit.com] y [agicap.com])
 
