@@ -117,12 +117,9 @@ Nuestra solución se diferenciará porque está pensada **a partir de las necesi
 [User story mapping](https://miro.com/app/board/uXjVGDe1HAc=/?share_link_id=831456044089)
 
 ### 3.2 Backlog del Producto
-Diligenciamiento del **Backlog del Producto** en la plataforma de gestión de proyectos.
 
-Condiciones:
-- Mínimo **20 historias de usuario**
-- Agrupadas en al menos **3 épicas**
-- Incluir enlace al backlog en la Wiki del proyecto
+- [Historias de Usuario documentadas](https://docs.google.com/document/d/1vwXep1dV_eZ5GfaAKotAmptRahtN9ffD3Q1lgu2swnc/edit?usp=sharing)
+- [Backlog del Producto](https://github.com/orgs/COLE-CO/projects/4)
 
 ### 3.3 Sprint 1 Planning
 Detalle de las historias de usuario asignadas para el **Sprint 1**.
