@@ -460,11 +460,8 @@ Esta separación permite mejorar la mantenibilidad, escalabilidad y evolución f
     * Integración directa con el Servicio Family Office.
 
 ### 4.5 Diagrama de Componentes del Sistema
-Diagrama que muestre la solución arquitectónica propuesta.
 
-Justificación del diseño de acuerdo con:
-- Tipo de aplicación
-- Requisitos no funcionales prioritarios
+[Diagrma de Componentes](https://miro.com/welcomeonboard/b0loVWlFa1JmOXJhV1VZRUl2M3ZZVTlYdVYrem5RcHNxbzFtc3kxSEVjaVdWZlVFSGhKcmpVZHBLaks4Vlp4N0J1SStBak8vS2Y0VUtIeE1UT0UzNXVhSGRQSW15a0dYTUdwSWM5RTFhUkdHS0RJRTJpUFB0YW1FbWlaK1BFcVFBd044SHFHaVlWYWk0d3NxeHNmeG9BPT0hdjE=?share_link_id=868670582662)
 
 ---
 
