@@ -122,13 +122,8 @@ Nuestra solución se diferenciará porque está pensada **a partir de las necesi
 - [Backlog del Producto](https://github.com/orgs/COLE-CO/projects/4)
 
 ### 3.3 Sprint 1 Planning
-Detalle de las historias de usuario asignadas para el **Sprint 1**.
 
-Cada historia debe incluir:
-- Lista de tareas
-- Criterios de aceptación
-- Estimación de esfuerzo
-- Responsable
+- [Historias de Usuario a realizar en el Sprint 1](github.com/orgs/COLE-CO/projects/4)
 
 ---
 
