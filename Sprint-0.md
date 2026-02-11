@@ -123,7 +123,7 @@ Nuestra solución se diferenciará porque está pensada **a partir de las necesi
 
 ### 3.3 Sprint 1 Planning
 
-- [Historias de Usuario a realizar en el Sprint 1](github.com/orgs/COLE-CO/projects/4)
+- [Historias de Usuario a realizar en el Sprint 1](https://github.com/orgs/COLE-CO/projects/4/views/1?filterQuery=label%3A%22Sprint+1%22)
 
 ---
 
