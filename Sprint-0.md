@@ -457,7 +457,7 @@ Esta separación permite mejorar la mantenibilidad, escalabilidad y evolución f
 
 ### 4.5 Diagrama de Componentes del Sistema
 
-[Diagrma de Componentes](https://miro.com/welcomeonboard/b0loVWlFa1JmOXJhV1VZRUl2M3ZZVTlYdVYrem5RcHNxbzFtc3kxSEVjaVdWZlVFSGhKcmpVZHBLaks4Vlp4N0J1SStBak8vS2Y0VUtIeE1UT0UzNXVhSGRQSW15a0dYTUdwSWM5RTFhUkdHS0RJRTJpUFB0YW1FbWlaK1BFcVFBd044SHFHaVlWYWk0d3NxeHNmeG9BPT0hdjE=?share_link_id=868670582662)
+[Diagrma de Componentes](https://miro.com/app/board/uXjVGCLiAaU=/?share_link_id=107971990479)
 
 ---
 
