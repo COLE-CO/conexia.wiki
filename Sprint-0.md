@@ -348,6 +348,11 @@ Representa los eventos de comunicación generados por el sistema.
 
 [Diagrama Entidad Relación](https://miro.com/app/board/uXjVGDdvNKI=/?focusWidget=3458764644104707977)
 
+<img width="1245" height="842" alt="image" src="https://github.com/user-attachments/assets/6359688b-2489-4294-9c1c-9a9054433c08" />
+<img width="1676" height="775" alt="image" src="https://github.com/user-attachments/assets/53158c04-50b7-4dfe-9089-98f3a30a898a" />
+<img width="1761" height="731" alt="image" src="https://github.com/user-attachments/assets/95330958-150b-4162-9e7f-45e65e5ca65c" />
+
+
 ### 4.4 Descripción de los Componentes
 Arquitectura orientada a microservicios, implementada inicialmente bajo un enfoque modular desacoplado, permitiendo una evolución progresiva hacia microservicios completos, donde cada componente representa una unidad funcional independiente, con responsabilidades claras y comunicación mediante interfaces bien definidas (APIs).
 
@@ -458,6 +463,9 @@ Esta separación permite mejorar la mantenibilidad, escalabilidad y evolución f
 ### 4.5 Diagrama de Componentes del Sistema
 
 [Diagrma de Componentes](https://miro.com/app/board/uXjVGCLiAaU=/?share_link_id=107971990479)
+
+<img width="985" height="609" alt="image" src="https://github.com/user-attachments/assets/a1e1c9e4-c3d7-4192-9bad-2f987b595e0a" />
+
 
 ---
 
