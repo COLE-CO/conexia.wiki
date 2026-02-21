@@ -1,6 +1,7 @@
-# Welcome to the Project wiki!
+# Bienvenido a la Wiki del Proyecto!
 
-## Project description
+## Descripción del Proyecto
 
-## Main documentation
+## Documentación Principal
 * [Sprint 0](Sprint-0)
+* [Sprint 1](Sprint-1)
