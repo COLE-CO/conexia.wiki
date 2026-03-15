@@ -34,24 +34,226 @@ El sector LegalTech está en su mejor momento debido a la digitalización de los
 * El Abogado que opera el sistema: Es el que lo usa todo el día. Quiere que el sistema sea rápido, que encuentre los documentos de una y que la interfaz sea limpia para no perder tiempo.
 * Comportamiento: Son clientes que no perdonan errores técnicos. Valoran mucho las búsquedas rápidas y que la plataforma responda bien incluso con miles de registros en la base de datos.
 
-# Diseño de casos de Pruebas Funcionales
+# Casos de Pruebas (CP) – Sprint 1
 
-## Casos de Pruebas (CP)
+## Diseño de Casos de Prueba
 
-* **Casos de Pruebas**
-    * Las historias de usuario (*HU*) del Sprint 1 tienen criterios de aceptación y CP funcional asociados en la herramienta de gestión de proyectos.
-    * Los CP se insertan asociados a las historias de usuario y a sus criterios de aceptación.
-    * Los criterios de aceptación se redactan de forma similar al siguiente ejemplo: *"Dada la situación xxxxx, cuándo se produce el xxxxx acontecimiento debe pasar xxxxx"*.
+Las historias de usuario (HU) del Sprint 1 cuentan con criterios de aceptación definidos en la herramienta de gestión de proyectos.  
+A partir de dichos criterios se diseñaron los casos de prueba funcionales (CP) con el objetivo de validar que el sistema cumpla con los requisitos definidos.
 
-* **Ejecución de Pruebas y Reporte de Errores**
-    * ¿Hay alguna evidencia de que los casos de prueba diseñados se hayan ejecutado?
-    * ¿Hay reporte de errores? Los errores deben verse reflejados como bugs en la herramienta de gestión de proyectos en caso de encontrar alguno al ejecutar los casos de prueba, cuya ejecución debe estar igualmente documentada.
+Cada caso de prueba está asociado a:
 
-* **Conexión HU-CP-Errores**
-    * ¿Se evidencia conexión lógica entre historia de usuario, caso de prueba y reporte de error?
-    * Los casos de prueba deben de estar asociados a los requisitos, y no probar cualquier cosa solo por probar.
+- Una **Historia de Usuario (HU)**
+- Un **Criterio de Aceptación (CA)**
+- Un **resultado esperado**
+
+Los criterios de aceptación se redactan utilizando la estructura:
+
+Dado que ocurre una situación inicial  
+Cuando se realiza una acción  
+Entonces el sistema debe producir un resultado esperado.
 
 ---
+
+# HU-001 – Subir balance de las empresas clientes
+
+## Historia de Usuario
+
+Como usuario del módulo **Family Office**  
+Quiero subir balances financieros de las empresas clientes  
+Para gestionar y registrar la información financiera dentro del sistema.
+
+---
+
+## Criterios de aceptación
+
+### CA-01 Subida de archivo
+
+Dado que el usuario está autenticado en el sistema  
+Cuando accede al módulo de balances y selecciona un archivo  
+Entonces el sistema debe permitir cargar el balance correctamente.
+
+### CA-02 Listado de balances
+
+Dado que existen balances cargados en el sistema  
+Cuando el usuario accede al listado de balances  
+Entonces el sistema debe mostrar todos los balances registrados.
+
+---
+
+## Casos de prueba
+
+### CP-01 Subida de balance
+
+| Campo | Descripción |
+|------|-------------|
+| Historia de Usuario | HU-001 |
+| Criterio de aceptación | CA-01 |
+| Descripción | Verificar que el usuario puede subir un balance correctamente |
+| Precondición | Usuario autenticado |
+| Pasos | 1. Iniciar sesión <br> 2. Acceder al módulo Family Office <br> 3. Seleccionar empresa <br> 4. Subir archivo de balance |
+| Resultado esperado | El sistema registra el balance correctamente |
+| Resultado obtenido | *(Agregar después de ejecutar la prueba)* |
+| Evidencia | *(Agregar captura de pantalla)* |
+
+---
+
+### CP-02 Visualización de balances
+
+| Campo | Descripción |
+|------|-------------|
+| Historia de Usuario | HU-001 |
+| Criterio de aceptación | CA-02 |
+| Descripción | Verificar que los balances cargados aparecen en el listado |
+| Precondición | Existe al menos un balance registrado |
+| Pasos | 1. Iniciar sesión <br> 2. Acceder al módulo Family Office <br> 3. Ver listado de balances |
+| Resultado esperado | Se muestran los balances cargados |
+| Resultado obtenido | *(Agregar después de ejecutar la prueba)* |
+| Evidencia | *(Agregar captura de pantalla)* |
+
+---
+
+# HU-014 – Barra lateral de navegación principal
+
+## Historia de Usuario
+
+Como usuario del sistema  
+Quiero una barra lateral de navegación  
+Para acceder rápidamente a las diferentes secciones del sistema.
+
+---
+
+## Criterios de aceptación
+
+### CA-01 Visualización de sidebar
+
+Dado que el usuario accede al sistema  
+Cuando se carga la interfaz principal  
+Entonces el sistema debe mostrar la barra lateral de navegación.
+
+### CA-02 Navegación entre secciones
+
+Dado que el usuario visualiza la barra lateral  
+Cuando selecciona una opción del menú  
+Entonces el sistema debe redirigir a la sección correspondiente.
+
+---
+
+## Casos de prueba
+
+### CP-03 Visualización de la barra lateral
+
+| Campo | Descripción |
+|------|-------------|
+| Historia de Usuario | HU-014 |
+| Criterio de aceptación | CA-01 |
+| Descripción | Verificar que la barra lateral aparece correctamente |
+| Precondición | Usuario autenticado |
+| Pasos | 1. Iniciar sesión <br> 2. Acceder al sistema |
+| Resultado esperado | La barra lateral se muestra en la interfaz |
+| Resultado obtenido | *(Agregar después de ejecutar la prueba)* |
+| Evidencia | *(Agregar captura de pantalla)* |
+
+---
+
+### CP-04 Navegación entre secciones
+
+| Campo | Descripción |
+|------|-------------|
+| Historia de Usuario | HU-014 |
+| Criterio de aceptación | CA-02 |
+| Descripción | Verificar que la navegación mediante la barra lateral funciona correctamente |
+| Precondición | Usuario autenticado |
+| Pasos | 1. Seleccionar una opción del menú lateral |
+| Resultado esperado | El sistema redirige a la sección correspondiente |
+| Resultado obtenido | *(Agregar después de ejecutar la prueba)* |
+| Evidencia | *(Agregar captura de pantalla)* |
+
+---
+
+# HU-015 – Paleta de colores consistente
+
+## Historia de Usuario
+
+Como usuario del sistema  
+Quiero que la interfaz mantenga una paleta de colores consistente  
+Para mejorar la experiencia visual y la usabilidad.
+
+---
+
+## Criterios de aceptación
+
+### CA-01 Consistencia visual
+
+Dado que el usuario navega por el sistema  
+Cuando accede a diferentes secciones de la aplicación  
+Entonces la interfaz debe mantener una paleta de colores consistente.
+
+---
+
+## Caso de prueba
+
+### CP-05 Consistencia de la interfaz
+
+| Campo | Descripción |
+|------|-------------|
+| Historia de Usuario | HU-015 |
+| Criterio de aceptación | CA-01 |
+| Descripción | Verificar que la interfaz mantiene una paleta de colores consistente |
+| Precondición | Aplicación en ejecución |
+| Pasos | 1. Iniciar sesión <br> 2. Navegar entre diferentes módulos |
+| Resultado esperado | La paleta de colores se mantiene consistente |
+| Resultado obtenido | *(Agregar después de ejecutar la prueba)* |
+| Evidencia | *(Agregar captura de pantalla)* |
+
+---
+
+# Ejecución de pruebas
+
+La ejecución de los casos de prueba debe quedar documentada mediante evidencia visual (capturas de pantalla o videos).
+
+| Caso de prueba | Resultado | Evidencia |
+|---------------|-----------|-----------|
+| CP-01 | *(Pendiente)* | *(Agregar captura)* |
+| CP-02 | *(Pendiente)* | *(Agregar captura)* |
+| CP-03 | *(Pendiente)* | *(Agregar captura)* |
+| CP-04 | *(Pendiente)* | *(Agregar captura)* |
+| CP-05 | *(Pendiente)* | *(Agregar captura)* |
+
+---
+
+# Reporte de errores
+
+Si durante la ejecución de los casos de prueba se detectan fallos, estos deben registrarse como **bugs** en la herramienta de gestión del proyecto.
+
+| Bug ID | Caso de prueba asociado | Descripción | Estado |
+|-------|------------------------|-------------|-------|
+| BUG-01 | *(CP relacionado)* | *(Descripción del error encontrado)* | Abierto |
+
+En caso de no detectarse errores durante la ejecución de las pruebas se registrará lo siguiente:
+
+"Durante la ejecución de los casos de prueba no se identificaron errores críticos en las funcionalidades implementadas."
+
+---
+
+# Conexión HU – CP – Bugs
+
+Existe una relación directa entre los elementos del proceso de validación:
+
+Historia de Usuario → Criterio de Aceptación → Caso de Prueba → Bug (en caso de error)
+
+## Ejemplo de trazabilidad
+
+HU-001 Subir balance de empresas clientes  
+- CA-01 Subida de archivo → CP-01  
+- CA-02 Listado de balances → CP-02  
+
+HU-014 Barra lateral de navegación  
+- CA-01 Visualización sidebar → CP-03  
+- CA-02 Navegación entre secciones → CP-04  
+
+HU-015 Paleta de colores consistente  
+- CA-01 Consistencia visual → CP-05
 
 # Calidad del Software
 
