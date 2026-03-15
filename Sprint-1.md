@@ -1,33 +1,38 @@
-# Sprint 1 - Primera Versión del Caso de Negocio
+# Conexia: LegalTech Solutions
 
-## Sección 1. Descripción del Negocio
-* **Descripción del Negocio**
-    * Breve descripción del negocio para el que están trabajando.
-* **Misión y Visión**
-    * Dirección para el negocio a largo plazo.
-    * Coherencia con la solución propuesta.
-    * Claridad con la propuesta de valor.
+## 1. Descripción del Negocio
+Conexia es un proyecto de software tipo SaaS (Software as a Service) enfocado en el sector LegalTech. Nuestra meta es automatizar el flujo de trabajo de las firmas de abogados mediante una plataforma que centraliza expedientes, contratos y procesos legales. No estamos haciendo un CRUD básico; estamos montando una solución que garantiza la integridad de la data y la trazabilidad de cada movimiento jurídico en un entorno web seguro.
 
-## Sección 2. Análisis del Mercado
-* **Investigación de mercado**
-    * Profundidad y amplitud de la investigación.
-    * ¿Se muestran fuentes fiables y actualizadas?
-* **Segmentación del Mercado**
-    * Claridad en la segmentación del mercado.
-    * ¿Se identifican segmentos específicos y sus necesidades?
-* **Clientes Objetivo**
-    * Comprensión profunda de los clientes objetivo.
-    * ¿Se muestran insights relevantes sobre sus comportamientos y preferencias?
-
-## Sección 3. Producto o Servicio
-* **Descripción del Producto / Servicio**
-    * Claridad en la descripción de características y funcionalidades.
-    * ¿Se muestra cómo el producto / servicio resuelve el problema del cliente?
-* **Propuesta de Valor**
-    * Claridad en la propuesta de valor.
-    * ¿Se destacan los beneficios clave para el cliente?
+A diferencia de otros sistemas viejos o genéricos, Conexia está optimizado para el flujo real de un abogado, priorizando la seguridad de la información y una experiencia de usuario que no sea un dolor de cabeza para gente que no es del área técnica.
 
 ---
+
+### Misión
+Desarrollar herramientas de software con estándares de alta ingeniería para que las firmas de abogados dejen de depender de procesos manuales, asegurando que su información esté protegida, disponible y siempre sea precisa.
+
+### Visión
+Para el 2030, queremos que la arquitectura de Conexia sea el estándar tecnológico en el sector legal de la región, liderando la transición de las firmas tradicionales hacia una verdadera infraestructura digital escalable.
+
+### Propuesta de Valor
+Nuestra ventaja competitiva es el stack: usamos FastAPI y PostgreSQL para blindar la seguridad y el manejo de los datos, junto con React para entregar una interfaz rápida y reactiva. Básicamente, resolvemos el problema de las fugas de información y el desorden administrativo con una plataforma robusta y fácil de usar.
+
+---
+
+## 2. Análisis del Mercado
+
+### Investigación de Mercado
+El sector LegalTech está en su mejor momento debido a la digitalización de los procesos judiciales. Investigamos y la demanda de software que cumpla con seguridad de datos y disponibilidad en la nube ha subido casi un 18%. Las firmas ya se dieron cuenta de que los sistemas locales están mandados a recoger y están buscando migrar a la nube.
+* Fuentes: Reportes de Justicia Digital 2025 y datos de servicios digitales de la Cámara de Comercio.
+
+### Segmentación del Mercado
+* Firmas Boutique: Despachos pequeños pero con casos pesados que necesitan seguridad nivel pro y control de acceso por roles (que nadie vea lo que no le toca).
+* Abogados Independientes: Profesionales que necesitan tener toda su oficina en el navegador para trabajar desde cualquier lado.
+* Departamentos Jurídicos de Empresas: Equipos que necesitan auditar procesos y sacar reportes de cumplimiento sin dar tantas vueltas.
+
+### Clientes Objetivo 
+* El Socio de la Firma: Es el que toma la decisión. Le preocupa el cumplimiento legal y que no se le pierda la data. Valora que el sistema sea estable y no se caiga.
+* El Abogado que opera el sistema: Es el que lo usa todo el día. Quiere que el sistema sea rápido, que encuentre los documentos de una y que la interfaz sea limpia para no perder tiempo.
+* Comportamiento: Son clientes que no perdonan errores técnicos. Valoran mucho las búsquedas rápidas y que la plataforma responda bien incluso con miles de registros en la base de datos.
 
 # Diseño de casos de Pruebas Funcionales
 
