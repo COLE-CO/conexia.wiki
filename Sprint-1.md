@@ -1,28 +1,34 @@
 # Conexia: LegalTech Solutions
 
 ## 1. Descripción del Negocio
-Conexia es un proyecto de software tipo SaaS (Software as a Service) enfocado en el sector LegalTech. Nuestra meta es automatizar el flujo de trabajo de las firmas de abogados mediante una plataforma que centraliza expedientes, contratos y procesos legales. No estamos haciendo un CRUD básico; estamos montando una solución que garantiza la integridad de la data y la trazabilidad de cada movimiento jurídico en un entorno web seguro.
 
-A diferencia de otros sistemas viejos o genéricos, Conexia está optimizado para el flujo real de un abogado, priorizando la seguridad de la información y una experiencia de usuario que no sea un dolor de cabeza para gente que no es del área técnica.
+### **¿Qué es Conexia?**
+**Conexia** es una plataforma SaaS de **gestión financiera especializada para el sector LegalTech**. Está diseñada para los equipos contables y financieros que operan dentro de las firmas de abogados, permitiéndoles centralizar, auditar y gestionar la información económica de los expedientes y la firma en un solo lugar.
+
+A diferencia de un software contable genérico, **Conexia** entiende el flujo de una firma jurídica. Facilita la **administración de Family Offices** y la trazabilidad de balances, garantizando que el contador de la firma tenga control total sobre la data financiera sin depender de procesos manuales o correos dispersos.
+
+
 
 ---
 
-### Misión
-Desarrollar herramientas de software con estándares de alta ingeniería para que las firmas de abogados dejen de depender de procesos manuales, asegurando que su información esté protegida, disponible y siempre sea precisa.
+### **Misión**
+Dotar a los departamentos contables de las firmas de abogados con herramientas de **alta ingeniería** que automaticen la gestión de balances y reportes, asegurando la integridad de la información financiera y optimizando los tiempos de respuesta ante socios y clientes.
 
-### Visión
-Para el 2030, queremos que la arquitectura de Conexia sea el estándar tecnológico en el sector legal de la región, liderando la transición de las firmas tradicionales hacia una verdadera infraestructura digital escalable.
+### **Visión**
+Para el 2030, ser la infraestructura digital estándar para la gestión financiera en el sector legal, permitiendo que las firmas de abogados operen con una precisión contable de nivel internacional.
 
-### Propuesta de Valor
-Nuestra ventaja competitiva es el stack: usamos FastAPI y PostgreSQL para blindar la seguridad y el manejo de los datos, junto con React para entregar una interfaz rápida y reactiva. Básicamente, resolvemos el problema de las fugas de información y el desorden administrativo con una plataforma robusta y fácil de usar.
+### **Propuesta de Valor**
+Optimizamos la labor del contador dentro de la firma jurídica mediante:
+* **Control Especializado:** Gestión de balances por empresa o cliente (Family Office) con separación estricta de datos.
+* **Seguridad de Grado Legal:** Almacenamiento cifrado en **AWS S3** para estados financieros, protegidos por una arquitectura robusta en **FastAPI**.
+* **Eficiencia Operativa:** Eliminación del desorden de archivos mediante una interfaz en **React** que centraliza toda la "fuente de verdad" financiera de la firma.
 
 ---
 
 ## 2. Análisis del Mercado
 
-### Investigación de Mercado
-El sector LegalTech está en su mejor momento debido a la digitalización de los procesos judiciales. Investigamos y la demanda de software que cumpla con seguridad de datos y disponibilidad en la nube ha subido casi un 18%. Las firmas ya se dieron cuenta de que los sistemas locales están mandados a recoger y están buscando migrar a la nube.
-* Fuentes: Reportes de Justicia Digital 2025 y datos de servicios digitales de la Cámara de Comercio.
+### **Contexto y Oportunidad**
+Las firmas de abogados modernas manejan grandes volúmenes de dinero y activos de terceros, lo que exige una contabilidad impecable. El mercado actual carece de herramientas que unan la seguridad jurídica con la precisión contable, dejando a los contadores de estas firmas usando herramientas obsoletas o manuales.
 
 ### Segmentación del Mercado
 * Firmas Boutique: Despachos pequeños pero con casos pesados que necesitan seguridad nivel pro y control de acceso por roles (que nadie vea lo que no le toca).
@@ -30,9 +36,9 @@ El sector LegalTech está en su mejor momento debido a la digitalización de los
 * Departamentos Jurídicos de Empresas: Equipos que necesitan auditar procesos y sacar reportes de cumplimiento sin dar tantas vueltas.
 
 ### Clientes Objetivo 
-* El Socio de la Firma: Es el que toma la decisión. Le preocupa el cumplimiento legal y que no se le pierda la data. Valora que el sistema sea estable y no se caiga.
-* El Abogado que opera el sistema: Es el que lo usa todo el día. Quiere que el sistema sea rápido, que encuentre los documentos de una y que la interfaz sea limpia para no perder tiempo.
-* Comportamiento: Son clientes que no perdonan errores técnicos. Valoran mucho las búsquedas rápidas y que la plataforma responda bien incluso con miles de registros en la base de datos.
+### **Perfiles de Usuario (Insights)**
+* **Contador de la Firma:** Su prioridad es la veracidad y la carga rápida de balances.
+* **Socio de la Firma (Abogado):** Necesita visibilidad de los estados financieros de sus clientes de forma segura y organizada.
 
 # Casos de Pruebas (CP) – Sprint 1
 
@@ -61,23 +67,20 @@ Para gestionar y registrar la información financiera dentro del sistema.
 
 ## Criterios de aceptación
 
-### CA-01 Subida de archivo
+### CA-01 Selección de entidad
 
-Dado que el usuario está autenticado en el sistema  
-Cuando accede al módulo de balances y selecciona un archivo  
-Entonces el sistema debe permitir cargar el balance correctamente.
+El sistema debe mostrar un listado desplegable para seleccionar la empresa cliente antes de habilitar la carga.
 
-### CA-02 Listado de balances
+### CA-02 Validación de selección
 
-Dado que existen balances cargados en el sistema  
-Cuando el usuario accede al listado de balances  
-Entonces el sistema debe mostrar todos los balances registrados.
+Se debe impedir la subida de archivos si no hay una empresa seleccionada, mostrando el mensaje: "Se debe seleccionar una empresa antes".
 
 ---
 
 ## Casos de prueba
 
-### CP-01 Subida de balance
+### CP-01 Selección de entidad
+
 
 | Campo | Descripción |
 |------|-------------|
