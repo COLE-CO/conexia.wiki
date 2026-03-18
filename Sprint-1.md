@@ -1,6 +1,6 @@
-# Conexia: LegalTech Solutions
+# Conexia
 
-## 1. Descripción del Negocio
+# 1. Descripción del Negocio
 
 ### **¿Qué es Conexia?**
 **Conexia** es una plataforma SaaS de **gestión financiera especializada para el sector LegalTech**. Está diseñada para los equipos contables y financieros que operan dentro de las firmas de abogados, permitiéndoles centralizar, auditar y gestionar la información económica de los expedientes y la firma en un solo lugar.
@@ -35,12 +35,12 @@ Las firmas de abogados modernas manejan grandes volúmenes de dinero y activos d
 * Abogados Independientes: Profesionales que necesitan tener toda su oficina en el navegador para trabajar desde cualquier lado.
 * Departamentos Jurídicos de Empresas: Equipos que necesitan auditar procesos y sacar reportes de cumplimiento sin dar tantas vueltas.
 
-### Clientes Objetivo 
+## Clientes Objetivo 
 ### **Perfiles de Usuario (Insights)**
 * **Contador de la Firma:** Su prioridad es la veracidad y la carga rápida de balances.
 * **Socio de la Firma (Abogado):** Necesita visibilidad de los estados financieros de sus clientes de forma segura y organizada.
 
-# Casos de Pruebas (CP) – Sprint 1
+### Casos de Pruebas (CP) – Sprint 1
 
 ## Diseño de Casos de Prueba
 
