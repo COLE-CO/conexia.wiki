@@ -38,7 +38,7 @@ El sector LegalTech está en su mejor momento debido a la digitalización de los
 
 ## Diseño de Casos de Prueba
 
-Las historias de usuario (HU) del Sprint 1 cuentan con criterios de aceptación definidos en la herramienta de gestión de proyectos.  
+Las historias de usuario (HU) del Sprint 1 cuentan con criterios de aceptación definidos en el [backlog](https://github.com/orgs/COLE-CO/projects/4/views/1?filterQuery=label%3A%22Sprint+1%22).  
 A partir de dichos criterios se diseñaron los casos de prueba funcionales (CP) con el objetivo de validar que el sistema cumpla con los requisitos definidos.
 
 Cada caso de prueba está asociado a:
