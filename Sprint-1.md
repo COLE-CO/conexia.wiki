@@ -47,12 +47,6 @@ Cada caso de prueba está asociado a:
 - Un **Criterio de Aceptación (CA)**
 - Un **resultado esperado**
 
-Los criterios de aceptación se redactan utilizando la estructura:
-
-Dado que ocurre una situación inicial  
-Cuando se realiza una acción  
-Entonces el sistema debe producir un resultado esperado.
-
 ---
 
 # HU-001 – Subir balance de las empresas clientes
