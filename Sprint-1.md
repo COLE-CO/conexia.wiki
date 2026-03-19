@@ -2,26 +2,24 @@
 
 # 1. Descripción del Negocio
 
-### **¿Qué es Conexia?**
-**Conexia** es una plataforma SaaS de **gestión financiera especializada para el sector LegalTech**. Está diseñada para los equipos contables y financieros que operan dentro de las firmas de abogados, permitiéndoles centralizar, auditar y gestionar la información económica de los expedientes y la firma en un solo lugar.
+### ¿Qué es Conexia?
+Conexia es una plataforma SaaS de gestión financiera especializada para el sector LegalTech. Está diseñada para los equipos contables y financieros que operan dentro de las firmas de abogados, permitiéndoles centralizar, auditar y gestionar la información económica de sus portafolios de clientes y de la propia firma en un solo lugar.
 
-A diferencia de un software contable genérico, **Conexia** entiende el flujo de una firma jurídica. Facilita la **administración de Family Offices** y la trazabilidad de balances, garantizando que el contador de la firma tenga control total sobre la data financiera sin depender de procesos manuales o correos dispersos.
-
-
-
----
+A diferencia de un software contable genérico, Conexia entiende el flujo de una firma jurídica. Facilita la administración de estructuras complejas como Family Offices y la trazabilidad de balances, garantizando que el contador de la firma tenga control total sobre la data financiera sin depender de procesos manuales o correos dispersos.
 
 ### **Misión**
-Dotar a los departamentos contables de las firmas de abogados con herramientas de **alta ingeniería** que automaticen la gestión de balances y reportes, asegurando la integridad de la información financiera y optimizando los tiempos de respuesta ante socios y clientes.
+
+Dotar a los departamentos contables de las firmas de abogados con herramientas de alta ingeniería que automaticen la gestión de balances y reportes, asegurando la integridad de la información financiera y optimizando los tiempos de respuesta ante socios y clientes.
 
 ### **Visión**
-Para el 2030, ser la infraestructura digital estándar para la gestión financiera en el sector legal, permitiendo que las firmas de abogados operen con una precisión contable de nivel internacional.
+
+Para el 2030, ser la infraestructura SaaS estándar para la gestión financiera en el sector legal, permitiendo que las firmas de abogados operen con una precisión contable de nivel internacional.
 
 ### **Propuesta de Valor**
 Optimizamos la labor del contador dentro de la firma jurídica mediante:
-* **Control Especializado:** Gestión de balances por empresa o cliente (Family Office) con separación estricta de datos.
-* **Seguridad de Grado Legal:** Almacenamiento cifrado en **AWS S3** para estados financieros, protegidos por una arquitectura robusta en **FastAPI**.
-* **Eficiencia Operativa:** Eliminación del desorden de archivos mediante una interfaz en **React** que centraliza toda la "fuente de verdad" financiera de la firma.
+* **Control Especializado:** Gestión de balances por empresa o cliente (Family Office) con separación estricta de datos mediante arquitectura multi-tenant.
+* **Seguridad de Grado Legal:** Almacenamiento cifrado en AWS S3 para estados financieros, protegidos por una arquitectura robusta en FastAPI.
+* **Eficiencia Operativa:** Eliminación del desorden de archivos mediante una interfaz moderna en React que centraliza toda la "fuente de verdad" financiera de la firma.
 
 ---
 
