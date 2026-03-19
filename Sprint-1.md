@@ -42,9 +42,9 @@ El mercado objetivo se concentra en organizaciones que requieren aislamiento est
 
 ****Prioridad:**** Control absoluto sobre quién entra al sistema y garantía de que las políticas de seguridad (como el cambio obligatorio de contraseñas) se cumplan.
 
-* ****Contador Especializado (contador_family_office / contador_cole_co):****
+* ****Contador Especializado:****
 
-**** Rol: **** El operador diario. Entra al sistema, selecciona la empresa/cliente sobre la que va a trabajar y gestiona sus estados financieros (mensuales y anuales).
+****Rol:**** El operador diario. Entra al sistema, selecciona la empresa/cliente sobre la que va a trabajar y gestiona sus estados financieros (mensuales y anuales).
 
 ****Prioridad:**** Carga rápida de balances, interfaz sin fricciones que le permita cambiar fácilmente de cliente y certeza de que el historial documental no se perderá ni se mezclará con el de otras áreas.
 
