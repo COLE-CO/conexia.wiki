@@ -63,169 +63,169 @@ Cada caso de prueba está asociado a:
 
 ---
 
-# HU-001 – Subir balance de las empresas clientes
+## Índice
 
-## Historia de Usuario
-
-Como usuario del módulo **Family Office**  
-Quiero subir balances financieros de las empresas clientes  
-Para gestionar y registrar la información financiera dentro del sistema.
-
----
-
-## Criterios de aceptación
-
-### CA-01 Selección de entidad
-
-El sistema debe mostrar un listado desplegable para seleccionar la empresa cliente antes de habilitar la carga.
-
-### CA-02 Validación de selección
-
-Se debe impedir la subida de archivos si no hay una empresa seleccionada, mostrando el mensaje: "Se debe seleccionar una empresa antes".
+- [Módulo de Autenticación](#módulo-de-autenticación)
+  - [HU-AUTH: Login y Control de Acceso](#hu-auth-login-y-control-de-acceso)
+- [EPIC: Experiencia de Usuario y Visualización de Información](#epic-experiencia-de-usuario-y-visualización-de-información)
+  - [HU-014: Barra Lateral de Navegación Principal](#hu-014-barra-lateral-de-navegación-principal)
+  - [HU-015: Paleta de Colores Consistente](#hu-015-paleta-de-colores-consistente)
+  - [HU-017: Dashboard de Resumen Operativo](#hu-017-dashboard-de-resumen-operativo)
+  - [HU-019: Módulo de Configuración de Perfil y Preferencias](#hu-019-módulo-de-configuración-de-perfil-y-preferencias)
+- [EPIC: Gestión Contable Family Office](#epic-gestión-contable-family-office)
+  - [HU-001: Subir Balance de las Empresas Clientes](#hu-001-subir-balance-de-las-empresas-clientes)
+  - [HU-004: Organización de Información Contable por Empresa](#hu-004-organización-de-información-contable-por-empresa)
+  - [HU-005: Historial de Balances por Empresa Cliente](#hu-005-historial-de-balances-por-empresa-cliente)
+  - [HU-010: Gestión de Vencimientos](#hu-010-gestión-de-vencimientos)
+- [Resumen de Ejecución](#resumen-de-ejecución)
 
 ---
 
-## Casos de prueba
+## Módulo de Autenticación
 
-### CP-01 Selección de entidad
+### HU-AUTH: Login y Control de Acceso
 
+> *Como Usuario, quiero poder ingresar a la plataforma con mi correo y contraseña para acceder a mis funciones y asegurar que mi información esté protegida.*
 
-| Campo | Descripción |
-|------|-------------|
-| Historia de Usuario | HU-001 |
-| Criterio de aceptación | CA-01 |
-| Descripción | Verificar que el usuario puede subir un balance correctamente |
-| Precondición | Usuario autenticado |
-| Pasos | 1. Iniciar sesión <br> 2. Acceder al módulo Family Office <br> 3. Seleccionar empresa <br> 4. Subir archivo de balance |
-| Resultado esperado | El sistema registra el balance correctamente |
-| Resultado obtenido | *(Agregar después de ejecutar la prueba)* |
-| Evidencia | *(Agregar captura de pantalla)* |
+| ID | Criterio de Aceptación | Descripción del Caso | Datos de Entrada | Resultado Esperado | Resultado Obtenido | Estado | Evidencia |
+|----|----------------------|---------------------|-----------------|-------------------|-------------------|--------|-----------|
+| CP-AUTH-01 | Validación de credenciales | Login exitoso como Administrador | Correo y contraseña válidos de perfil Administrador | Acceso concedido, interfaz de Administrador cargada | [ COMPLETAR ] | [ COMPLETAR ] | [ COMPLETAR ] |
+| CP-AUTH-02 | Validación de credenciales | Login exitoso como Contador | Correo y contraseña válidos de perfil Contador | Acceso concedido, interfaz de Contador cargada | [ COMPLETAR ] | [ COMPLETAR ] | [ COMPLETAR ] |
+| CP-AUTH-03 | Control de errores | Login con contraseña incorrecta | Correo válido, contraseña incorrecta | Alerta clara: credenciales no coinciden, acceso denegado | [ COMPLETAR ] | [ COMPLETAR ] | [ COMPLETAR ] |
+| CP-AUTH-04 | Control de errores | Login con correo no registrado | Correo no registrado en el sistema | Alerta clara: credenciales no coinciden, acceso denegado | [ COMPLETAR ] | [ COMPLETAR ] | [ COMPLETAR ] |
+| CP-AUTH-05 | Cierre de sesión seguro | Cerrar sesión restringe acceso posterior | Usuario autenticado selecciona "Salir" | Sesión finalizada, acceso restringido hasta nueva autenticación | [ COMPLETAR ] | [ COMPLETAR ] | [ COMPLETAR ] |
 
 ---
 
-### CP-02 Visualización de balances
+## EPIC: Experiencia de Usuario y Visualización de Información
 
-| Campo | Descripción |
-|------|-------------|
-| Historia de Usuario | HU-001 |
-| Criterio de aceptación | CA-02 |
-| Descripción | Verificar que los balances cargados aparecen en el listado |
-| Precondición | Existe al menos un balance registrado |
-| Pasos | 1. Iniciar sesión <br> 2. Acceder al módulo Family Office <br> 3. Ver listado de balances |
-| Resultado esperado | Se muestran los balances cargados |
-| Resultado obtenido | *(Agregar después de ejecutar la prueba)* |
-| Evidencia | *(Agregar captura de pantalla)* |
+### HU-014: Barra Lateral de Navegación Principal
 
----
+> *Como Usuario, quiero una barra lateral desplegable con acceso a todas las secciones de la aplicación, para navegar rápidamente entre tareas contables y de tesorería.*
 
-# HU-014 – Barra lateral de navegación principal
-
-## Historia de Usuario
-
-Como usuario del sistema  
-Quiero una barra lateral de navegación  
-Para acceder rápidamente a las diferentes secciones del sistema.
+| ID | Criterio de Aceptación | Descripción del Caso | Datos de Entrada | Resultado Esperado | Resultado Obtenido | Estado | Evidencia |
+|----|----------------------|---------------------|-----------------|-------------------|-------------------|--------|-----------|
+| CP-014-01 | Ubicación y estado inicial | Barra lateral carga persistente al izquierdo al iniciar sesión | Usuario inicia sesión exitosamente | Barra lateral visible en costado izquierdo desde el inicio | [ COMPLETAR ] | [ COMPLETAR ] | [ COMPLETAR ] |
+| CP-014-02 | Control de visualización | Minimizar barra lateral con botón dedicado | Usuario hace clic en botón de minimizar barra | Barra lateral se colapsa, área de trabajo se expande | [ COMPLETAR ] | [ COMPLETAR ] | [ COMPLETAR ] |
+| CP-014-03 | Control de visualización | Expandir barra lateral minimizada | Barra colapsada, usuario hace clic en botón de expandir | Barra lateral se expande mostrando todos los ítems | [ COMPLETAR ] | [ COMPLETAR ] | [ COMPLETAR ] |
+| CP-014-04 | Indicador de sección activa | Sección activa resaltada visualmente en el menú | Usuario navega a la sección de Vencimientos | Ícono/nombre de Vencimientos resaltado en el menú | [ COMPLETAR ] | [ COMPLETAR ] | [ COMPLETAR ] |
 
 ---
 
-## Criterios de aceptación
+### HU-015: Paleta de Colores Consistente
 
-### CA-01 Visualización de sidebar
+> *Como usuario, quiero que la aplicación utilice una paleta de colores consistente y bien definida, para que la interfaz tenga una apariencia profesional y coherente.*
 
-Dado que el usuario accede al sistema  
-Cuando se carga la interfaz principal  
-Entonces el sistema debe mostrar la barra lateral de navegación.
-
-### CA-02 Navegación entre secciones
-
-Dado que el usuario visualiza la barra lateral  
-Cuando selecciona una opción del menú  
-Entonces el sistema debe redirigir a la sección correspondiente.
+| ID | Criterio de Aceptación | Descripción del Caso | Datos de Entrada | Resultado Esperado | Resultado Obtenido | Estado | Evidencia |
+|----|----------------------|---------------------|-----------------|-------------------|-------------------|--------|-----------|
+| CP-015-01 | Uniformidad en acciones | Todos los botones principales comparten el mismo color | Navegación por todos los módulos de la aplicación | Color idéntico en todos los botones de acción principal | [ COMPLETAR ] | [ COMPLETAR ] | [ COMPLETAR ] |
+| CP-015-02 | Legibilidad y contraste | Fondos neutros garantizan legibilidad del texto | Revisión visual de áreas de trabajo y fondos de módulos | Texto contable claramente legible sobre fondos neutros | [ COMPLETAR ] | [ COMPLETAR ] | [ COMPLETAR ] |
 
 ---
 
-## Casos de prueba
+### HU-017: Dashboard de Resumen Operativo
 
-### CP-03 Visualización de la barra lateral
+> *Como Usuario, quiero una pantalla principal que centralice los conteos de tareas, obligaciones y pagos, para tener una visión rápida de los pendientes más urgentes.*
 
-| Campo | Descripción |
-|------|-------------|
-| Historia de Usuario | HU-014 |
-| Criterio de aceptación | CA-01 |
-| Descripción | Verificar que la barra lateral aparece correctamente |
-| Precondición | Usuario autenticado |
-| Pasos | 1. Iniciar sesión <br> 2. Acceder al sistema |
-| Resultado esperado | La barra lateral se muestra en la interfaz |
-| Resultado obtenido | *(Agregar después de ejecutar la prueba)* |
-| Evidencia | *(Agregar captura de pantalla)* |
+| ID | Criterio de Aceptación | Descripción del Caso | Datos de Entrada | Resultado Esperado | Resultado Obtenido | Estado | Evidencia |
+|----|----------------------|---------------------|-----------------|-------------------|-------------------|--------|-----------|
+| CP-017-01 | Métricas clave — Vencimientos próximos | Tarjeta de vencimientos próximos muestra total correcto | Sistema con obligaciones próximas a vencer registradas | Tarjeta muestra conteo actualizado de vencimientos próximos | [ COMPLETAR ] | [ COMPLETAR ] | [ COMPLETAR ] |
+| CP-017-02 | Métricas clave — Pagos pendientes | Tarjeta de pagos pendientes muestra total correcto | Sistema con pagos pendientes registrados | Tarjeta muestra conteo actualizado de pagos pendientes | [ COMPLETAR ] | [ COMPLETAR ] | [ COMPLETAR ] |
+| CP-017-03 | Métricas clave — Alertas vencidas | Tarjeta de alertas vencidas muestra total correcto | Sistema con alertas vencidas registradas | Tarjeta muestra conteo actualizado de alertas vencidas | [ COMPLETAR ] | [ COMPLETAR ] | [ COMPLETAR ] |
+| CP-017-04 | Navegación contextual — Obligación | Botón de creación redirige a formulario de Obligación | Usuario hace clic en botón "Nueva Obligación" en Dashboard | Redirección automática al formulario del módulo de Obligación | [ COMPLETAR ] | [ COMPLETAR ] | [ COMPLETAR ] |
+| CP-017-05 | Navegación contextual — Pago | Botón de creación redirige a formulario de Pago | Usuario hace clic en botón "Nuevo Pago" en Dashboard | Redirección automática al formulario del módulo de Pago | [ COMPLETAR ] | [ COMPLETAR ] | [ COMPLETAR ] |
 
 ---
 
-### CP-04 Navegación entre secciones
+### HU-019: Módulo de Configuración de Perfil y Preferencias
 
-| Campo | Descripción |
-|------|-------------|
-| Historia de Usuario | HU-014 |
-| Criterio de aceptación | CA-02 |
-| Descripción | Verificar que la navegación mediante la barra lateral funciona correctamente |
-| Precondición | Usuario autenticado |
-| Pasos | 1. Seleccionar una opción del menú lateral |
-| Resultado esperado | El sistema redirige a la sección correspondiente |
-| Resultado obtenido | *(Agregar después de ejecutar la prueba)* |
-| Evidencia | *(Agregar captura de pantalla)* |
+> *Como Usuario, quiero tener un módulo de configuración para actualizar mis datos personales y personalizar qué tipo de alertas quiero recibir.*
 
----
-
-# HU-015 – Paleta de colores consistente
-
-## Historia de Usuario
-
-Como usuario del sistema  
-Quiero que la interfaz mantenga una paleta de colores consistente  
-Para mejorar la experiencia visual y la usabilidad.
+| ID | Criterio de Aceptación | Descripción del Caso | Datos de Entrada | Resultado Esperado | Resultado Obtenido | Estado | Evidencia |
+|----|----------------------|---------------------|-----------------|-------------------|-------------------|--------|-----------|
+| CP-019-01 | Visualización de perfil | Sección de Configuración muestra datos del usuario activo | Usuario autenticado accede a Configuración | Nombre, Correo y Rol del usuario activo visibles | [ COMPLETAR ] | [ COMPLETAR ] | [ COMPLETAR ] |
+| CP-019-02 | Personalización de alertas — desactivar | Desactivar un tipo de alerta oculta elementos relacionados | Usuario desactiva alerta de "Vencimientos próximos" | Elementos de interfaz relacionados ocultos inmediatamente | [ COMPLETAR ] | [ COMPLETAR ] | [ COMPLETAR ] |
+| CP-019-03 | Personalización de alertas — activar | Reactivar un tipo de alerta muestra elementos relacionados | Usuario activa nuevamente alerta de "Vencimientos próximos" | Elementos de interfaz relacionados visibles de nuevo | [ COMPLETAR ] | [ COMPLETAR ] | [ COMPLETAR ] |
+| CP-019-04 | Aplicación de cambios | Guardar cambios persiste la configuración | Usuario modifica preferencias y presiona "Guardar cambios" | Cambios guardados, configuración actualizada exitosamente | [ COMPLETAR ] | [ COMPLETAR ] | [ COMPLETAR ] |
+| CP-019-05 | Aplicación de cambios | Configuración persistente tras cerrar y reabrir sesión | Usuario guarda cambios, cierra sesión y vuelve a ingresar | Preferencias guardadas se mantienen activas | [ COMPLETAR ] | [ COMPLETAR ] | [ COMPLETAR ] |
 
 ---
 
-## Criterios de aceptación
+## EPIC: Gestión Contable Family Office
 
-### CA-01 Consistencia visual
+### HU-001: Subir Balance de las Empresas Clientes
 
-Dado que el usuario navega por el sistema  
-Cuando accede a diferentes secciones de la aplicación  
-Entonces la interfaz debe mantener una paleta de colores consistente.
+> *Como contador del Family Office, quiero subir el balance general de cada empresa cliente, para centralizar su información contable.*
 
----
-
-## Caso de prueba
-
-### CP-05 Consistencia de la interfaz
-
-| Campo | Descripción |
-|------|-------------|
-| Historia de Usuario | HU-015 |
-| Criterio de aceptación | CA-01 |
-| Descripción | Verificar que la interfaz mantiene una paleta de colores consistente |
-| Precondición | Aplicación en ejecución |
-| Pasos | 1. Iniciar sesión <br> 2. Navegar entre diferentes módulos |
-| Resultado esperado | La paleta de colores se mantiene consistente |
-| Resultado obtenido | *(Agregar después de ejecutar la prueba)* |
-| Evidencia | *(Agregar captura de pantalla)* |
+| ID | Criterio de Aceptación | Descripción del Caso | Datos de Entrada | Resultado Esperado | Resultado Obtenido | Estado | Evidencia |
+|----|----------------------|---------------------|-----------------|-------------------|-------------------|--------|-----------|
+| CP-001-01 | Selección de entidad | Listado desplegable para seleccionar empresa disponible | Usuario autenticado accede al módulo de subida de balance | Desplegable con lista de empresas cliente visible | [ COMPLETAR ] | [ COMPLETAR ] | [ COMPLETAR ] |
+| CP-001-02 | Validación de selección | Intentar subir archivo sin empresa seleccionada | Ninguna empresa seleccionada, archivo .pdf adjunto | Mensaje: "Se debe seleccionar una empresa antes" | [ COMPLETAR ] | [ COMPLETAR ] | [ COMPLETAR ] |
+| CP-001-03 | Restricción de formato | Subir archivo con formato no permitido (.docx) | Empresa seleccionada, archivo .docx adjunto | Error de validación: solo se permiten .pdf y .xlsx | [ COMPLETAR ] | [ COMPLETAR ] | [ COMPLETAR ] |
+| CP-001-04 | Restricción de formato | Subir archivo con formato permitido (.pdf) | Empresa seleccionada, archivo .pdf válido adjunto | Archivo aceptado y proceso de carga iniciado | [ COMPLETAR ] | [ COMPLETAR ] | [ COMPLETAR ] |
+| CP-001-05 | Feedback de carga | Barra de progreso visible durante la carga | Empresa seleccionada, archivo .pdf en proceso de subida | Barra de progreso visible o indicador "Carga exitosa" | [ COMPLETAR ] | [ COMPLETAR ] | [ COMPLETAR ] |
+| CP-001-06 | Manejo de errores | Subir archivo corrupto o demasiado pesado | Archivo .pdf dañado o que excede el límite de tamaño | Mensaje de error claro bloqueando la subida | [ COMPLETAR ] | [ COMPLETAR ] | [ COMPLETAR ] |
 
 ---
 
-# Ejecución de pruebas
+### HU-004: Organización de Información Contable por Empresa
 
-La ejecución de los casos de prueba debe quedar documentada mediante evidencia visual (capturas de pantalla o videos).
+> *Como Contador del Family Office, quiero que toda la información contable esté organizada por empresa cliente, para evitar mezclar datos entre diferentes compañías.*
 
-| Caso de prueba | Resultado | Evidencia |
-|---------------|-----------|-----------|
-| CP-01 | *(Pendiente)* | *(Agregar captura)* |
-| CP-02 | *(Pendiente)* | *(Agregar captura)* |
-| CP-03 | *(Pendiente)* | *(Agregar captura)* |
-| CP-04 | *(Pendiente)* | *(Agregar captura)* |
-| CP-05 | *(Pendiente)* | *(Agregar captura)* |
+| ID | Criterio de Aceptación | Descripción del Caso | Datos de Entrada | Resultado Esperado | Resultado Obtenido | Estado | Evidencia |
+|----|----------------------|---------------------|-----------------|-------------------|-------------------|--------|-----------|
+| CP-004-01 | Contexto de trabajo inicial | Selección obligatoria de empresa al iniciar sesión | Usuario autenticado intenta acceder a módulos sin empresa seleccionada | Sistema bloquea acceso y obliga a seleccionar empresa cliente | [ COMPLETAR ] | [ COMPLETAR ] | [ COMPLETAR ] |
+| CP-004-02 | Identificador visual | Nombre de empresa permanece visible en encabezado | Empresa "ABC S.A." seleccionada, navegación entre módulos | Nombre "ABC S.A." visible en encabezado en todo momento | [ COMPLETAR ] | [ COMPLETAR ] | [ COMPLETAR ] |
+| CP-004-03 | Selector de cliente rápido | Cambiar empresa sin cerrar sesión | Empresa activa, usuario abre desplegable y selecciona otra empresa | Empresa cambia sin cerrar sesión, datos actualizados | [ COMPLETAR ] | [ COMPLETAR ] | [ COMPLETAR ] |
+| CP-004-04 | Personalización de documentos | PDF generado incluye nombre y logo de empresa | Empresa con logo seleccionada, usuario genera reporte | PDF incluye nombre y logo de la empresa en encabezado | [ COMPLETAR ] | [ COMPLETAR ] | [ COMPLETAR ] |
 
 ---
+
+### HU-005: Historial de Balances por Empresa Cliente
+
+> *Como Contador del Family Office, quiero tener una lista de todos los balances que he subido anteriormente para cada empresa, para poder ver las fechas y descargar los archivos si necesito revisar algo del pasado.*
+
+| ID | Criterio de Aceptación | Descripción del Caso | Datos de Entrada | Resultado Esperado | Resultado Obtenido | Estado | Evidencia |
+|----|----------------------|---------------------|-----------------|-------------------|-------------------|--------|-----------|
+| CP-005-01 | Orden cronológico | Balances ordenados de más reciente a más antiguo | Empresa con múltiples balances cargados en diferentes fechas | Lista ordenada de más reciente a más antiguo | [ COMPLETAR ] | [ COMPLETAR ] | [ COMPLETAR ] |
+| CP-005-02 | Sistema de filtros — por año | Filtrar balances por año específico | Filtro: año 2024 | Solo se muestran balances del año 2024 | [ COMPLETAR ] | [ COMPLETAR ] | [ COMPLETAR ] |
+| CP-005-03 | Sistema de filtros — por mes | Filtrar balances por mes | Filtro: mes Marzo | Solo se muestran balances del mes de Marzo | [ COMPLETAR ] | [ COMPLETAR ] | [ COMPLETAR ] |
+| CP-005-04 | Sistema de filtros — búsqueda | Buscar balance por palabra clave | Texto de búsqueda: "balance_general_2024" | Se muestra el balance que coincide con la búsqueda | [ COMPLETAR ] | [ COMPLETAR ] | [ COMPLETAR ] |
+| CP-005-05 | Gestión de errores y borrado | Eliminar balance solicita confirmación previa | Usuario selecciona eliminar un balance del historial | Solicitud de confirmación antes de eliminar el registro | [ COMPLETAR ] | [ COMPLETAR ] | [ COMPLETAR ] |
+| CP-005-06 | Gestión de errores y borrado | Cancelar eliminación conserva el balance | Usuario selecciona eliminar y cancela en confirmación | Balance permanece en el historial sin cambios | [ COMPLETAR ] | [ COMPLETAR ] | [ COMPLETAR ] |
+
+---
+
+### HU-010: Gestión de Vencimientos
+
+> *Como Contador, quiero ver una lista de todas mis obligaciones pendientes, con colores que me avisen cuáles son urgentes, y poder cambiarlas, borrarlas o confirmarlas, para evitar sanciones por vencimiento.*
+
+| ID | Criterio de Aceptación | Descripción del Caso | Datos de Entrada | Resultado Esperado | Resultado Obtenido | Estado | Evidencia |
+|----|----------------------|---------------------|-----------------|-------------------|-------------------|--------|-----------|
+| CP-010-01 | Semaforización — rojo | Obligación vencida se marca en rojo | Obligación con fecha de vencimiento pasada | Color rojo asignado automáticamente | [ COMPLETAR ] | [ COMPLETAR ] | [ COMPLETAR ] |
+| CP-010-02 | Semaforización — amarillo | Obligación con vencimiento en 5-7 días se marca en amarillo | Obligación con vencimiento en 6 días | Color amarillo asignado automáticamente | [ COMPLETAR ] | [ COMPLETAR ] | [ COMPLETAR ] |
+| CP-010-03 | Semaforización — gris/azul | Obligación a tiempo se marca en gris/azul | Obligación con vencimiento en 30 días | Color gris o azul asignado automáticamente | [ COMPLETAR ] | [ COMPLETAR ] | [ COMPLETAR ] |
+| CP-010-04 | Agrupación por empresa | Registros agrupados por empresa cliente | Múltiples obligaciones de distintas empresas | Registros agrupados visualmente por cada empresa cliente | [ COMPLETAR ] | [ COMPLETAR ] | [ COMPLETAR ] |
+| CP-010-05 | Validación de creación | Nueva obligación asignada estado Pendiente por defecto | Creación de nueva obligación sin definir estado | Estado "Pendiente" asignado automáticamente | [ COMPLETAR ] | [ COMPLETAR ] | [ COMPLETAR ] |
+| CP-010-06 | Validación de creación | Guardado bloqueado con campos obligatorios vacíos | Formulario con campos obligatorios sin completar | Sistema bloquea el guardado y señala los campos faltantes | [ COMPLETAR ] | [ COMPLETAR ] | [ COMPLETAR ] |
+| CP-010-07 | Flujo de cumplimiento | Confirmar obligación cambia estado a Cumplido | Obligación pendiente, usuario presiona Confirmar | Estado "Cumplido", color gris, desplazada al final de la lista | [ COMPLETAR ] | [ COMPLETAR ] | [ COMPLETAR ] |
+
+---
+
+## Resumen de Ejecución
+
+| Historia de Usuario | Total Casos | ✅ Aprobados | ❌ Fallidos | ⏳ Pendientes | Observaciones |
+|--------------------|:-----------:|:-----------:|:----------:|:-------------:|---------------|
+| HU-AUTH: Login y Control de Acceso | 5 | | | | |
+| HU-014: Barra Lateral de Navegación | 4 | | | | |
+| HU-015: Paleta de Colores Consistente | 2 | | | | |
+| HU-017: Dashboard de Resumen Operativo | 5 | | | | |
+| HU-019: Configuración de Perfil | 5 | | | | |
+| HU-001: Subir Balance de Empresas | 6 | | | | |
+| HU-004: Organización por Empresa | 4 | | | | |
+| HU-005: Historial de Balances | 6 | | | | |
+| HU-010: Gestión de Vencimientos | 7 | | | | |
+| **TOTAL** | **44** | | | | |
 
 # Reporte de errores
 
