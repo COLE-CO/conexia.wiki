@@ -26,17 +26,27 @@ Optimizamos la labor del contador dentro de la firma jurídica mediante:
 ## 2. Análisis del Mercado
 
 ### **Contexto y Oportunidad**
-Las firmas de abogados modernas manejan grandes volúmenes de dinero y activos de terceros, lo que exige una contabilidad impecable. El mercado actual carece de herramientas que unan la seguridad jurídica con la precisión contable, dejando a los contadores de estas firmas usando herramientas obsoletas o manuales.
+Las firmas legales que administran patrimonios de terceros (ej. Family Offices) exigen una trazabilidad contable impecable. Actualmente, los departamentos contables de estas firmas dependen de herramientas genéricas, hojas de cálculo y correos dispersos, lo que eleva el riesgo de errores y exposición de datos sensibles. Conexia nace para llenar esta brecha, ofreciendo una infraestructura donde la seguridad jurídica se encuentra con la precisión financiera.
 
 ### Segmentación del Mercado
-* Firmas Boutique: Despachos pequeños pero con casos pesados que necesitan seguridad nivel pro y control de acceso por roles (que nadie vea lo que no le toca).
-* Abogados Independientes: Profesionales que necesitan tener toda su oficina en el navegador para trabajar desde cualquier lado.
-* Departamentos Jurídicos de Empresas: Equipos que necesitan auditar procesos y sacar reportes de cumplimiento sin dar tantas vueltas.
+El mercado objetivo se concentra en organizaciones que requieren aislamiento estricto de datos financieros:
+* ****Firmas Boutique (Wealth Management):**** Despachos especializados en clientes de alto patrimonio que requieren confidencialidad absoluta y separación de bases de datos por cada grupo familiar o empresa.
+* ****Firmas Corporativas (Mid-Market):**** Organizaciones con múltiples áreas de práctica (ej. Cole&Co y Family Office) que necesitan centralizar a sus distintos equipos contables bajo una misma plataforma con control de acceso por roles (RBAC).
+* ****Abogados Independientes:**** Profesionales que necesitan tener toda su oficina en el navegador para trabajar desde cualquier lado.
 
 ## Clientes Objetivo 
 ### **Perfiles de Usuario (Insights)**
-* **Contador de la Firma:** Su prioridad es la veracidad y la carga rápida de balances.
-* **Socio de la Firma (Abogado):** Necesita visibilidad de los estados financieros de sus clientes de forma segura y organizada.
+* ****Administrador Financiero / Contador Jefe (admin):****
+
+****Rol:**** Supervisa la infraestructura del sistema. Es el único autorizado para crear cuentas de otros empleados y definir a qué vertical de negocio pertenecen.
+
+****Prioridad:**** Control absoluto sobre quién entra al sistema y garantía de que las políticas de seguridad (como el cambio obligatorio de contraseñas) se cumplan.
+
+* ****Contador Especializado (contador_family_office / contador_cole_co):****
+
+**** Rol: **** El operador diario. Entra al sistema, selecciona la empresa/cliente sobre la que va a trabajar y gestiona sus estados financieros (mensuales y anuales).
+
+****Prioridad:**** Carga rápida de balances, interfaz sin fricciones que le permita cambiar fácilmente de cliente y certeza de que el historial documental no se perderá ni se mezclará con el de otras áreas.
 
 ### Casos de Pruebas (CP) – Sprint 1
 
