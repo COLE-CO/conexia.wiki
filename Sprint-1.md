@@ -260,20 +260,90 @@ HU-014 Barra lateral de navegación
 HU-015 Paleta de colores consistente  
 - CA-01 Consistencia visual → CP-05
 
+---
+
 # Calidad del Software
 
-## Estándares de nombramiento
-El proyecto debe de seguir un estándar de nombramiento claro y conciso.
-Este debe de estar documentado en la Wiki, al igual que una justificación del mismo. Idealmente, se deberá seguir un estándar oficial del lenguaje o *framework*, o un estándar reconocido por la comunidad. Agregar las debidas referencias.
+## 1. Estándares de Nombramiento
 
-## Análisis estático de código
-El proyecto debe de usar al menos una herramienta de análisis estático de código.
-Se deberá configurar la herramienta al gusto del equipo de trabajo; se recomienda iniciar con un modo estricto o un modo recomendado por la comunidad.
-La(s) herramienta(s) a utilizar deberá ser documentada(s) en la Wiki, al igual que una justificación de su elección y configuración.
-* **Puntos adicionales** si los estándares de nombramiento son enforzados por la(s) herramienta(s) de análisis estático de código.
-* **Puntos adicionales** si la herramienta soporta corrección automática de errores estéticos, también conocidos como formateadores de código.
+El proyecto se divide en dos entornos con estándares oficiales dictados por sus respectivas comunidades. El incumplimiento de estos estándares es detectado y enforzado automáticamente por nuestras herramientas de análisis estático.
 
-## Extras
-* Seguir un *branching strategy* para Git, como: GitFlow, Github Flow, Trunk Based Development, etc. Documentar en la Wiki la estrategia usada y su justificación.
-* Tener un pipeline de integración continua que automatice el proceso de calidad. Conectar dicho pipeline con el repositorio de código, y bloquear la fusión de un pull request hasta que el pipeline este "green" y tenga un *approval* (aprobado) de revisión de pares.
-* Herramientas de análisis de seguridad y vulnerabilidades.
+**Backend (Python):** Se sigue el estándar oficial PEP 8.
+- Variables, funciones y métodos: `snake_case`
+- Clases y Modelos SQLAlchemy: `PascalCase`
+- Constantes: `UPPER_SNAKE_CASE`
+
+**Frontend (React/TypeScript):** Se aplican reglas estrictas mediante `@typescript-eslint/naming-convention`.
+- Variables: `camelCase` o `UPPER_CASE` (para constantes)
+- Funciones: `camelCase` (funciones lógicas/servicios) o `PascalCase` (Componentes de React)
+- Tipos, Interfaces y Clases: `PascalCase`
+
+**Justificación:** Seguir las convenciones oficiales reduce la carga cognitiva al leer el código y evita inconsistencias en la base del proyecto.
+
+---
+
+## 2. Análisis Estático y Formateo de Código
+
+Se emplean herramientas independientes para la lógica/estilo y para el formateo visual, evitando solapamientos y mejorando el rendimiento del tooling.
+
+**Backend (Ruff):** Configurado como linter y formateador unificado. Aplica las siguientes familias de reglas:
+- `E`, `F`: Errores lógicos y violaciones de estilo PEP8
+- `N`: Verificación estricta de nomenclaturas (PEP8 Naming)
+- `I`: Ordenamiento automatizado de importaciones (equivalente a isort)
+- `B`: Detección de posibles errores de diseño (flake8-bugbear)
+- `UP`: Actualización automática a la sintaxis más reciente de Python (pyupgrade)
+
+**Frontend (ESLint + Prettier):** Las herramientas corren de forma separada.
+- **ESLint (Flat Config):** Se encarga exclusivamente de analizar lógica, tipado estricto de TypeScript y las convenciones de nombramiento.
+- **Prettier:** Se encarga exclusivamente del formateo visual del código. Se utiliza `eslint-config-prettier` para desactivar cualquier regla de ESLint que interfiera con el formato.
+
+**Justificación:** La separación de responsabilidades en el frontend acelera el entorno de desarrollo. En el backend, Ruff centraliza el análisis en una sola herramienta escrita en Rust, optimizando los tiempos de ejecución en comparación con usar Flake8, Black e isort por separado.
+
+---
+
+## 3. Estrategia de Ramas (Branching Strategy)
+
+El equipo utiliza **GitHub Flow Estricto**.
+
+- La rama `main` es sagrada, siempre desplegable y está protegida.
+- Todo desarrollo se hace en ramas de vida corta derivadas de `main` con prefijos semánticos:
+  - `feature/` — nuevas características
+  - `fix/` — corrección de errores
+  - `hotfix/` — correcciones urgentes en producción
+  - `refactor/` — mejoras internas
+  - `chore/` — configuración y mantenimiento del repositorio
+- La fusión a `main` se realiza exclusivamente mediante **Squash and Merge**.
+
+**Justificación:** GitHub Flow es ideal para equipos ágiles pequeños y aplicaciones SaaS con integración continua. Evita el "Merge Hell" que suele ocurrir con estrategias más complejas como GitFlow.
+
+---
+
+## 4. Integración Continua y Seguridad
+
+El proyecto cuenta con un pipeline de Integración Continua (CI) configurado en GitHub Actions. Todo Pull Request hacia la rama `main` dispara automáticamente dos jobs que corren en paralelo:
+
+**`backend-quality` (Python 3.11)**
+- Verificación de formato: `ruff format --check src/`
+- Análisis estricto de código: `ruff check src/`
+- Análisis de vulnerabilidades con Bandit sobre el directorio `src/`, configurado mediante `bandit.yaml` para gestionar exclusiones controladas:
+  - `B101`: omitido por uso legítimo de `assert` en entornos de desarrollo y tests
+  - `B105`: omitido por falso positivo del tipo de token OAuth2 estándar (`"bearer"`)
+
+**`frontend-quality` (Node 20)**
+- Instalación limpia de dependencias: `npm ci`
+- Análisis lógico y de nomenclatura: `npm run lint`
+- Verificación de formato visual: `npm run format:check`
+
+**Regla de Bloqueo:** Es obligatorio que ambos jobs del pipeline estén en estado exitoso (verde) y contar con al menos 2 revisiones de pares aprobadas para poder fusionar código hacia `main`.
+
+---
+
+## Referencias
+
+- [PEP 8 — Style Guide for Python Code](https://peps.python.org/pep-0008/)
+- [Ruff Documentation](https://docs.astral.sh/ruff/)
+- [ESLint Flat Config](https://eslint.org/docs/latest/use/configure/configuration-files)
+- [Prettier Documentation](https://prettier.io/docs/en/)
+- [GitHub Flow](https://docs.github.com/en/get-started/using-github/github-flow)
+- [Conventional Commits](https://www.conventionalcommits.org/)
+- [Bandit — Python Security Linter](https://bandit.readthedocs.io/)
