@@ -148,7 +148,7 @@ De esta manera, incluso en su primera versión, la solución comienza a transfor
 | CP-014-01 | Ubicación y estado inicial | Barra lateral carga persistente al izquierdo al iniciar sesión | Usuario inicia sesión exitosamente | Barra lateral visible en costado izquierdo desde el inicio | La barra lateral se carga correctamente en el costado izquierdo de la interfaz de forma persistente al iniciar sesión |  Aprobado |
 | CP-014-02 | Control de visualización | Minimizar barra lateral con botón dedicado | Usuario hace clic en botón de minimizar barra | Barra lateral se colapsa, área de trabajo se expande | Al hacer clic en el botón la barra lateral se colapsa y el área de trabajo ocupa el espacio liberado |  Aprobado |
 | CP-014-03 | Control de visualización | Expandir barra lateral minimizada | Barra colapsada, usuario hace clic en botón de expandir | Barra lateral se expande mostrando todos los ítems | Al hacer clic en el botón la barra lateral se expande mostrando todos los ítems del menú correctamente |  Aprobado |
-| CP-014-04 | Indicador de sección activa | Sección activa resaltada visualmente en el menú | Usuario navega a la sección de Vencimientos | Ícono/nombre de Vencimientos resaltado en el menú | no se ve el ícono y nombre de la sección activa |  Pendiente |
+| CP-014-04 | Indicador de sección activa | Sección activa resaltada visualmente en el menú | Usuario navega a la sección de Vencimientos | Ícono/nombre de Vencimientos resaltado en el menú | No se ve el ícono y nombre de la sección activa | Pendiente |
 
 ---
 
