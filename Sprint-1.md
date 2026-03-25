@@ -209,10 +209,6 @@ De esta manera, incluso en su primera versión, la solución comienza a transfor
 | CP-001-04 | Restricción de formato | Subir archivo con formato permitido (.pdf) | Empresa seleccionada, archivo .pdf válido adjunto | Archivo aceptado y proceso de carga iniciado | El sistema acepta el archivo .pdf y da inicio al proceso de carga correctamente |  Aprobado |
 | CP-001-05 | Feedback de carga | Barra de progreso visible durante la carga | Empresa seleccionada, archivo .pdf en proceso de subida | indicador "Carga exitosa" | Al finalizar aparece el indicador "Carga exitosa" | Aprobado |
 | CP-001-06 | Manejo de errores | Subir archivo corrupto o demasiado pesado | Archivo .pdf dañado o que excede el límite de tamaño | Mensaje de error claro bloqueando la subida | El sistema detecta el problema, bloquea la subida y falta un mensaje de error descriptivo | Aprobado |
-<img width="904" height="338" alt="image" src="https://github.com/user-attachments/assets/9be9abe9-b92a-4ef4-9e6d-1c06304d5c73" />
-
-Backend 
-<img width="625" height="176" alt="image" src="https://github.com/user-attachments/assets/dabf7a31-7b7e-4b0a-9ec5-b62416a95e6e" />
 
 
 ---
@@ -237,11 +233,16 @@ Backend
 | ID | Criterio de Aceptación | Descripción del Caso | Datos de Entrada | Resultado Esperado | Resultado Obtenido | Estado |
 |----|----------------------|---------------------|-----------------|-------------------|-------------------|--------|
 | CP-005-01 | Orden cronológico | Balances ordenados de más reciente a más antiguo | Empresa con múltiples balances cargados en diferentes fechas | Lista ordenada de más reciente a más antiguo | La lista muestra los balances en orden descendente por fecha, con el más reciente en la parte superior |  Aprobado |
-| CP-005-02 | Sistema de filtros — por año | Filtrar balances por año específico | Filtro: año 2024 | Solo se muestran balances del año 2024 | Al aplicar el filtro por año 2024 únicamente se muestran los balances correspondientes a ese año |  Aprobado |
-| CP-005-03 | Sistema de filtros — por mes | Filtrar balances por mes | Filtro: mes Marzo | Solo se muestran balances del mes de Marzo | Al aplicar el filtro por mes Marzo únicamente se muestran los balances de ese mes |  Aprobado |
-| CP-005-04 | Sistema de filtros — búsqueda | Buscar balance por palabra clave | Texto de búsqueda: "balance_general_2024" | Se muestra el balance que coincide con la búsqueda | El sistema filtra y muestra únicamente el balance cuyo nombre coincide con el término de búsqueda ingresado |  Aprobado |
+| CP-005-02 | Sistema de filtros — por año | Filtrar balances por año específico | Filtro: año 2024 | Solo se muestran balances del año 2024 |Pendiente |  Pendiente |
+| CP-005-03 | Sistema de filtros — por mes | Filtrar balances por mes | Filtro: mes Marzo | Solo se muestran balances del mes de Marzo | Pendiente |  Pendiente  |
+| CP-005-04 | Sistema de filtros — búsqueda | Buscar balance por palabra clave | Texto de búsqueda: "balance_general_2024" | Se muestra el balance que coincide con la búsqueda | Pendiente |  Pendiente |
 | CP-005-05 | Gestión de errores y borrado | Eliminar balance solicita confirmación previa | Usuario selecciona eliminar un balance del historial | Solicitud de confirmación antes de eliminar el registro | El sistema muestra un modal de confirmación antes de proceder con la eliminación |  Aprobado |
 | CP-005-06 | Gestión de errores y borrado | Cancelar eliminación conserva el balance | Usuario selecciona eliminar y cancela en confirmación | Balance permanece en el historial sin cambios | Al cancelar la acción de eliminación el balance permanece en el historial sin ninguna modificación |  Aprobado |
+<img width="904" height="338" alt="image" src="https://github.com/user-attachments/assets/9be9abe9-b92a-4ef4-9e6d-1c06304d5c73" />
+
+Backend 
+
+<img width="625" height="176" alt="image" src="https://github.com/user-attachments/assets/dabf7a31-7b7e-4b0a-9ec5-b62416a95e6e" />
 
 ---
 
