@@ -183,11 +183,11 @@ De esta manera, incluso en su primera versión, la solución comienza a transfor
 
 | ID | Criterio de Aceptación | Descripción del Caso | Datos de Entrada | Resultado Esperado | Resultado Obtenido | Estado |
 |----|----------------------|---------------------|-----------------|-------------------|-------------------|--------|
-| CP-019-01 | Visualización de perfil | Sección de Configuración muestra datos del usuario activo | Usuario autenticado accede a Configuración | Nombre, Correo y Rol del usuario activo visibles | [ COMPLETAR ] | [ COMPLETAR ] |
-| CP-019-02 | Personalización de alertas — desactivar | Desactivar un tipo de alerta oculta elementos relacionados | Usuario desactiva alerta de "Vencimientos próximos" | Elementos de interfaz relacionados ocultos inmediatamente | [ COMPLETAR ] | [ COMPLETAR ] |
-| CP-019-03 | Personalización de alertas — activar | Reactivar un tipo de alerta muestra elementos relacionados | Usuario activa nuevamente alerta de "Vencimientos próximos" | Elementos de interfaz relacionados visibles de nuevo | [ COMPLETAR ] | [ COMPLETAR ] |
-| CP-019-04 | Aplicación de cambios | Guardar cambios persiste la configuración | Usuario modifica preferencias y presiona "Guardar cambios" | Cambios guardados, configuración actualizada exitosamente | [ COMPLETAR ] | [ COMPLETAR ] |
-| CP-019-05 | Aplicación de cambios | Configuración persistente tras cerrar y reabrir sesión | Usuario guarda cambios, cierra sesión y vuelve a ingresar | Preferencias guardadas se mantienen activas | [ COMPLETAR ] | [ COMPLETAR ] |
+| CP-019-01 | Visualización de perfil | Sección de Configuración muestra datos del usuario activo | Usuario autenticado accede a Configuración | Nombre, Correo y Rol del usuario activo visibles | La sección muestra correctamente el Nombre, Correo y Rol del usuario que tiene la sesión activa |  Aprobado |
+| CP-019-02 | Personalización de alertas — desactivar | Desactivar un tipo de alerta oculta elementos relacionados | Usuario desactiva alerta de "Vencimientos próximos" | Elementos de interfaz relacionados ocultos inmediatamente | Al desactivar la alerta, los elementos visuales relacionados desaparecen de la interfaz de forma inmediata |  Aprobado |
+| CP-019-03 | Personalización de alertas — activar | Reactivar un tipo de alerta muestra elementos relacionados | Usuario activa nuevamente alerta de "Vencimientos próximos" | Elementos de interfaz relacionados visibles de nuevo | Al reactivar la alerta, los elementos visuales relacionados vuelven a mostrarse en la interfaz |  Aprobado |
+| CP-019-04 | Aplicación de cambios | Guardar cambios persiste la configuración | Usuario modifica preferencias y presiona "Guardar cambios" | Cambios guardados, configuración actualizada exitosamente | El sistema guarda los cambios y muestra confirmación de actualización exitosa |  Aprobado |
+| CP-019-05 | Aplicación de cambios | Configuración persistente tras cerrar y reabrir sesión | Usuario guarda cambios, cierra sesión y vuelve a ingresar | Preferencias guardadas se mantienen activas | Al volver a iniciar sesión las preferencias configuradas anteriormente se mantienen sin cambios |  Aprobado |
 
 ---
 
