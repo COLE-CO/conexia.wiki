@@ -20,3 +20,16 @@
 
 ---
 **Conclusión:** La elicitación permitió transformar una problemática operativa en una especificación técnica robusta, optimizando el tiempo de respuesta del Family Office y asegurando un control contable de alta precisión.
+
+
+
+##  Ceremonias Sprint 1
+
+###  Planeación del Sprint
+Se realizó una reunión virtual por Discord donde se definió qué iba a hacer cada integrante del equipo. Se asignaron tareas y preguntas específicas para asegurar el desarrollo del sprint. Además, se hizo una lectura conjunta del enunciado del proyecto con el fin de comprender los objetivos y el alcance.
+
+###  Reunión de Seguimiento
+Se llevó a cabo una reunión virtual para aclarar cómo se iba a desarrollar el trabajo. Durante este espacio se alinearon las ideas del equipo y se definió una vista principal que todos los integrantes debían seguir como referencia en el desarrollo.
+
+###  Revisión con Cliente
+Se realizó una reunión con Cole&Co en la que se presentaron los avances del proyecto. El objetivo fue validar si el enfoque del desarrollo era el adecuado y recibir retroalimentación para realizar los ajustes necesarios.
