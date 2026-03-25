@@ -23,7 +23,7 @@ Optimizamos la labor del contador dentro de la firma jurídica mediante:
 
 ---
 
-## 2. Análisis del Mercado
+# 2. Análisis del Mercado
 
 ### **Contexto y Oportunidad**
 Las firmas legales que administran patrimonios de terceros (ej. Family Offices) exigen una trazabilidad contable impecable. Actualmente, los departamentos contables de estas firmas dependen de herramientas genéricas, hojas de cálculo y correos dispersos, lo que eleva el riesgo de errores y exposición de datos sensibles. Conexia nace para llenar esta brecha, ofreciendo una infraestructura donde la seguridad jurídica se encuentra con la precisión financiera.
@@ -48,8 +48,54 @@ El mercado objetivo se concentra en organizaciones que requieren aislamiento est
 
 ****Prioridad:**** Carga rápida de balances, interfaz sin fricciones que le permita cambiar fácilmente de cliente y certeza de que el historial documental no se perderá ni se mezclará con el de otras áreas.
 
-# Plan de Casos de Prueba — COLE-CO / conexia
 ---
+
+# Sección 3. Producto o Servicio
+### Descripción del Producto / Servicio
+
+Durante el Sprint 1 se desarrolló una primera versión funcional de una aplicación orientada a la gestión financiera y administrativa para el área de Family Office y el área interna de Cole&Co.
+
+Esta versión inicial se enfoca en resolver el problema de la dispersión y desorganización de la información contable, centralizando los datos clave en un solo sistema.
+
+Las funcionalidades implementadas en este sprint incluyen:
+
+* Carga de balances generales, permitiendo registrar la información contable de las empresas cliente.
+* Organización de la información por empresa, facilitando la gestión independiente de cada cliente.
+* Visualización del historial de balances, permitiendo consultar registros previamente cargados.
+* Gestión de vencimientos y obligaciones, para llevar control de fechas importantes y reducir el riesgo de incumplimientos.
+* Dashboard de resumen operativo, que presenta información general de manera clara e intuitiva.
+* Barra lateral de navegación, que facilita el acceso a los distintos módulos del sistema.
+* Acceso al sistema con autenticación, garantizando control básico de usuarios.
+
+Estas funcionalidades permiten, desde el Sprint 1:
+
+* Centralizar información financiera previamente dispersa.
+* Reducir el uso de herramientas externas como hojas de cálculo.
+* Tener una visión organizada de balances y vencimientos.
+* Mejorar el acceso y consulta de información por empresa.
+
+Aunque el sistema aún se encuentra en una etapa inicial, esta versión ya aporta valor al usuario al establecer una base sólida para la gestión estructurada de la información financiera.
+
+### Propuesta de Valor
+
+La propuesta de valor de esta primera versión del producto se basa en la centralización y organización de la información financiera, reduciendo la complejidad operativa del proceso actual.
+
+En este Sprint 1, el sistema ofrece:
+
+* Un único punto de acceso a la información contable, eliminando la dispersión de datos.
+* Mayor organización por empresa, facilitando la gestión de múltiples clientes.
+* Mejor control de vencimientos, reduciendo riesgos asociados a olvidos o desorden.
+* Interfaz clara e intuitiva, que permite una rápida adopción por parte de los usuarios.
+
+Adicionalmente, el sistema sienta las bases para su principal diferenciador futuro:
+
+* La generación de reportes financieros mediante inteligencia artificial, que permitirá automatizar el análisis de información y reducir significativamente el trabajo manual.
+
+De esta manera, incluso en su primera versión, la solución comienza a transformar la forma en que se gestionan los procesos financieros, mejorando la eficiencia y preparando el camino para funcionalidades más avanzadas en siguientes sprints.
+
+---
+
+# Plan de Casos de Prueba — COLE-CO / conexia
 
 **Convenciones de Estado:**
 |  Aprobado |  Fallido |  Pendiente |
