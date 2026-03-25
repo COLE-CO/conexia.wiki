@@ -27,6 +27,7 @@
 
 ###  Planeación del Sprint
 Se realizó una reunión virtual por Discord donde se definió qué iba a hacer cada integrante del equipo. Se asignaron tareas y preguntas específicas para asegurar el desarrollo del sprint. Además, se hizo una lectura conjunta del enunciado del proyecto con el fin de comprender los objetivos y el alcance.
+<img width="2101" height="910" alt="Captura de pantalla 2026-03-24 194509" src="https://github.com/user-attachments/assets/e723db6c-5a88-4410-8187-abb977ceee3d" />
 
 ###  Reunión de Seguimiento
 Se llevó a cabo una reunión virtual para aclarar cómo se iba a desarrollar el trabajo. Durante este espacio se alinearon las ideas del equipo y se definió una vista principal que todos los integrantes debían seguir como referencia en el desarrollo.
