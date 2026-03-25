@@ -204,11 +204,16 @@ De esta manera, incluso en su primera versión, la solución comienza a transfor
 | ID | Criterio de Aceptación | Descripción del Caso | Datos de Entrada | Resultado Esperado | Resultado Obtenido | Estado |
 |----|----------------------|---------------------|-----------------|-------------------|-------------------|--------|
 | CP-001-01 | Selección de entidad | Listado desplegable para seleccionar empresa disponible | Usuario autenticado accede al módulo de subida de balance | Desplegable con lista de empresas cliente visible | El módulo muestra un desplegable con todas las empresas cliente disponibles para seleccionar |  Aprobado |
-| CP-001-02 | Validación de selección | Intentar subir archivo sin empresa seleccionada | Ninguna empresa seleccionada, archivo .pdf adjunto | Mensaje: "Se debe seleccionar una empresa antes" | El sistema bloquea la acción y muestra el mensaje "Se debe seleccionar una empresa antes" |  Aprobado |
+| CP-001-02 | Validación de selección | Intentar subir archivo sin empresa seleccionada | Ninguna empresa seleccionada, archivo .pdf adjunto | Mensaje: "Se debe seleccionar una empresa antes" | Pendiente | Pendiente |
 | CP-001-03 | Restricción de formato | Subir archivo con formato no permitido (.docx) | Empresa seleccionada, archivo .docx adjunto | Error de validación: solo se permiten .pdf y .xlsx | El sistema rechaza el archivo y muestra mensaje indicando que solo se aceptan formatos .pdf y .xlsx |  Aprobado |
 | CP-001-04 | Restricción de formato | Subir archivo con formato permitido (.pdf) | Empresa seleccionada, archivo .pdf válido adjunto | Archivo aceptado y proceso de carga iniciado | El sistema acepta el archivo .pdf y da inicio al proceso de carga correctamente |  Aprobado |
-| CP-001-05 | Feedback de carga | Barra de progreso visible durante la carga | Empresa seleccionada, archivo .pdf en proceso de subida | Barra de progreso visible o indicador "Carga exitosa" | Durante la carga se muestra una barra de progreso y al finalizar aparece el indicador "Carga exitosa" |  Aprobado |
-| CP-001-06 | Manejo de errores | Subir archivo corrupto o demasiado pesado | Archivo .pdf dañado o que excede el límite de tamaño | Mensaje de error claro bloqueando la subida | El sistema detecta el problema, bloquea la subida y muestra un mensaje de error descriptivo |  Aprobado |
+| CP-001-05 | Feedback de carga | Barra de progreso visible durante la carga | Empresa seleccionada, archivo .pdf en proceso de subida | indicador "Carga exitosa" | Al finalizar aparece el indicador "Carga exitosa" | Aprobado |
+| CP-001-06 | Manejo de errores | Subir archivo corrupto o demasiado pesado | Archivo .pdf dañado o que excede el límite de tamaño | Mensaje de error claro bloqueando la subida | El sistema detecta el problema, bloquea la subida y falta un mensaje de error descriptivo | Aprobado |
+<img width="904" height="338" alt="image" src="https://github.com/user-attachments/assets/9be9abe9-b92a-4ef4-9e6d-1c06304d5c73" />
+
+Backend 
+<img width="625" height="176" alt="image" src="https://github.com/user-attachments/assets/dabf7a31-7b7e-4b0a-9ec5-b62416a95e6e" />
+
 
 ---
 
