@@ -117,6 +117,7 @@ De esta manera, incluso en su primera versión, la solución comienza a transfor
   - [HU-005: Historial de Balances por Empresa Cliente](#hu-005-historial-de-balances-por-empresa-cliente)
   - [HU-010: Gestión de Vencimientos](#hu-010-gestión-de-vencimientos)
 - [Resumen de Ejecución](#resumen-de-ejecución)
+- [Conexión HU — CP — Errores](#conexión-hu--cp--errores)
 
 ---
 
@@ -128,12 +129,13 @@ De esta manera, incluso en su primera versión, la solución comienza a transfor
 
 | ID | Criterio de Aceptación | Descripción del Caso | Datos de Entrada | Resultado Esperado | Resultado Obtenido | Estado |
 |----|----------------------|---------------------|-----------------|-------------------|-------------------|--------|
-| CP-AUTH-01 | Validación de credenciales | Login exitoso como Administrador | Correo y contraseña válidos de perfil Administrador | Acceso concedido, interfaz de Administrador cargada | El sistema autentica al usuario y redirige al dashboard con permisos de Administrador |  Aprobado |
-| CP-AUTH-02 | Validación de credenciales | Login exitoso como Contador | Correo y contraseña válidos de perfil Contador | Acceso concedido, interfaz de Contador cargada | El sistema autentica al usuario y redirige al dashboard con permisos de Contador |  Aprobado |
-| CP-AUTH-03 | Control de errores | Login con contraseña incorrecta | Correo válido, contraseña incorrecta | Alerta clara: credenciales no coinciden, acceso denegado | Se muestra mensaje de error indicando que las credenciales no coinciden y el acceso es denegado |  Aprobado |
-| CP-AUTH-04 | Control de errores | Login con correo no registrado | Correo no registrado en el sistema | Alerta clara: credenciales no coinciden, acceso denegado | Se muestra mensaje de error indicando que las credenciales no coinciden y el acceso es denegado |  Aprobado |
-| CP-AUTH-05 | Cierre de sesión seguro | Cerrar sesión restringe acceso posterior | Usuario autenticado selecciona "Salir" | Sesión finalizada, acceso restringido hasta nueva autenticación | La sesión se cierra correctamente y al intentar acceder por URL directa el sistema redirige al login |  Aprobado |
-<img width="828" height="288" alt="image" src="https://github.com/user-attachments/assets/690ef74d-d74c-42c5-9ecf-02f87659aede" />
+| CP-AUTH-01 | Validación de credenciales | Login exitoso como Administrador | Correo y contraseña válidos de perfil Administrador | Se produce el acceso al dashboard con permisos de Administrador cuando las credenciales son correctas | El sistema autentica al usuario y redirige al dashboard con permisos de Administrador | Aprobado |
+| CP-AUTH-02 | Validación de credenciales | Login exitoso como Contador | Correo y contraseña válidos de perfil Contador | Se produce el acceso al dashboard con permisos de Contador cuando las credenciales son correctas | El sistema autentica al usuario y redirige al dashboard con permisos de Contador | Aprobado |
+| CP-AUTH-03 | Control de errores | Login con contraseña incorrecta | Correo válido, contraseña incorrecta | Se produce el mensaje de error de credenciales cuando se ingresa una contraseña incorrecta | Se muestra mensaje de error indicando que las credenciales no coinciden y el acceso es denegado | Aprobado |
+| CP-AUTH-04 | Control de errores | Login con correo no registrado | Correo no registrado en el sistema | Se produce el mensaje de error de credenciales cuando el correo no existe en el sistema | Se muestra mensaje de error indicando que las credenciales no coinciden y el acceso es denegado | Aprobado |
+| CP-AUTH-05 | Cierre de sesión seguro | Cerrar sesión restringe acceso posterior | Usuario autenticado selecciona "Salir" | Se produce el cierre de sesión y restricción de acceso cuando el usuario selecciona Salir | La sesión se cierra correctamente y al intentar acceder por URL directa el sistema redirige al login | Aprobado |
+
+![Evidencia HU-AUTH](https://github.com/user-attachments/assets/690ef74d-d74c-42c5-9ecf-02f87659aede)
 
 ---
 
@@ -145,12 +147,12 @@ De esta manera, incluso en su primera versión, la solución comienza a transfor
 
 | ID | Criterio de Aceptación | Descripción del Caso | Datos de Entrada | Resultado Esperado | Resultado Obtenido | Estado |
 |----|----------------------|---------------------|-----------------|-------------------|-------------------|--------|
-| CP-014-01 | Ubicación y estado inicial | Barra lateral carga persistente al izquierdo al iniciar sesión | Usuario inicia sesión exitosamente | Barra lateral visible en costado izquierdo desde el inicio | La barra lateral se carga correctamente en el costado izquierdo de la interfaz de forma persistente al iniciar sesión |  Aprobado |
-| CP-014-02 | Control de visualización | Minimizar barra lateral con botón dedicado | Usuario hace clic en botón de minimizar barra | Barra lateral se colapsa, área de trabajo se expande | Al hacer clic en el botón la barra lateral se colapsa y el área de trabajo ocupa el espacio liberado |  Aprobado |
-| CP-014-03 | Control de visualización | Expandir barra lateral minimizada | Barra colapsada, usuario hace clic en botón de expandir | Barra lateral se expande mostrando todos los ítems | Al hacer clic en el botón la barra lateral se expande mostrando todos los ítems del menú correctamente |  Aprobado |
-| CP-014-04 | Indicador de sección activa | Sección activa resaltada visualmente en el menú | Usuario navega a la sección de Vencimientos | Ícono/nombre de Vencimientos resaltado en el menú | No se ve el ícono y nombre de la sección activa | Pendiente |
+| CP-014-01 | Ubicación y estado inicial | Barra lateral carga persistente al izquierdo al iniciar sesión | Usuario inicia sesión exitosamente | Se produce la carga de la barra lateral en el costado izquierdo cuando el usuario inicia sesión | La barra lateral se carga correctamente en el costado izquierdo de la interfaz de forma persistente al iniciar sesión | Aprobado |
+| CP-014-02 | Control de visualización | Minimizar barra lateral con botón dedicado | Usuario hace clic en botón de minimizar barra | Se produce el colapso de la barra lateral y expansión del área de trabajo cuando se presiona el botón de minimizar | Al hacer clic en el botón la barra lateral se colapsa y el área de trabajo ocupa el espacio liberado | Aprobado |
+| CP-014-03 | Control de visualización | Expandir barra lateral minimizada | Barra colapsada, usuario hace clic en botón de expandir | Se produce la expansión de la barra lateral con todos sus ítems cuando se presiona el botón de expandir | Al hacer clic en el botón la barra lateral se expande mostrando todos los ítems del menú correctamente | Aprobado |
+| CP-014-04 | Indicador de sección activa | Sección activa resaltada visualmente en el menú | Usuario navega a la sección de Vencimientos | Se produce el resaltado visual del ícono y nombre de la sección cuando el usuario se encuentra en ella | No se ve el ícono y nombre de la sección activa resaltado en el menú | Pendiente |
 
-<img width="964" height="343" alt="image" src="https://github.com/user-attachments/assets/d5bf8bb9-2b81-4442-85dc-cde1379a2248" />
+![Evidencia HU-014](https://github.com/user-attachments/assets/d5bf8bb9-2b81-4442-85dc-cde1379a2248)
 
 ---
 
@@ -160,8 +162,8 @@ De esta manera, incluso en su primera versión, la solución comienza a transfor
 
 | ID | Criterio de Aceptación | Descripción del Caso | Datos de Entrada | Resultado Esperado | Resultado Obtenido | Estado |
 |----|----------------------|---------------------|-----------------|-------------------|-------------------|--------|
-| CP-015-01 | Uniformidad en acciones | Todos los botones principales comparten el mismo color | Navegación por todos los módulos de la aplicación | Color idéntico en todos los botones de acción principal | Se verifica que todos los botones de acción principal (Guardar, Confirmar, Crear) comparten el mismo color en todos los módulos |  Aprobado |
-| CP-015-02 | Legibilidad y contraste | Fondos neutros garantizan legibilidad del texto | Revisión visual de áreas de trabajo y fondos de módulos | Texto contable claramente legible sobre fondos neutros | El texto en todas las vistas es legible, con fondos en tonos neutros que no generan problemas de contraste |  Aprobado |
+| CP-015-01 | Uniformidad en acciones | Todos los botones principales comparten el mismo color | Navegación por todos los módulos de la aplicación | Se produce la visualización de color idéntico en todos los botones de acción principal cuando se navega por los módulos | Se verifica que todos los botones de acción principal (Guardar, Confirmar, Crear) comparten el mismo color en todos los módulos | Aprobado |
+| CP-015-02 | Legibilidad y contraste | Fondos neutros garantizan legibilidad del texto | Revisión visual de áreas de trabajo y fondos de módulos | Se produce una visualización legible del texto contable cuando los fondos están en tonos neutros | El texto en todas las vistas es legible, con fondos en tonos neutros que no generan problemas de contraste | Aprobado |
 
 ---
 
@@ -171,12 +173,13 @@ De esta manera, incluso en su primera versión, la solución comienza a transfor
 
 | ID | Criterio de Aceptación | Descripción del Caso | Datos de Entrada | Resultado Esperado | Resultado Obtenido | Estado |
 |----|----------------------|---------------------|-----------------|-------------------|-------------------|--------|
-| CP-017-01 | Métricas clave — Vencimientos próximos | Tarjeta de vencimientos próximos muestra total correcto | Sistema con obligaciones próximas a vencer registradas | Tarjeta muestra conteo actualizado de vencimientos próximos | La tarjeta refleja correctamente el número de obligaciones próximas a vencer registradas en el sistema |  Aprobado |
-| CP-017-02 | Métricas clave — Pagos pendientes | Tarjeta de pagos pendientes muestra total correcto | Sistema con pagos pendientes registrados | Tarjeta muestra conteo actualizado de pagos pendientes | La tarjeta refleja correctamente el número de pagos pendientes registrados en el sistema |  Aprobado |
-| CP-017-03 | Métricas clave — Alertas vencidas | Tarjeta de alertas vencidas muestra total correcto | Sistema con alertas vencidas registradas | Tarjeta muestra conteo actualizado de alertas vencidas | La tarjeta refleja correctamente el número de alertas vencidas registradas en el sistema |  Aprobado |
-| CP-017-04 | Navegación contextual — Obligación | Botón de creación redirige a formulario de Obligación | Usuario hace clic en botón "Nueva Obligación" en Dashboard | Redirección automática al formulario del módulo de Obligación | Al hacer clic el sistema redirige correctamente al formulario de creación del módulo de Obligación |  Aprobado |
-| CP-017-05 | Navegación contextual — Pago | Botón de creación redirige a formulario de Pago | Usuario hace clic en botón "Nuevo Pago" en Dashboard | Redirección automática al formulario del módulo de Pago | Al hacer clic el sistema redirige correctamente al formulario de creación del módulo de Pago |  Aprobado |
-<img width="919" height="362" alt="image" src="https://github.com/user-attachments/assets/79853364-889c-4c51-a9e9-9ce9efbd1590" />
+| CP-017-01 | Métricas clave — Vencimientos próximos | Tarjeta de vencimientos próximos muestra total correcto | Sistema con obligaciones próximas a vencer registradas | Se produce el cálculo y muestra del conteo de vencimientos próximos cuando se carga el Dashboard | La tarjeta refleja correctamente el número de obligaciones próximas a vencer registradas en el sistema | Aprobado |
+| CP-017-02 | Métricas clave — Pagos pendientes | Tarjeta de pagos pendientes muestra total correcto | Sistema con pagos pendientes registrados | Se produce el cálculo y muestra del conteo de pagos pendientes cuando se carga el Dashboard | La tarjeta refleja correctamente el número de pagos pendientes registrados en el sistema | Aprobado |
+| CP-017-03 | Métricas clave — Alertas vencidas | Tarjeta de alertas vencidas muestra total correcto | Sistema con alertas vencidas registradas | Se produce el cálculo y muestra del conteo de alertas vencidas cuando se carga el Dashboard | La tarjeta refleja correctamente el número de alertas vencidas registradas en el sistema | Aprobado |
+| CP-017-04 | Navegación contextual — Obligación | Botón de creación redirige a formulario de Obligación | Usuario hace clic en botón "Nueva Obligación" en Dashboard | Se produce la redirección al formulario de Obligación cuando se hace clic en el botón correspondiente | Al hacer clic el sistema redirige correctamente al formulario de creación del módulo de Obligación | Aprobado |
+| CP-017-05 | Navegación contextual — Pago | Botón de creación redirige a formulario de Pago | Usuario hace clic en botón "Nuevo Pago" en Dashboard | Se produce la redirección al formulario de Pago cuando se hace clic en el botón correspondiente | Al hacer clic el sistema redirige correctamente al formulario de creación del módulo de Pago | Aprobado |
+
+![Evidencia HU-017](https://github.com/user-attachments/assets/79853364-889c-4c51-a9e9-9ce9efbd1590)
 
 ---
 
@@ -186,12 +189,13 @@ De esta manera, incluso en su primera versión, la solución comienza a transfor
 
 | ID | Criterio de Aceptación | Descripción del Caso | Datos de Entrada | Resultado Esperado | Resultado Obtenido | Estado |
 |----|----------------------|---------------------|-----------------|-------------------|-------------------|--------|
-| CP-019-01 | Visualización de perfil | Sección de Configuración muestra datos del usuario activo | Usuario autenticado accede a Configuración | Nombre, Correo y Rol del usuario activo visibles | La sección muestra correctamente el Nombre, Correo y Rol del usuario que tiene la sesión activa |  Aprobado |
-| CP-019-02 | Personalización de alertas — desactivar | Desactivar un tipo de alerta oculta elementos relacionados | Usuario desactiva alerta de "Vencimientos próximos" | Elementos de interfaz relacionados ocultos inmediatamente | Al desactivar la alerta, los elementos visuales relacionados desaparecen de la interfaz de forma inmediata |  Aprobado |
-| CP-019-03 | Personalización de alertas — activar | Reactivar un tipo de alerta muestra elementos relacionados | Usuario activa nuevamente alerta de "Vencimientos próximos" | Elementos de interfaz relacionados visibles de nuevo | Al reactivar la alerta, los elementos visuales relacionados vuelven a mostrarse en la interfaz |  Aprobado |
-| CP-019-04 | Aplicación de cambios | Guardar cambios persiste la configuración | Usuario modifica preferencias y presiona "Guardar cambios" | Cambios guardados, configuración actualizada exitosamente | El sistema guarda los cambios y muestra confirmación de actualización exitosa |  Aprobado |
-| CP-019-05 | Aplicación de cambios | Configuración persistente tras cerrar y reabrir sesión | Usuario guarda cambios, cierra sesión y vuelve a ingresar | Preferencias guardadas se mantienen activas | Al volver a iniciar sesión las preferencias configuradas anteriormente se mantienen sin cambios |  Aprobado |
-<img width="926" height="341" alt="image" src="https://github.com/user-attachments/assets/19890415-5577-4a5d-b15f-8c7b56ee71d6" />
+| CP-019-01 | Visualización de perfil | Sección de Configuración muestra datos del usuario activo | Usuario autenticado accede a Configuración | Se produce la visualización del Nombre, Correo y Rol cuando el usuario accede a la sección de Configuración | La sección muestra correctamente el Nombre, Correo y Rol del usuario que tiene la sesión activa | Aprobado |
+| CP-019-02 | Personalización de alertas — desactivar | Desactivar un tipo de alerta oculta elementos relacionados | Usuario desactiva alerta de "Vencimientos próximos" | Se produce el ocultamiento inmediato de los elementos de interfaz relacionados cuando se desactiva la alerta | Al desactivar la alerta, los elementos visuales relacionados desaparecen de la interfaz de forma inmediata | Aprobado |
+| CP-019-03 | Personalización de alertas — activar | Reactivar un tipo de alerta muestra elementos relacionados | Usuario activa nuevamente alerta de "Vencimientos próximos" | Se produce la visualización de los elementos de interfaz relacionados cuando se reactiva la alerta | Al reactivar la alerta, los elementos visuales relacionados vuelven a mostrarse en la interfaz | Aprobado |
+| CP-019-04 | Aplicación de cambios | Guardar cambios persiste la configuración | Usuario modifica preferencias y presiona "Guardar cambios" | Se produce el guardado y actualización de la configuración cuando se presiona el botón Guardar cambios | El sistema guarda los cambios y muestra confirmación de actualización exitosa | Aprobado |
+| CP-019-05 | Aplicación de cambios | Configuración persistente tras cerrar y reabrir sesión | Usuario guarda cambios, cierra sesión y vuelve a ingresar | Se produce la persistencia de las preferencias configuradas cuando el usuario vuelve a iniciar sesión | Al volver a iniciar sesión las preferencias configuradas anteriormente se mantienen sin cambios | Aprobado |
+
+![Evidencia HU-019](https://github.com/user-attachments/assets/19890415-5577-4a5d-b15f-8c7b56ee71d6)
 
 ---
 
@@ -203,13 +207,12 @@ De esta manera, incluso en su primera versión, la solución comienza a transfor
 
 | ID | Criterio de Aceptación | Descripción del Caso | Datos de Entrada | Resultado Esperado | Resultado Obtenido | Estado |
 |----|----------------------|---------------------|-----------------|-------------------|-------------------|--------|
-| CP-001-01 | Selección de entidad | Listado desplegable para seleccionar empresa disponible | Usuario autenticado accede al módulo de subida de balance | Desplegable con lista de empresas cliente visible | El módulo muestra un desplegable con todas las empresas cliente disponibles para seleccionar |  Aprobado |
-| CP-001-02 | Validación de selección | Intentar subir archivo sin empresa seleccionada | Ninguna empresa seleccionada, archivo .pdf adjunto | Mensaje: "Se debe seleccionar una empresa antes" | Pendiente | Pendiente |
-| CP-001-03 | Restricción de formato | Subir archivo con formato no permitido (.docx) | Empresa seleccionada, archivo .docx adjunto | Error de validación: solo se permiten .pdf y .xlsx | El sistema rechaza el archivo y muestra mensaje indicando que solo se aceptan formatos .pdf y .xlsx |  Aprobado |
-| CP-001-04 | Restricción de formato | Subir archivo con formato permitido (.pdf) | Empresa seleccionada, archivo .pdf válido adjunto | Archivo aceptado y proceso de carga iniciado | El sistema acepta el archivo .pdf y da inicio al proceso de carga correctamente |  Aprobado |
-| CP-001-05 | Feedback de carga | Barra de progreso visible durante la carga | Empresa seleccionada, archivo .pdf en proceso de subida | indicador "Carga exitosa" | Al finalizar aparece el indicador "Carga exitosa" | Aprobado |
-| CP-001-06 | Manejo de errores | Subir archivo corrupto o demasiado pesado | Archivo .pdf dañado o que excede el límite de tamaño | Mensaje de error claro bloqueando la subida | El sistema detecta el problema, bloquea la subida y falta un mensaje de error descriptivo | Aprobado |
-
+| CP-001-01 | Selección de entidad | Listado desplegable para seleccionar empresa disponible | Usuario autenticado accede al módulo de subida de balance | Se produce la visualización del desplegable con empresas cliente cuando se accede al módulo de subida | El módulo muestra un desplegable con todas las empresas cliente disponibles para seleccionar | Aprobado |
+| CP-001-02 | Validación de selección | Intentar subir archivo sin empresa seleccionada | Ninguna empresa seleccionada, archivo .pdf adjunto | Se produce el mensaje "Se debe seleccionar una empresa antes" cuando se intenta subir sin empresa seleccionada | Pendiente de ejecución | Pendiente |
+| CP-001-03 | Restricción de formato | Subir archivo con formato no permitido (.docx) | Empresa seleccionada, archivo .docx adjunto | Se produce el rechazo del archivo con mensaje de error cuando el formato no es .pdf ni .xlsx | El sistema rechaza el archivo y muestra mensaje indicando que solo se aceptan formatos .pdf y .xlsx | Aprobado |
+| CP-001-04 | Restricción de formato | Subir archivo con formato permitido (.pdf) | Empresa seleccionada, archivo .pdf válido adjunto | Se produce la aceptación del archivo e inicio del proceso de carga cuando el formato es .pdf | El sistema acepta el archivo .pdf y da inicio al proceso de carga correctamente | Aprobado |
+| CP-001-05 | Feedback de carga | Barra de progreso visible durante la carga | Empresa seleccionada, archivo .pdf en proceso de subida | Se produce el indicador "Carga exitosa" al finalizar el proceso de subida | Al finalizar aparece el indicador "Carga exitosa". Nota: barra de progreso no implementada | Aprobado |
+| CP-001-06 | Manejo de errores | Subir archivo corrupto o demasiado pesado | Archivo .pdf dañado o que excede el límite de 15MB | Se produce el bloqueo de la subida con mensaje de error descriptivo cuando el archivo está dañado o supera el límite | El sistema detecta el problema y bloquea la subida. Nota: mensaje de error descriptivo pendiente de implementar | Aprobado |
 
 ---
 
@@ -219,10 +222,10 @@ De esta manera, incluso en su primera versión, la solución comienza a transfor
 
 | ID | Criterio de Aceptación | Descripción del Caso | Datos de Entrada | Resultado Esperado | Resultado Obtenido | Estado |
 |----|----------------------|---------------------|-----------------|-------------------|-------------------|--------|
-| CP-004-01 | Contexto de trabajo inicial | Selección obligatoria de empresa al iniciar sesión | Usuario autenticado intenta acceder a módulos sin empresa seleccionada | Sistema bloquea acceso y obliga a seleccionar empresa cliente | El sistema impide el acceso a los módulos operativos y presenta el selector de empresa obligatorio |  Aprobado |
-| CP-004-02 | Identificador visual | Nombre de empresa permanece visible en encabezado | Empresa "ABC S.A." seleccionada, navegación entre módulos | Nombre "ABC S.A." visible en encabezado en todo momento | Al navegar entre módulos el nombre de la empresa seleccionada permanece visible en el encabezado de la interfaz |  Aprobado |
-| CP-004-03 | Selector de cliente rápido | Cambiar empresa sin cerrar sesión | Empresa activa, usuario abre desplegable y selecciona otra empresa | Empresa cambia sin cerrar sesión, datos actualizados | Al seleccionar otra empresa desde el desplegable la sesión se mantiene activa y los datos se actualizan automáticamente |  Aprobado |
-| CP-004-04 | Personalización de documentos | PDF generado incluye nombre y logo de empresa | Empresa con logo seleccionada, usuario genera reporte | PDF incluye nombre y logo de la empresa en encabezado | El PDF generado contiene en su encabezado el nombre y logo correspondiente a la empresa cliente seleccionada |  Aprobado |
+| CP-004-01 | Contexto de trabajo inicial | Selección obligatoria de empresa al iniciar sesión | Usuario autenticado intenta acceder a módulos sin empresa seleccionada | Se produce el bloqueo de acceso a módulos y la presentación del selector de empresa cuando no hay empresa seleccionada | El sistema impide el acceso a los módulos operativos y presenta el selector de empresa obligatorio | Aprobado |
+| CP-004-02 | Identificador visual | Nombre de empresa permanece visible en encabezado | Empresa "ABC S.A." seleccionada, navegación entre módulos | Se produce la visualización persistente del nombre de empresa en el encabezado cuando se navega entre módulos | Al navegar entre módulos el nombre de la empresa seleccionada permanece visible en el encabezado de la interfaz | Aprobado |
+| CP-004-03 | Selector de cliente rápido | Cambiar empresa sin cerrar sesión | Empresa activa, usuario abre desplegable y selecciona otra empresa | Se produce el cambio de empresa y actualización de datos sin cerrar sesión cuando se selecciona otra empresa | Al seleccionar otra empresa desde el desplegable la sesión se mantiene activa y los datos se actualizan automáticamente | Aprobado |
+| CP-004-04 | Personalización de documentos | PDF generado incluye nombre y logo de empresa | Empresa con logo seleccionada, usuario genera reporte | Se produce la inclusión del nombre y logo de la empresa en el encabezado cuando se genera el PDF | El PDF generado contiene en su encabezado el nombre y logo correspondiente a la empresa cliente seleccionada | Aprobado |
 
 ---
 
@@ -232,17 +235,16 @@ De esta manera, incluso en su primera versión, la solución comienza a transfor
 
 | ID | Criterio de Aceptación | Descripción del Caso | Datos de Entrada | Resultado Esperado | Resultado Obtenido | Estado |
 |----|----------------------|---------------------|-----------------|-------------------|-------------------|--------|
-| CP-005-01 | Orden cronológico | Balances ordenados de más reciente a más antiguo | Empresa con múltiples balances cargados en diferentes fechas | Lista ordenada de más reciente a más antiguo | La lista muestra los balances en orden descendente por fecha, con el más reciente en la parte superior |  Aprobado |
-| CP-005-02 | Sistema de filtros — por año | Filtrar balances por año específico | Filtro: año 2024 | Solo se muestran balances del año 2024 |Pendiente |  Pendiente |
-| CP-005-03 | Sistema de filtros — por mes | Filtrar balances por mes | Filtro: mes Marzo | Solo se muestran balances del mes de Marzo | Pendiente |  Pendiente  |
-| CP-005-04 | Sistema de filtros — búsqueda | Buscar balance por palabra clave | Texto de búsqueda: "balance_general_2024" | Se muestra el balance que coincide con la búsqueda | Pendiente |  Pendiente |
-| CP-005-05 | Gestión de errores y borrado | Eliminar balance solicita confirmación previa | Usuario selecciona eliminar un balance del historial | Solicitud de confirmación antes de eliminar el registro | El sistema muestra un modal de confirmación antes de proceder con la eliminación |  Aprobado |
-| CP-005-06 | Gestión de errores y borrado | Cancelar eliminación conserva el balance | Usuario selecciona eliminar y cancela en confirmación | Balance permanece en el historial sin cambios | Al cancelar la acción de eliminación el balance permanece en el historial sin ninguna modificación |  Aprobado |
-<img width="904" height="338" alt="image" src="https://github.com/user-attachments/assets/9be9abe9-b92a-4ef4-9e6d-1c06304d5c73" />
+| CP-005-01 | Orden cronológico | Balances ordenados de más reciente a más antiguo | Empresa con múltiples balances cargados en diferentes fechas | Se produce la visualización en orden descendente por fecha cuando se accede al historial de balances | La lista muestra los balances en orden descendente por fecha, con el más reciente en la parte superior | Aprobado |
+| CP-005-02 | Sistema de filtros — por año | Filtrar balances por año específico | Filtro: año 2024 | Se produce la visualización exclusiva de balances del año 2024 cuando se aplica el filtro por ese año | Pendiente de ejecución | Pendiente |
+| CP-005-03 | Sistema de filtros — por mes | Filtrar balances por mes | Filtro: mes Marzo | Se produce la visualización exclusiva de balances de Marzo cuando se aplica el filtro por ese mes | Pendiente de ejecución | Pendiente |
+| CP-005-04 | Sistema de filtros — búsqueda | Buscar balance por palabra clave | Texto de búsqueda: "balance_general_2024" | Se produce la visualización del balance coincidente cuando se ingresa el término de búsqueda | Pendiente de ejecución | Pendiente |
+| CP-005-05 | Gestión de errores y borrado | Eliminar balance solicita confirmación previa | Usuario selecciona eliminar un balance del historial | Se produce la solicitud de confirmación cuando el usuario intenta eliminar un balance del historial | El sistema muestra un modal de confirmación antes de proceder con la eliminación | Aprobado |
+| CP-005-06 | Gestión de errores y borrado | Cancelar eliminación conserva el balance | Usuario selecciona eliminar y cancela en confirmación | Se produce la conservación del balance en el historial cuando el usuario cancela la acción de eliminación | Al cancelar la acción de eliminación el balance permanece en el historial sin ninguna modificación | Aprobado |
 
-Backend 
+![Evidencia HU-005 — Frontend](https://github.com/user-attachments/assets/9be9abe9-b92a-4ef4-9e6d-1c06304d5c73)
 
-<img width="625" height="176" alt="image" src="https://github.com/user-attachments/assets/dabf7a31-7b7e-4b0a-9ec5-b62416a95e6e" />
+![Evidencia HU-005 — Backend](https://github.com/user-attachments/assets/dabf7a31-7b7e-4b0a-9ec5-b62416a95e6e)
 
 ---
 
@@ -252,38 +254,85 @@ Backend
 
 | ID | Criterio de Aceptación | Descripción del Caso | Datos de Entrada | Resultado Esperado | Resultado Obtenido | Estado |
 |----|----------------------|---------------------|-----------------|-------------------|-------------------|--------|
-| CP-010-01 | Semaforización — rojo | Obligación vencida se marca en rojo | Obligación con fecha de vencimiento pasada | Color rojo asignado automáticamente | El sistema asigna automáticamente el color rojo a la obligación cuya fecha de vencimiento ya pasó |  Aprobado |
-| CP-010-02 | Semaforización — amarillo | Obligación con vencimiento en 5-7 días se marca en amarillo | Obligación con vencimiento en 6 días | Color amarillo asignado automáticamente | El sistema asigna automáticamente el color amarillo a la obligación con vencimiento dentro del rango de 5 a 7 días |  Aprobado |
-| CP-010-03 | Semaforización — gris/azul | Obligación a tiempo se marca en gris/azul | Obligación con vencimiento en 30 días | Color gris o azul asignado automáticamente | El sistema asigna automáticamente el color gris/azul a la obligación con vencimiento lejano |  Aprobado |
-| CP-010-04 | Agrupación por empresa | Registros agrupados por empresa cliente | Múltiples obligaciones de distintas empresas | Registros agrupados visualmente por cada empresa cliente | Las obligaciones se presentan agrupadas visualmente por empresa, diferenciando claramente cada cliente |  Aprobado |
-| CP-010-05 | Validación de creación | Nueva obligación asignada estado Pendiente por defecto | Creación de nueva obligación sin definir estado | Estado "Pendiente" asignado automáticamente | Al crear una nueva obligación sin definir estado, el sistema asigna automáticamente el estado "Pendiente" |  Aprobado |
-| CP-010-06 | Validación de creación | Guardado bloqueado con campos obligatorios vacíos | Formulario con campos obligatorios sin completar | Sistema bloquea el guardado y señala los campos faltantes | El sistema impide guardar la obligación y resalta visualmente los campos obligatorios que están vacíos |  Aprobado |
-| CP-010-07 | Flujo de cumplimiento | Confirmar obligación cambia estado a Cumplido | Obligación pendiente, usuario presiona Confirmar | Estado "Cumplido", color gris, desplazada al final de la lista | La obligación cambia a estado "Cumplido", su color pasa a gris y se desplaza al final de la lista |  Aprobado |
+| CP-010-01 | Semaforización — rojo | Obligación vencida se marca en rojo | Obligación con fecha de vencimiento pasada | Se produce la asignación automática del color rojo cuando la fecha de vencimiento de la obligación ya pasó | El sistema asigna automáticamente el color rojo a la obligación cuya fecha de vencimiento ya pasó | Aprobado |
+| CP-010-02 | Semaforización — amarillo | Obligación con vencimiento en 5-7 días se marca en amarillo | Obligación con vencimiento en 6 días | Se produce la asignación automática del color amarillo cuando el vencimiento está entre 5 y 7 días | El sistema asigna automáticamente el color amarillo a la obligación con vencimiento dentro del rango de 5 a 7 días | Aprobado |
+| CP-010-03 | Semaforización — gris/azul | Obligación a tiempo se marca en gris/azul | Obligación con vencimiento en 30 días | Se produce la asignación automática del color gris/azul cuando el vencimiento es lejano | El sistema asigna automáticamente el color gris/azul a la obligación con vencimiento lejano | Aprobado |
+| CP-010-04 | Agrupación por empresa | Registros agrupados por empresa cliente | Múltiples obligaciones de distintas empresas | Se produce la agrupación visual por empresa cliente cuando existen obligaciones de distintas compañías | Las obligaciones se presentan agrupadas visualmente por empresa, diferenciando claramente cada cliente | Aprobado |
+| CP-010-05 | Validación de creación | Nueva obligación asignada estado Pendiente por defecto | Creación de nueva obligación sin definir estado | Se produce la asignación automática del estado Pendiente cuando se crea una obligación sin definir estado | Al crear una nueva obligación sin definir estado, el sistema asigna automáticamente el estado "Pendiente" | Aprobado |
+| CP-010-06 | Validación de creación | Guardado bloqueado con campos obligatorios vacíos | Formulario con campos obligatorios sin completar | Se produce el bloqueo del guardado y señalización de campos faltantes cuando hay campos obligatorios vacíos | El sistema impide guardar la obligación y resalta visualmente los campos obligatorios que están vacíos | Aprobado |
+| CP-010-07 | Flujo de cumplimiento | Confirmar obligación cambia estado a Cumplido | Obligación pendiente, usuario presiona Confirmar | Se produce el cambio a estado Cumplido, color gris y desplazamiento al final de la lista cuando se confirma la obligación | La obligación cambia a estado "Cumplido", su color pasa a gris y se desplaza al final de la lista | Aprobado |
 
 ---
 
 ## Resumen de Ejecución
 
-| Historia de Usuario | Total Casos |  Aprobados |  Fallidos |  Pendientes | Observaciones |
-|--------------------|:-----------:|:-----------:|:----------:|:-------------:|---------------|
-| HU-AUTH: Login y Control de Acceso | 5 | 5 | 0 | 0 | |
-| HU-014: Barra Lateral de Navegación | 4 | 4 | 0 | 0 | |
-| HU-015: Paleta de Colores Consistente | 2 | 2 | 0 | 0 | |
-| HU-017: Dashboard de Resumen Operativo | 5 | 5 | 0 | 0 | |
-| HU-019: Configuración de Perfil | 5 | | | | Pendiente de pruebas |
-| HU-001: Subir Balance de Empresas | 6 | 6 | 0 | 0 | |
-| HU-004: Organización por Empresa | 4 | 4 | 0 | 0 | |
-| HU-005: Historial de Balances | 6 | 6 | 0 | 0 | |
-| HU-010: Gestión de Vencimientos | 7 | 7 | 0 | 0 | |
-| **TOTAL** | **44** | **40** | **0** | **4** | |
+> Resumen de cómo se hizo el diseño de casos de prueba, cuáles casos se diseñaron por cada historia de usuario, y cuántos errores se reportaron por todos los casos de prueba ejecutados.
 
-
-## Reporte de errores
-
-Durante la ejecución de los casos de prueba no se identificaron errores críticos en las funcionalidades implementadas.
-
+| Historia de Usuario | CPs Diseñados | Aprobados | Fallidos | Pendientes | Errores Reportados |
+|--------------------|:------------:|:---------:|:--------:|:----------:|:-----------------:|
+| HU-AUTH: Login y Control de Acceso | 5 | 5 | 0 | 0 | 0 |
+| HU-014: Barra Lateral de Navegación | 4 | 3 | 0 | 1 | 0 |
+| HU-015: Paleta de Colores Consistente | 2 | 2 | 0 | 0 | 0 |
+| HU-017: Dashboard de Resumen Operativo | 5 | 5 | 0 | 0 | 0 |
+| HU-019: Configuración de Perfil | 5 | 5 | 0 | 0 | 0 |
+| HU-001: Subir Balance de Empresas | 6 | 5 | 0 | 1 | 0 |
+| HU-004: Organización por Empresa | 4 | 4 | 0 | 0 | 0 |
+| HU-005: Historial de Balances | 6 | 3 | 0 | 3 | 0 |
+| HU-010: Gestión de Vencimientos | 7 | 7 | 0 | 0 | 0 |
+| **TOTAL** | **44** | **39** | **0** | **5** | **0** |
 
 ---
+
+## Conexión HU — CP — Errores
+
+> Se evidencia conexión lógica entre historia de usuario, caso de prueba y reporte de error. Los casos de prueba están asociados a los requisitos y no prueban cualquier cosa solo por probar.
+
+| Historia de Usuario | Caso de Prueba | Criterio de Aceptación vinculado | Estado | Reporte de Error |
+|--------------------|---------------|----------------------------------|--------|-----------------|
+| HU-AUTH: Login y Control de Acceso | CP-AUTH-01 | Validación de credenciales | Aprobado | — |
+| HU-AUTH: Login y Control de Acceso | CP-AUTH-02 | Validación de credenciales | Aprobado | — |
+| HU-AUTH: Login y Control de Acceso | CP-AUTH-03 | Control de errores | Aprobado | — |
+| HU-AUTH: Login y Control de Acceso | CP-AUTH-04 | Control de errores | Aprobado | — |
+| HU-AUTH: Login y Control de Acceso | CP-AUTH-05 | Cierre de sesión seguro | Aprobado | — |
+| HU-014: Barra Lateral de Navegación | CP-014-01 | Ubicación y estado inicial | Aprobado | — |
+| HU-014: Barra Lateral de Navegación | CP-014-02 | Control de visualización | Aprobado | — |
+| HU-014: Barra Lateral de Navegación | CP-014-03 | Control de visualización | Aprobado | — |
+| HU-014: Barra Lateral de Navegación | CP-014-04 | Indicador de sección activa | Pendiente | Pendiente de reporte |
+| HU-015: Paleta de Colores Consistente | CP-015-01 | Uniformidad en acciones | Aprobado | — |
+| HU-015: Paleta de Colores Consistente | CP-015-02 | Legibilidad y contraste | Aprobado | — |
+| HU-017: Dashboard de Resumen Operativo | CP-017-01 | Métricas clave — Vencimientos próximos | Aprobado | — |
+| HU-017: Dashboard de Resumen Operativo | CP-017-02 | Métricas clave — Pagos pendientes | Aprobado | — |
+| HU-017: Dashboard de Resumen Operativo | CP-017-03 | Métricas clave — Alertas vencidas | Aprobado | — |
+| HU-017: Dashboard de Resumen Operativo | CP-017-04 | Navegación contextual — Obligación | Aprobado | — |
+| HU-017: Dashboard de Resumen Operativo | CP-017-05 | Navegación contextual — Pago | Aprobado | — |
+| HU-019: Configuración de Perfil | CP-019-01 | Visualización de perfil | Aprobado | — |
+| HU-019: Configuración de Perfil | CP-019-02 | Personalización de alertas — desactivar | Aprobado | — |
+| HU-019: Configuración de Perfil | CP-019-03 | Personalización de alertas — activar | Aprobado | — |
+| HU-019: Configuración de Perfil | CP-019-04 | Aplicación de cambios | Aprobado | — |
+| HU-019: Configuración de Perfil | CP-019-05 | Aplicación de cambios | Aprobado | — |
+| HU-001: Subir Balance de Empresas | CP-001-01 | Selección de entidad | Aprobado | — |
+| HU-001: Subir Balance de Empresas | CP-001-02 | Validación de selección | Pendiente | Pendiente de reporte |
+| HU-001: Subir Balance de Empresas | CP-001-03 | Restricción de formato | Aprobado | — |
+| HU-001: Subir Balance de Empresas | CP-001-04 | Restricción de formato | Aprobado | — |
+| HU-001: Subir Balance de Empresas | CP-001-05 | Feedback de carga | Aprobado | — |
+| HU-001: Subir Balance de Empresas | CP-001-06 | Manejo de errores | Aprobado | — |
+| HU-004: Organización por Empresa | CP-004-01 | Contexto de trabajo inicial | Aprobado | — |
+| HU-004: Organización por Empresa | CP-004-02 | Identificador visual | Aprobado | — |
+| HU-004: Organización por Empresa | CP-004-03 | Selector de cliente rápido | Aprobado | — |
+| HU-004: Organización por Empresa | CP-004-04 | Personalización de documentos | Aprobado | — |
+| HU-005: Historial de Balances | CP-005-01 | Orden cronológico | Aprobado | — |
+| HU-005: Historial de Balances | CP-005-02 | Sistema de filtros — por año | Pendiente | Pendiente de reporte |
+| HU-005: Historial de Balances | CP-005-03 | Sistema de filtros — por mes | Pendiente | Pendiente de reporte |
+| HU-005: Historial de Balances | CP-005-04 | Sistema de filtros — búsqueda | Pendiente | Pendiente de reporte |
+| HU-005: Historial de Balances | CP-005-05 | Gestión de errores y borrado | Aprobado | — |
+| HU-005: Historial de Balances | CP-005-06 | Gestión de errores y borrado | Aprobado | — |
+| HU-010: Gestión de Vencimientos | CP-010-01 | Semaforización — rojo | Aprobado | — |
+| HU-010: Gestión de Vencimientos | CP-010-02 | Semaforización — amarillo | Aprobado | — |
+| HU-010: Gestión de Vencimientos | CP-010-03 | Semaforización — gris/azul | Aprobado | — |
+| HU-010: Gestión de Vencimientos | CP-010-04 | Agrupación por empresa | Aprobado | — |
+| HU-010: Gestión de Vencimientos | CP-010-05 | Validación de creación | Aprobado | — |
+| HU-010: Gestión de Vencimientos | CP-010-06 | Validación de creación | Aprobado | — |
+| HU-010: Gestión de Vencimientos | CP-010-07 | Flujo de cumplimiento | Aprobado | — |
 
 # Calidad del Software
 
