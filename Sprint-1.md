@@ -150,6 +150,8 @@ De esta manera, incluso en su primera versión, la solución comienza a transfor
 | CP-014-03 | Control de visualización | Expandir barra lateral minimizada | Barra colapsada, usuario hace clic en botón de expandir | Barra lateral se expande mostrando todos los ítems | Al hacer clic en el botón la barra lateral se expande mostrando todos los ítems del menú correctamente |  Aprobado |
 | CP-014-04 | Indicador de sección activa | Sección activa resaltada visualmente en el menú | Usuario navega a la sección de Vencimientos | Ícono/nombre de Vencimientos resaltado en el menú | No se ve el ícono y nombre de la sección activa | Pendiente |
 
+<img width="964" height="343" alt="image" src="https://github.com/user-attachments/assets/d5bf8bb9-2b81-4442-85dc-cde1379a2248" />
+
 ---
 
 ### HU-015: Paleta de Colores Consistente
@@ -174,6 +176,7 @@ De esta manera, incluso en su primera versión, la solución comienza a transfor
 | CP-017-03 | Métricas clave — Alertas vencidas | Tarjeta de alertas vencidas muestra total correcto | Sistema con alertas vencidas registradas | Tarjeta muestra conteo actualizado de alertas vencidas | La tarjeta refleja correctamente el número de alertas vencidas registradas en el sistema |  Aprobado |
 | CP-017-04 | Navegación contextual — Obligación | Botón de creación redirige a formulario de Obligación | Usuario hace clic en botón "Nueva Obligación" en Dashboard | Redirección automática al formulario del módulo de Obligación | Al hacer clic el sistema redirige correctamente al formulario de creación del módulo de Obligación |  Aprobado |
 | CP-017-05 | Navegación contextual — Pago | Botón de creación redirige a formulario de Pago | Usuario hace clic en botón "Nuevo Pago" en Dashboard | Redirección automática al formulario del módulo de Pago | Al hacer clic el sistema redirige correctamente al formulario de creación del módulo de Pago |  Aprobado |
+<img width="919" height="362" alt="image" src="https://github.com/user-attachments/assets/79853364-889c-4c51-a9e9-9ce9efbd1590" />
 
 ---
 
@@ -188,6 +191,7 @@ De esta manera, incluso en su primera versión, la solución comienza a transfor
 | CP-019-03 | Personalización de alertas — activar | Reactivar un tipo de alerta muestra elementos relacionados | Usuario activa nuevamente alerta de "Vencimientos próximos" | Elementos de interfaz relacionados visibles de nuevo | Al reactivar la alerta, los elementos visuales relacionados vuelven a mostrarse en la interfaz |  Aprobado |
 | CP-019-04 | Aplicación de cambios | Guardar cambios persiste la configuración | Usuario modifica preferencias y presiona "Guardar cambios" | Cambios guardados, configuración actualizada exitosamente | El sistema guarda los cambios y muestra confirmación de actualización exitosa |  Aprobado |
 | CP-019-05 | Aplicación de cambios | Configuración persistente tras cerrar y reabrir sesión | Usuario guarda cambios, cierra sesión y vuelve a ingresar | Preferencias guardadas se mantienen activas | Al volver a iniciar sesión las preferencias configuradas anteriormente se mantienen sin cambios |  Aprobado |
+<img width="926" height="341" alt="image" src="https://github.com/user-attachments/assets/19890415-5577-4a5d-b15f-8c7b56ee71d6" />
 
 ---
 
