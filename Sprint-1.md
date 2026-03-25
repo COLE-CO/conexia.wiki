@@ -278,7 +278,7 @@ De esta manera, incluso en su primera versión, la solución comienza a transfor
 | HU-001: Subir Balance de Empresas | 6 | 5 | 0 | 1 | 0 |
 | HU-004: Organización por Empresa | 4 | 4 | 0 | 0 | 0 |
 | HU-005: Historial de Balances | 6 | 3 | 0 | 3 | 0 |
-| HU-010: Gestión de Vencimientos | 7 | 7 | 0 | 0 | 0 |
+| HU-010: Gestión de Vencimientos | 7 | 7 | 0 | 0 | 1 posible mejora |
 | **TOTAL** | **44** | **39** | **0** | **5** | **0** |
 
 ---
