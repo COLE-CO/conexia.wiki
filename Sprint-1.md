@@ -87,6 +87,7 @@ El mercado objetivo se concentra en organizaciones que requieren aislamiento est
 | CP-AUTH-03 | Control de errores | Login con contraseña incorrecta | Correo válido, contraseña incorrecta | Alerta clara: credenciales no coinciden, acceso denegado | Se muestra mensaje de error indicando que las credenciales no coinciden y el acceso es denegado |  Aprobado |
 | CP-AUTH-04 | Control de errores | Login con correo no registrado | Correo no registrado en el sistema | Alerta clara: credenciales no coinciden, acceso denegado | Se muestra mensaje de error indicando que las credenciales no coinciden y el acceso es denegado |  Aprobado |
 | CP-AUTH-05 | Cierre de sesión seguro | Cerrar sesión restringe acceso posterior | Usuario autenticado selecciona "Salir" | Sesión finalizada, acceso restringido hasta nueva autenticación | La sesión se cierra correctamente y al intentar acceder por URL directa el sistema redirige al login |  Aprobado |
+<img width="828" height="288" alt="image" src="https://github.com/user-attachments/assets/690ef74d-d74c-42c5-9ecf-02f87659aede" />
 
 ---
 
