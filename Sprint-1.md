@@ -283,7 +283,7 @@ https://eafit-my.sharepoint.com/:w:/g/personal/sramirez3_eafit_edu_co/IQAtDGdjMZ
 | HU-004: Organización por Empresa | 4 | 4 | 0 | 0 | 0 |
 | HU-005: Historial de Balances | 6 | 3 | 0 | 3 | 0 |
 | HU-010: Gestión de Vencimientos | 7 | 7 | 0 | 0 | 1 posible mejora |
-| **TOTAL** | **44** | **39** | **0** | **5** | **0** |
+| **TOTAL** | **44** | **38** | **0** | **6** | **0** |
 
 ---
 
