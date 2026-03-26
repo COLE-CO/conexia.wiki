@@ -35,3 +35,7 @@ Se llevó a cabo una reunión virtual para aclarar cómo se iba a desarrollar el
 ###  Revisión con Cliente
 Se realizó una reunión con Cole&Co en la que se presentaron los avances del proyecto. El objetivo fue validar si el enfoque del desarrollo era el adecuado y recibir retroalimentación para realizar los ajustes necesarios.
 <img width="342" height="516" alt="image" src="https://github.com/user-attachments/assets/1572967c-3a34-4e0f-8160-710f3e10e0a3" />
+
+
+### Reunion de Seguimiento
+Un dia antes de la entrega nos reunimos nuevamente para verificar que faltaba y corregir detalles minimos si los habia. Ademas, preparamos la presentacion para la exposicion con cole&co e hicimos retroalimentacion en que podiamos mejorar.
