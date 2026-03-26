@@ -283,7 +283,7 @@ https://eafit-my.sharepoint.com/:w:/g/personal/sramirez3_eafit_edu_co/IQAtDGdjMZ
 | HU-004: Organización por Empresa | 4 | 4 | 0 | 0 | 0 |
 | HU-005: Historial de Balances | 6 | 3 | 0 | 3 | 0 |
 | HU-010: Gestión de Vencimientos | 7 | 7 | 0 | 0 | 1 posible mejora |
-| **TOTAL** | **44** | **38** | **0** | **6** | **0** |
+| **TOTAL** | **44** | **38** | **0** | **6** | **1** |
 
 ---
 
@@ -323,7 +323,7 @@ https://eafit-my.sharepoint.com/:w:/g/personal/sramirez3_eafit_edu_co/IQAtDGdjMZ
 | HU-004: Organización por Empresa | CP-004-01 | Contexto de trabajo inicial | Aprobado | — |
 | HU-004: Organización por Empresa | CP-004-02 | Identificador visual | Aprobado | — |
 | HU-004: Organización por Empresa | CP-004-03 | Selector de cliente rápido | Aprobado | — |
-| HU-004: Organización por Empresa | CP-004-04 | Personalización de documentos | Aprobado | — |
+| HU-004: Organización por Empresa | CP-004-04 | Personalización de documentos | Pendiente | Pendiente de reporte |
 | HU-005: Historial de Balances | CP-005-01 | Orden cronológico | Aprobado | — |
 | HU-005: Historial de Balances | CP-005-02 | Sistema de filtros — por año | Pendiente | Pendiente de reporte |
 | HU-005: Historial de Balances | CP-005-03 | Sistema de filtros — por mes | Pendiente | Pendiente de reporte |
