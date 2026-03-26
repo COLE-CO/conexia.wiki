@@ -94,6 +94,10 @@ Adicionalmente, el sistema sienta las bases para su principal diferenciador futu
 De esta manera, incluso en su primera versión, la solución comienza a transformar la forma en que se gestionan los procesos financieros, mejorando la eficiencia y preparando el camino para funcionalidades más avanzadas en siguientes sprints.
 
 ---
+# CONTRARO CON COLE&CO
+https://eafit-my.sharepoint.com/:w:/g/personal/sramirez3_eafit_edu_co/IQAtDGdjMZTPSJJapXHL9bKcAdl9zfUWI7Z9gw10AZMLbgw?e=ca60pB
+
+---
 
 # Plan de Casos de Prueba — COLE-CO / conexia
 
