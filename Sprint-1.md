@@ -181,7 +181,7 @@ https://eafit-my.sharepoint.com/:w:/g/personal/sramirez3_eafit_edu_co/IQAtDGdjMZ
 | CP-017-02 | Métricas clave — Pagos pendientes | Tarjeta de pagos pendientes muestra total correcto | Sistema con pagos pendientes registrados | Se produce el cálculo y muestra del conteo de pagos pendientes cuando se carga el Dashboard | La tarjeta refleja correctamente el número de pagos pendientes registrados en el sistema | Aprobado |
 | CP-017-03 | Métricas clave — Alertas vencidas | Tarjeta de alertas vencidas muestra total correcto | Sistema con alertas vencidas registradas | Se produce el cálculo y muestra del conteo de alertas vencidas cuando se carga el Dashboard | La tarjeta refleja correctamente el número de alertas vencidas registradas en el sistema | Aprobado |
 | CP-017-04 | Navegación contextual — Obligación | Botón de creación redirige a formulario de Obligación | Usuario hace clic en botón "Nueva Obligación" en Dashboard | Se produce la redirección al formulario de Obligación cuando se hace clic en el botón correspondiente | Al hacer clic el sistema redirige correctamente al formulario de creación del módulo de Obligación | Aprobado |
-| CP-017-05 | Navegación contextual — Pago | Botón de creación redirige a formulario de Pago | Usuario hace clic en botón "Nuevo Pago" en Dashboard | Se produce la redirección al formulario de Pago cuando se hace clic en el botón correspondiente | Al hacer clic el sistema redirige correctamente al formulario de creación del módulo de Pago | Aprobado |
+| CP-017-05 | Navegación contextual — Pago | Botón de creación redirige a formulario de Pago | Usuario hace clic en botón "Nuevo Pago" en Dashboard | Se produce la redirección al formulario de Pago cuando se hace clic en el botón correspondiente | Al hacer clic el sistema redirige correctamente al formulario de creación del módulo de Pago | Pendiente |
 
 ![Evidencia HU-017](https://github.com/user-attachments/assets/79853364-889c-4c51-a9e9-9ce9efbd1590)
 
@@ -277,13 +277,13 @@ https://eafit-my.sharepoint.com/:w:/g/personal/sramirez3_eafit_edu_co/IQAtDGdjMZ
 | HU-AUTH: Login y Control de Acceso | 5 | 5 | 0 | 0 | 0 |
 | HU-014: Barra Lateral de Navegación | 4 | 3 | 0 | 1 | 0 |
 | HU-015: Paleta de Colores Consistente | 2 | 2 | 0 | 0 | 0 |
-| HU-017: Dashboard de Resumen Operativo | 5 | 5 | 0 | 0 | 0 |
+| HU-017: Dashboard de Resumen Operativo | 5 | 4 | 0 | 1 | 0 |
 | HU-019: Configuración de Perfil | 5 | 5 | 0 | 0 | 0 |
 | HU-001: Subir Balance de Empresas | 6 | 5 | 0 | 1 | 0 |
 | HU-004: Organización por Empresa | 4 | 4 | 0 | 0 | 0 |
 | HU-005: Historial de Balances | 6 | 3 | 0 | 3 | 0 |
 | HU-010: Gestión de Vencimientos | 7 | 7 | 0 | 0 | 1 posible mejora |
-| **TOTAL** | **44** | **38** | **0** | **6** | **1** |
+| **TOTAL** | **44** | **37** | **0** | **7** | **1** |
 
 ---
 
@@ -308,7 +308,7 @@ https://eafit-my.sharepoint.com/:w:/g/personal/sramirez3_eafit_edu_co/IQAtDGdjMZ
 | HU-017: Dashboard de Resumen Operativo | CP-017-02 | Métricas clave — Pagos pendientes | Aprobado | — |
 | HU-017: Dashboard de Resumen Operativo | CP-017-03 | Métricas clave — Alertas vencidas | Aprobado | — |
 | HU-017: Dashboard de Resumen Operativo | CP-017-04 | Navegación contextual — Obligación | Aprobado | — |
-| HU-017: Dashboard de Resumen Operativo | CP-017-05 | Navegación contextual — Pago | Aprobado | — |
+| HU-017: Dashboard de Resumen Operativo | CP-017-05 | Navegación contextual — Pago | Pendiente | — |
 | HU-019: Configuración de Perfil | CP-019-01 | Visualización de perfil | Aprobado | — |
 | HU-019: Configuración de Perfil | CP-019-02 | Personalización de alertas — desactivar | Aprobado | — |
 | HU-019: Configuración de Perfil | CP-019-03 | Personalización de alertas — activar | Aprobado | — |
