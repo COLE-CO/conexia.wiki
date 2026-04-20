@@ -89,7 +89,7 @@
  
 | ID | Criterio de Aceptación | Descripción del Caso | Datos de Entrada | Resultado Esperado | Resultado Obtenido | Estado |
 |----|----------------------|---------------------|-----------------|-------------------|-------------------|--------|
-| CP-016-01 | Indicador de pendientes | Contador numérico visible junto al acceso de Notificaciones | Sistema con eventos pendientes sin revisar | Se produce la visualización del contador numérico en color llamativo junto al acceso de Notificaciones indicando la cantidad de eventos pendientes por revisar | | |
+| CP-016-01 | Indicador de pendientes | Contador numérico visible junto al acceso de Notificaciones | Sistema con eventos pendientes sin revisar | Se produce la visualización del contador numérico en color llamativo junto al acceso de Notificaciones indicando la cantidad de eventos pendientes por revisar |Pendiente | Pendiente |
 | CP-016-02 | Indicador de pendientes | Contador se actualiza al marcar una notificación como leída | Usuario marca una notificación como Leída | Se produce la reducción del contador numérico en una unidad cuando el usuario marca una notificación como Leída | | |
 | CP-016-03 | Panel de resumen | Panel lateral se despliega al abrir la sección de Notificaciones | Usuario hace clic en el acceso a Notificaciones | Se produce el despliegue del panel lateral o ventana con la lista organizada de avisos y alertas más recientes cuando el usuario abre la sección | | |
 | CP-016-04 | Panel de resumen | Panel muestra notificaciones ordenadas por recencia | Sistema con múltiples notificaciones de distintas fechas | Se produce la visualización de los avisos ordenados de más reciente a más antiguo dentro del panel lateral | | |
