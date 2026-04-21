@@ -43,24 +43,10 @@
 
 ---
 
-## Pruebas
-
-### Casos de prueba
-- Caso 1:
-  - Descripción:
-  - Resultado:
-- Caso 2:
-  - Descripción:
-  - Resultado:
-
----
-
-
-
-## Plan de Casos de Prueba — Sprint 2 / COLE-CO / conexia
+# Plan de Casos de Prueba — Sprint 2 / COLE-CO / conexia
  
 **Convenciones de Estado:**
-|  Aprobado |  Fallido | Pendiente |
+| Aprobado | Fallido | Pendiente |
  
 ---
  
@@ -89,11 +75,11 @@
  
 | ID | Criterio de Aceptación | Descripción del Caso | Datos de Entrada | Resultado Esperado | Resultado Obtenido | Estado |
 |----|----------------------|---------------------|-----------------|-------------------|-------------------|--------|
-| CP-016-01 | Indicador de pendientes | Contador numérico visible junto al acceso de Notificaciones | Sistema con eventos pendientes sin revisar | Se produce la visualización del contador numérico en color llamativo junto al acceso de Notificaciones indicando la cantidad de eventos pendientes por revisar |Pendiente | Pendiente |
-| CP-016-02 | Indicador de pendientes | Contador se actualiza al marcar una notificación como leída | Usuario marca una notificación como Leída | Se produce la reducción del contador numérico en una unidad cuando el usuario marca una notificación como Leída | | |
-| CP-016-03 | Panel de resumen | Panel lateral se despliega al abrir la sección de Notificaciones | Usuario hace clic en el acceso a Notificaciones | Se produce el despliegue del panel lateral o ventana con la lista organizada de avisos y alertas más recientes cuando el usuario abre la sección | | |
-| CP-016-04 | Panel de resumen | Panel muestra notificaciones ordenadas por recencia | Sistema con múltiples notificaciones de distintas fechas | Se produce la visualización de los avisos ordenados de más reciente a más antiguo dentro del panel lateral | | |
-| CP-016-05 | Gestión de lectura | Marcar notificación como Leída opaca su tono visual y desactiva su interacción | Notificación sin leer, usuario la marca como Leída | Se produce el cambio visual de la notificación opacando su tono y desactivando su interacción para diferenciarla de los eventos nuevos | | |
+| CP-016-01 | Indicador de pendientes | Contador numérico visible junto al acceso de Notificaciones | Sistema con eventos pendientes sin revisar | Se produce la visualización del contador numérico en color llamativo junto al acceso de Notificaciones indicando la cantidad de eventos pendientes por revisar | Pendiente de ejecución | Pendiente |
+| CP-016-02 | Indicador de pendientes | Contador se actualiza al marcar una notificación como leída | Usuario marca una notificación como Leída | Se produce la reducción del contador numérico en una unidad cuando el usuario marca una notificación como Leída | El sistema actualiza el contador correctamente al marcar una notificación como Leída | Aprobado |
+| CP-016-03 | Panel de resumen | Panel lateral se despliega al abrir la sección de Notificaciones | Usuario hace clic en el acceso a Notificaciones | Se produce el despliegue del panel lateral o ventana con la lista organizada de avisos y alertas más recientes cuando el usuario abre la sección | El panel lateral se despliega correctamente mostrando la lista organizada de avisos y alertas al abrir la sección | Aprobado |
+| CP-016-04 | Panel de resumen | Panel muestra notificaciones ordenadas por recencia | Sistema con múltiples notificaciones de distintas fechas | Se produce la visualización de los avisos ordenados de más reciente a más antiguo dentro del panel lateral | Las notificaciones se presentan en orden descendente por fecha dentro del panel lateral | Aprobado |
+| CP-016-05 | Gestión de lectura | Marcar notificación como Leída opaca su tono visual y desactiva su interacción | Notificación sin leer, usuario la marca como Leída | Se produce el cambio visual de la notificación opacando su tono y desactivando su interacción para diferenciarla de los eventos nuevos | La notificación marcada como Leída cambia visualmente opacando su tono y desactivando su interacción correctamente | Aprobado |
  
 ---
  
@@ -103,11 +89,11 @@
  
 | ID | Criterio de Aceptación | Descripción del Caso | Datos de Entrada | Resultado Esperado | Resultado Obtenido | Estado |
 |----|----------------------|---------------------|-----------------|-------------------|-------------------|--------|
-| CP-007-01 | Ventana de recordatorios configurable | Usuario configura días mínimos y máximos para recibir recordatorios | Usuario accede a Configuración y ajusta los sliders de ventana de recordatorios (min/max días) | Se produce el guardado de los valores configurados en los campos reminder_window_min_days y reminder_window_max_days cuando el usuario guarda la configuración | | |
-| CP-007-02 | Envío de alerta por correo | Sistema envía correo cuando una obligación entra en la ventana configurada | Obligación con fecha de vencimiento dentro del rango de días configurado por el usuario | Se produce el envío automático del correo de recordatorio al usuario cuando la obligación ingresa en la ventana de días configurada | Pendiente|Pendiente|
-| CP-007-03 | Envío de alerta por correo | Sistema no envía correo cuando la obligación está fuera de la ventana configurada | Obligación con vencimiento fuera del rango de días configurado | Se produce la omisión del envío del correo cuando la fecha de vencimiento de la obligación está fuera del rango de días configurado |Pendiente |Pendiente |
-| CP-007-04 | Registro de envío | Campo reminder_sent_at se registra al enviar el correo | Correo de recordatorio enviado exitosamente para una obligación | Se produce el registro de la fecha y hora en el campo reminder_sent_at de la tabla deadlines cuando el correo es enviado |Pendiente |Pendiente |
-| CP-007-05 | Estado de la obligación | Estado de la obligación se actualiza tras envío del recordatorio | Obligación con recordatorio enviado | Se produce la actualización del campo status en la tabla deadlines reflejando que el recordatorio fue enviado | Pendiente|Pendiente |
+| CP-007-01 | Ventana de recordatorios configurable | Usuario configura días mínimos y máximos para recibir recordatorios | Usuario accede a Configuración y ajusta los sliders de ventana de recordatorios (min/max días) | Se produce el guardado de los valores configurados en los campos reminder_window_min_days y reminder_window_max_days cuando el usuario guarda la configuración | El sistema guarda correctamente los valores de la ventana de recordatorios configurados por el usuario | Aprobado |
+| CP-007-02 | Envío de alerta por correo | Sistema envía correo cuando una obligación entra en la ventana configurada | Obligación con fecha de vencimiento dentro del rango de días configurado por el usuario | Se produce el envío automático del correo de recordatorio al usuario cuando la obligación ingresa en la ventana de días configurada | Pendiente de ejecución | Pendiente |
+| CP-007-03 | Envío de alerta por correo | Sistema no envía correo cuando la obligación está fuera de la ventana configurada | Obligación con vencimiento fuera del rango de días configurado | Se produce la omisión del envío del correo cuando la fecha de vencimiento de la obligación está fuera del rango de días configurado | Pendiente de ejecución | Pendiente |
+| CP-007-04 | Registro de envío | Campo reminder_sent_at se registra al enviar el correo | Correo de recordatorio enviado exitosamente para una obligación | Se produce el registro de la fecha y hora en el campo reminder_sent_at de la tabla deadlines cuando el correo es enviado | Pendiente de ejecución | Pendiente |
+| CP-007-05 | Estado de la obligación | Estado de la obligación se actualiza tras envío del recordatorio | Obligación con recordatorio enviado | Se produce la actualización del campo status en la tabla deadlines reflejando que el recordatorio fue enviado | Pendiente de ejecución | Pendiente |
  
 ---
  
@@ -119,12 +105,12 @@
  
 | ID | Criterio de Aceptación | Descripción del Caso | Datos de Entrada | Resultado Esperado | Resultado Obtenido | Estado |
 |----|----------------------|---------------------|-----------------|-------------------|-------------------|--------|
-| CP-012-01 | Formulario de registro | Formulario despliega todos los campos obligatorios al acceder al módulo | Usuario accede al módulo de registro de movimientos | Se produce el despliegue del formulario con los campos obligatorios Concepto, Descripción, Monto, Fecha, Tipo y Cuenta para capturar la transacción | | |
-| CP-012-02 | Formulario de registro | Guardado bloqueado con campos obligatorios vacíos | Formulario con uno o más campos obligatorios sin completar | Se produce el bloqueo del guardado y la señalización visual de los campos faltantes cuando no todos los campos requeridos han sido completados | | |
-| CP-012-03 | Visualización y semántica | Ingresos se identifican con color claro en la lista cronológica | Movimiento de tipo Ingreso registrado | Se produce la visualización del movimiento de ingreso con color claro en la lista cronológica especificando la cuenta afectada | | |
-| CP-012-04 | Visualización y semántica | Egresos se identifican con color rojo en la lista cronológica | Movimiento de tipo Egreso registrado | Se produce la visualización del movimiento de egreso con color rojo en la lista cronológica especificando la cuenta afectada | | |
-| CP-012-05 | Visualización y semántica | Lista muestra movimientos en orden cronológico | Múltiples movimientos registrados en distintas fechas | Se produce la visualización de los movimientos ordenados cronológicamente en la lista del módulo | | |
-| CP-012-06 | Validación de integridad | Guardado exitoso cuando todos los campos están completos | Formulario con todos los campos obligatorios completados correctamente por el administrador | Se produce el guardado del movimiento y su aparición en la lista cuando todos los campos han sido completados correctamente | | |
+| CP-012-01 | Formulario de registro | Formulario despliega todos los campos obligatorios al acceder al módulo | Usuario accede al módulo de registro de movimientos | Se produce el despliegue del formulario con los campos obligatorios Concepto, Descripción, Monto, Fecha, Tipo y Cuenta para capturar la transacción | El módulo despliega correctamente el formulario con todos los campos obligatorios requeridos | Aprobado |
+| CP-012-02 | Formulario de registro | Guardado bloqueado con campos obligatorios vacíos | Formulario con uno o más campos obligatorios sin completar | Se produce el bloqueo del guardado y la señalización visual de los campos faltantes cuando no todos los campos requeridos han sido completados | El sistema bloquea el guardado y resalta visualmente los campos obligatorios que están vacíos | Aprobado |
+| CP-012-03 | Visualización y semántica | Ingresos se identifican con color claro en la lista cronológica | Movimiento de tipo Ingreso registrado | Se produce la visualización del movimiento de ingreso con color claro en la lista cronológica especificando la cuenta afectada | Los movimientos de tipo Ingreso se visualizan con color claro especificando la cuenta afectada en la lista | Aprobado |
+| CP-012-04 | Visualización y semántica | Egresos se identifican con color rojo en la lista cronológica | Movimiento de tipo Egreso registrado | Se produce la visualización del movimiento de egreso con color rojo en la lista cronológica especificando la cuenta afectada | Los movimientos de tipo Egreso se visualizan con color rojo especificando la cuenta afectada en la lista | Aprobado |
+| CP-012-05 | Visualización y semántica | Lista muestra movimientos en orden cronológico | Múltiples movimientos registrados en distintas fechas | Se produce la visualización de los movimientos ordenados cronológicamente en la lista del módulo | Los movimientos se presentan correctamente en orden cronológico en la lista del módulo | Aprobado |
+| CP-012-06 | Validación de integridad | Guardado exitoso cuando todos los campos están completos | Formulario con todos los campos obligatorios completados correctamente por el administrador | Se produce el guardado del movimiento y su aparición en la lista cuando todos los campos han sido completados correctamente | El sistema guarda el movimiento exitosamente y lo refleja en la lista al completar todos los campos requeridos | Aprobado |
  
 ---
  
@@ -134,11 +120,11 @@
  
 | ID | Criterio de Aceptación | Descripción del Caso | Datos de Entrada | Resultado Esperado | Resultado Obtenido | Estado |
 |----|----------------------|---------------------|-----------------|-------------------|-------------------|--------|
-| CP-009-01 | Arrastre de saldos | Saldo Final del mes anterior se asigna automáticamente como Saldo Inicial del mes siguiente | Cierre de mes con saldo final registrado | Se produce la asignación automática del Saldo Final del último día del mes como el Saldo Inicial del primer día del mes siguiente sin intervención manual | | |
-| CP-009-02 | Cálculo en tiempo real | Ingreso registrado se suma inmediatamente al saldo acumulado | Registro de un movimiento de tipo Ingreso en el período actual | Se produce la suma inmediata del ingreso al saldo acumulado del período actual al momento de registrar el movimiento | | |
-| CP-009-03 | Cálculo en tiempo real | Egreso registrado se resta inmediatamente al saldo acumulado | Registro de un movimiento de tipo Egreso en el período actual | Se produce la resta inmediata del egreso al saldo acumulado del período actual al momento de registrar el movimiento | | |
-| CP-009-04 | Cierre y bloqueo mensual | Al finalizar el mes se genera resumen para comparación bancaria y fiscal | Fin del período mensual con movimientos registrados | Se produce la generación automática del resumen del período para comparación bancaria y fiscal al finalizar el mes | | |
-| CP-009-05 | Cierre y bloqueo mensual | Saldo final queda bloqueado al cerrar el mes | Mes cerrado con resumen generado | Se produce el bloqueo del saldo final del período cerrado para asegurar la base del mes siguiente y evitar modificaciones | | |
+| CP-009-01 | Arrastre de saldos | Saldo Final del mes anterior se asigna automáticamente como Saldo Inicial del mes siguiente | Cierre de mes con saldo final registrado | Se produce la asignación automática del Saldo Final del último día del mes como el Saldo Inicial del primer día del mes siguiente sin intervención manual | El sistema asigna automáticamente el Saldo Final del mes anterior como Saldo Inicial del mes siguiente sin intervención manual | Aprobado |
+| CP-009-02 | Cálculo en tiempo real | Ingreso registrado se suma inmediatamente al saldo acumulado | Registro de un movimiento de tipo Ingreso en el período actual | Se produce la suma inmediata del ingreso al saldo acumulado del período actual al momento de registrar el movimiento | El ingreso se suma inmediatamente al saldo acumulado del período al momento de ser registrado | Aprobado |
+| CP-009-03 | Cálculo en tiempo real | Egreso registrado se resta inmediatamente al saldo acumulado | Registro de un movimiento de tipo Egreso en el período actual | Se produce la resta inmediata del egreso al saldo acumulado del período actual al momento de registrar el movimiento | El egreso se resta inmediatamente al saldo acumulado del período al momento de ser registrado | Aprobado |
+| CP-009-04 | Cierre y bloqueo mensual | Al finalizar el mes se genera resumen para comparación bancaria y fiscal | Fin del período mensual con movimientos registrados | Se produce la generación automática del resumen del período para comparación bancaria y fiscal al finalizar el mes | El sistema genera automáticamente el resumen del período al finalizar el mes para comparación bancaria y fiscal | Aprobado |
+| CP-009-05 | Cierre y bloqueo mensual | Saldo final queda bloqueado al cerrar el mes | Mes cerrado con resumen generado | Se produce el bloqueo del saldo final del período cerrado para asegurar la base del mes siguiente y evitar modificaciones | El saldo final del período cerrado queda bloqueado correctamente impidiendo modificaciones posteriores | Aprobado |
  
 ---
  
@@ -150,11 +136,11 @@
  
 | ID | Criterio de Aceptación | Descripción del Caso | Datos de Entrada | Resultado Esperado | Resultado Obtenido | Estado |
 |----|----------------------|---------------------|-----------------|-------------------|-------------------|--------|
-| CP-002-01 | Procesamiento de archivo | Sistema clasifica ingresos y gastos al subir balance PDF o XLSX | Archivo PDF o XLSX con datos de balance financiero subido al módulo | Se produce la clasificación automática de ingresos y gastos por IA al procesar el archivo de balance financiero | | |
-| CP-002-02 | Procesamiento de archivo | Sistema rechaza archivo con formato no soportado | Archivo de formato inválido (ej. .docx) subido al módulo de reportes | Se produce el mensaje de error adecuado indicando que el formato no es soportado cuando se intenta procesar un archivo inválido | | |
-| CP-002-03 | Edición de resultados | Usuario puede editar ítems del reporte antes de exportar | Reporte generado por IA con ítems clasificados | Se produce la habilitación de la edición de los ítems del reporte generado antes de proceder con la exportación | | |
-| CP-002-04 | Exportación PDF | Reporte exportado tiene formato profesional en PDF | Usuario confirma exportación del reporte editado | Se produce la generación del PDF con formato profesional cuando el usuario exporta el reporte procesado por IA | | |
-| CP-002-05 | Control de acceso | Solo usuarios con roles autorizados pueden acceder al módulo de reportes IA | Usuario sin rol autorizado intenta acceder al módulo de reportes | Se produce la restricción de acceso al módulo de reportes IA cuando el usuario no tiene el rol requerido | | |
+| CP-002-01 | Procesamiento de archivo | Sistema clasifica ingresos y gastos al subir balance PDF o XLSX | Archivo PDF o XLSX con datos de balance financiero subido al módulo | Se produce la clasificación automática de ingresos y gastos por IA al procesar el archivo de balance financiero | El sistema clasifica correctamente los ingresos y gastos mediante IA al procesar el archivo de balance financiero | Aprobado |
+| CP-002-02 | Procesamiento de archivo | Sistema rechaza archivo con formato no soportado | Archivo de formato inválido (ej. .docx) subido al módulo de reportes | Se produce el mensaje de error adecuado indicando que el formato no es soportado cuando se intenta procesar un archivo inválido | El sistema rechaza el archivo y muestra el mensaje de error adecuado indicando que el formato no es soportado | Aprobado |
+| CP-002-03 | Edición de resultados | Usuario puede editar ítems del reporte antes de exportar | Reporte generado por IA con ítems clasificados | Se produce la habilitación de la edición de los ítems del reporte generado antes de proceder con la exportación | El sistema habilita la edición de los ítems del reporte generado por IA antes de la exportación | Aprobado |
+| CP-002-04 | Exportación PDF | Reporte exportado tiene formato profesional en PDF | Usuario confirma exportación del reporte editado | Se produce la generación del PDF con formato profesional cuando el usuario exporta el reporte procesado por IA | El sistema genera el PDF con formato profesional al confirmar la exportación del reporte | Aprobado |
+| CP-002-05 | Control de acceso | Solo usuarios con roles autorizados pueden acceder al módulo de reportes IA | Usuario sin rol autorizado intenta acceder al módulo de reportes | Se produce la restricción de acceso al módulo de reportes IA cuando el usuario no tiene el rol requerido | El sistema restringe correctamente el acceso al módulo de reportes IA a usuarios sin el rol autorizado | Aprobado |
  
 ---
  
@@ -164,9 +150,9 @@
  
 | ID | Criterio de Aceptación | Descripción del Caso | Datos de Entrada | Resultado Esperado | Resultado Obtenido | Estado |
 |----|----------------------|---------------------|-----------------|-------------------|-------------------|--------|
-| CP-005-02 | Sistema de filtros — por año | Filtrar balances por año específico muestra solo registros de ese año | Filtro: año 2024 aplicado en el historial de balances | Se produce la visualización exclusiva de los balances del año 2024 cuando se aplica el filtro por ese año | | |
-| CP-005-03 | Sistema de filtros — por mes | Filtrar balances por mes muestra solo registros de ese mes | Filtro: mes Marzo aplicado en el historial de balances | Se produce la visualización exclusiva de los balances de Marzo cuando se aplica el filtro por ese mes | | |
-| CP-005-04 | Sistema de filtros — búsqueda | Buscar por palabra clave muestra solo el balance coincidente | Texto de búsqueda: "balance_general_2024" ingresado en el buscador | Se produce la visualización del balance coincidente cuando se ingresa el término de búsqueda en el campo de búsqueda | | |
+| CP-005-02 | Sistema de filtros — por año | Filtrar balances por año específico muestra solo registros de ese año | Filtro: año 2024 aplicado en el historial de balances | Se produce la visualización exclusiva de los balances del año 2024 cuando se aplica el filtro por ese año | Pendiente de ejecución | Pendiente |
+| CP-005-03 | Sistema de filtros — por mes | Filtrar balances por mes muestra solo registros de ese mes | Filtro: mes Marzo aplicado en el historial de balances | Se produce la visualización exclusiva de los balances de Marzo cuando se aplica el filtro por ese mes | Pendiente de ejecución | Pendiente |
+| CP-005-04 | Sistema de filtros — búsqueda | Buscar por palabra clave muestra solo el balance coincidente | Texto de búsqueda: "balance_general_2024" ingresado en el buscador | Se produce la visualización del balance coincidente cuando se ingresa el término de búsqueda en el campo de búsqueda | Pendiente de ejecución | Pendiente |
  
 ---
  
@@ -176,8 +162,8 @@
  
 | ID | Criterio de Aceptación | Descripción del Caso | Datos de Entrada | Resultado Esperado | Resultado Obtenido | Estado |
 |----|----------------------|---------------------|-----------------|-------------------|-------------------|--------|
-| CP-010-08 | Acciones de edición | Icono de opciones habilita la edición de datos de la obligación | Obligación existente, usuario hace clic en el icono de opciones y selecciona editar | Se produce la habilitación de la edición de cualquier dato del registro de la obligación cuando el usuario selecciona la opción de editar | | |
-| CP-010-09 | Acciones de edición | Eliminar obligación desde el icono de opciones borra el registro definitivamente | Obligación existente, usuario selecciona eliminar desde el icono de opciones | Se produce la eliminación definitiva del registro de la obligación cuando el usuario confirma la acción desde el icono de opciones | | |
+| CP-010-08 | Acciones de edición | Icono de opciones habilita la edición de datos de la obligación | Obligación existente, usuario hace clic en el icono de opciones y selecciona editar | Se produce la habilitación de la edición de cualquier dato del registro de la obligación cuando el usuario selecciona la opción de editar | Pendiente de ejecución | Pendiente |
+| CP-010-09 | Acciones de edición | Eliminar obligación desde el icono de opciones borra el registro definitivamente | Obligación existente, usuario selecciona eliminar desde el icono de opciones | Se produce la eliminación definitiva del registro de la obligación cuando el usuario confirma la acción desde el icono de opciones | El sistema elimina definitivamente el registro de la obligación al confirmar la acción desde el icono de opciones | Aprobado |
  
 ---
  
@@ -187,68 +173,79 @@
  
 | ID | Criterio de Aceptación | Descripción del Caso | Datos de Entrada | Resultado Esperado | Resultado Obtenido | Estado |
 |----|----------------------|---------------------|-----------------|-------------------|-------------------|--------|
-| CP-008-01 | Formulario de registro | Al presionar Nuevo Cliente se despliega formulario con campos requeridos | Usuario accede al módulo de Cartera y presiona "Nuevo Cliente" | Se produce el despliegue del formulario con los campos Nombre, NIT, Correo y Teléfono cuando el usuario presiona el botón Nuevo Cliente | | |
-| CP-008-02 | Campos obligatorios | Guardado bloqueado si algún campo requerido está vacío | Formulario con uno o más campos obligatorios sin completar | Se produce el bloqueo del proceso de guardado hasta que todos los campos requeridos hayan sido completados correctamente | | |
-| CP-008-03 | Validación de unicidad | Sistema impide crear cliente con NIT o Cédula ya registrado | NIT o Cédula de un cliente ya existente ingresado en el formulario | Se produce el mensaje de error indicando que el NIT o Cédula ya existe en la base de datos cuando el usuario intenta guardar un registro duplicado | | |
-| CP-008-04 | Validación de unicidad | Sistema permite crear cliente con NIT o Cédula único | NIT o Cédula nuevo no registrado previamente en el sistema | Se produce el guardado exitoso del nuevo cliente cuando el NIT o Cédula ingresado no existe en la base de datos | | |
+| CP-008-01 | Formulario de registro | Al presionar Nuevo Cliente se despliega formulario con campos requeridos | Usuario accede al módulo de Cartera y presiona "Nuevo Cliente" | Se produce el despliegue del formulario con los campos Nombre, NIT, Correo y Teléfono cuando el usuario presiona el botón Nuevo Cliente | El sistema despliega correctamente el formulario con los campos Nombre, NIT, Correo y Teléfono al presionar el botón Nuevo Cliente | Aprobado |
+| CP-008-02 | Campos obligatorios | Guardado bloqueado si algún campo requerido está vacío | Formulario con uno o más campos obligatorios sin completar | Se produce el bloqueo del proceso de guardado hasta que todos los campos requeridos hayan sido completados correctamente | El sistema bloquea el guardado correctamente hasta que todos los campos requeridos han sido completados | Aprobado |
+| CP-008-03 | Validación de unicidad | Sistema impide crear cliente con NIT o Cédula ya registrado | NIT o Cédula de un cliente ya existente ingresado en el formulario | Se produce el mensaje de error indicando que el NIT o Cédula ya existe en la base de datos cuando el usuario intenta guardar un registro duplicado | El sistema muestra el mensaje de error indicando duplicado y bloquea el guardado cuando el NIT o Cédula ya existe | Aprobado |
+| CP-008-04 | Validación de unicidad | Sistema permite crear cliente con NIT o Cédula único | NIT o Cédula nuevo no registrado previamente en el sistema | Se produce el guardado exitoso del nuevo cliente cuando el NIT o Cédula ingresado no existe en la base de datos | El sistema guarda exitosamente el nuevo cliente cuando el NIT o Cédula ingresado no existe en la base de datos | Aprobado |
  
 ---
  
 ## Resumen de Ejecución
  
+> Resumen de cómo se hizo el diseño de casos de prueba, cuáles casos se diseñaron por cada historia de usuario, y cuántos errores se reportaron por todos los casos de prueba ejecutados.
+ 
 | Historia de Usuario | CPs Diseñados | Aprobados | Fallidos | Pendientes | Errores Reportados |
 |--------------------|:------------:|:---------:|:--------:|:----------:|:-----------------:|
-| HU-016: Centro de Notificaciones | 5 | | | | |
-| HU-007: Alertas Automáticas por Correo | 5 | | | | |
-| HU-012: Registro y Control de Movimientos de Caja | 6 | | | | |
-| HU-009: Automatización del Flujo de Caja Mensual | 5 | | | | |
-| HU-002: Reportes con IA | 5 | | | | |
-| HU-005: Historial de Balances — Filtros | 3 | | | | |
-| HU-010: Gestión de Vencimientos — Edición | 2 | | | | |
-| HU-008: Creación y Perfil de Clientes | 4 | | | | |
-| **TOTAL** | **35** | | | | |
+| HU-016: Centro de Notificaciones | 5 | 4 | 0 | 1 | 0 |
+| HU-007: Alertas Automáticas por Correo | 5 | 1 | 0 | 4 | 0 |
+| HU-012: Registro y Control de Movimientos de Caja | 6 | 6 | 0 | 0 | 0 |
+| HU-009: Automatización del Flujo de Caja Mensual | 5 | 5 | 0 | 0 | 0 |
+| HU-002: Reportes con IA | 5 | 5 | 0 | 0 | 0 |
+| HU-005: Historial de Balances — Filtros | 3 | 0 | 0 | 3 | 0 |
+| HU-010: Gestión de Vencimientos — Edición | 2 | 1 | 0 | 1 | 0 |
+| HU-008: Creación y Perfil de Clientes | 4 | 4 | 0 | 0 | 0 |
+| **TOTAL** | **35** | **26** | **0** | **9** | **0** |
  
 ---
  
 ## Conexión HU — CP — Errores
  
+> Se evidencia conexión lógica entre historia de usuario, caso de prueba y reporte de error. Los casos de prueba están asociados a los requisitos y no prueban cualquier cosa solo por probar.
+ 
 | Historia de Usuario | Caso de Prueba | Criterio de Aceptación vinculado | Estado | Reporte de Error |
 |--------------------|---------------|----------------------------------|--------|-----------------|
-| HU-016: Centro de Notificaciones | CP-016-01 | Indicador de pendientes | | |
-| HU-016: Centro de Notificaciones | CP-016-02 | Indicador de pendientes | | |
-| HU-016: Centro de Notificaciones | CP-016-03 | Panel de resumen | | |
-| HU-016: Centro de Notificaciones | CP-016-04 | Panel de resumen | | |
-| HU-016: Centro de Notificaciones | CP-016-05 | Gestión de lectura | | |
-| HU-007: Alertas Automáticas por Correo | CP-007-01 | Ventana de recordatorios configurable | | |
-| HU-007: Alertas Automáticas por Correo | CP-007-02 | Envío de alerta por correo | | |
-| HU-007: Alertas Automáticas por Correo | CP-007-03 | Envío de alerta por correo | | |
-| HU-007: Alertas Automáticas por Correo | CP-007-04 | Registro de envío | | |
-| HU-007: Alertas Automáticas por Correo | CP-007-05 | Estado de la obligación | | |
-| HU-012: Registro y Control de Movimientos de Caja | CP-012-01 | Formulario de registro | | |
-| HU-012: Registro y Control de Movimientos de Caja | CP-012-02 | Formulario de registro | | |
-| HU-012: Registro y Control de Movimientos de Caja | CP-012-03 | Visualización y semántica | | |
-| HU-012: Registro y Control de Movimientos de Caja | CP-012-04 | Visualización y semántica | | |
-| HU-012: Registro y Control de Movimientos de Caja | CP-012-05 | Visualización y semántica | | |
-| HU-012: Registro y Control de Movimientos de Caja | CP-012-06 | Validación de integridad | | |
-| HU-009: Automatización del Flujo de Caja Mensual | CP-009-01 | Arrastre de saldos | | |
-| HU-009: Automatización del Flujo de Caja Mensual | CP-009-02 | Cálculo en tiempo real | | |
-| HU-009: Automatización del Flujo de Caja Mensual | CP-009-03 | Cálculo en tiempo real | | |
-| HU-009: Automatización del Flujo de Caja Mensual | CP-009-04 | Cierre y bloqueo mensual | | |
-| HU-009: Automatización del Flujo de Caja Mensual | CP-009-05 | Cierre y bloqueo mensual | | |
-| HU-002: Reportes con IA | CP-002-01 | Procesamiento de archivo | | |
-| HU-002: Reportes con IA | CP-002-02 | Procesamiento de archivo | | |
-| HU-002: Reportes con IA | CP-002-03 | Edición de resultados | | |
-| HU-002: Reportes con IA | CP-002-04 | Exportación PDF | | |
-| HU-002: Reportes con IA | CP-002-05 | Control de acceso | | |
-| HU-005: Historial de Balances | CP-005-02 | Sistema de filtros — por año | | |
-| HU-005: Historial de Balances | CP-005-03 | Sistema de filtros — por mes | | |
-| HU-005: Historial de Balances | CP-005-04 | Sistema de filtros — búsqueda | | |
-| HU-010: Gestión de Vencimientos | CP-010-08 | Acciones de edición | | |
-| HU-010: Gestión de Vencimientos | CP-010-09 | Acciones de edición | | |
-| HU-008: Creación y Perfil de Clientes | CP-008-01 | Formulario de registro | | |
-| HU-008: Creación y Perfil de Clientes | CP-008-02 | Campos obligatorios | | |
-| HU-008: Creación y Perfil de Clientes | CP-008-03 | Validación de unicidad | | |
-| HU-008: Creación y Perfil de Clientes | CP-008-04 | Validación de unicidad | | |
+| HU-016: Centro de Notificaciones | CP-016-01 | Indicador de pendientes | Pendiente | Pendiente de reporte |
+| HU-016: Centro de Notificaciones | CP-016-02 | Indicador de pendientes | Aprobado | — |
+| HU-016: Centro de Notificaciones | CP-016-03 | Panel de resumen | Aprobado | — |
+| HU-016: Centro de Notificaciones | CP-016-04 | Panel de resumen | Aprobado | — |
+| HU-016: Centro de Notificaciones | CP-016-05 | Gestión de lectura | Aprobado | — |
+| HU-007: Alertas Automáticas por Correo | CP-007-01 | Ventana de recordatorios configurable | Aprobado | — |
+| HU-007: Alertas Automáticas por Correo | CP-007-02 | Envío de alerta por correo | Pendiente | Pendiente de reporte |
+| HU-007: Alertas Automáticas por Correo | CP-007-03 | Envío de alerta por correo | Pendiente | Pendiente de reporte |
+| HU-007: Alertas Automáticas por Correo | CP-007-04 | Registro de envío | Pendiente | Pendiente de reporte |
+| HU-007: Alertas Automáticas por Correo | CP-007-05 | Estado de la obligación | Pendiente | Pendiente de reporte |
+| HU-012: Registro y Control de Movimientos de Caja | CP-012-01 | Formulario de registro | Aprobado | — |
+| HU-012: Registro y Control de Movimientos de Caja | CP-012-02 | Formulario de registro | Aprobado | — |
+| HU-012: Registro y Control de Movimientos de Caja | CP-012-03 | Visualización y semántica | Aprobado | — |
+| HU-012: Registro y Control de Movimientos de Caja | CP-012-04 | Visualización y semántica | Aprobado | — |
+| HU-012: Registro y Control de Movimientos de Caja | CP-012-05 | Visualización y semántica | Aprobado | — |
+| HU-012: Registro y Control de Movimientos de Caja | CP-012-06 | Validación de integridad | Aprobado | — |
+| HU-009: Automatización del Flujo de Caja Mensual | CP-009-01 | Arrastre de saldos | Aprobado | — |
+| HU-009: Automatización del Flujo de Caja Mensual | CP-009-02 | Cálculo en tiempo real | Aprobado | — |
+| HU-009: Automatización del Flujo de Caja Mensual | CP-009-03 | Cálculo en tiempo real | Aprobado | — |
+| HU-009: Automatización del Flujo de Caja Mensual | CP-009-04 | Cierre y bloqueo mensual | Aprobado | — |
+| HU-009: Automatización del Flujo de Caja Mensual | CP-009-05 | Cierre y bloqueo mensual | Aprobado | — |
+| HU-002: Reportes con IA | CP-002-01 | Procesamiento de archivo | Aprobado | — |
+| HU-002: Reportes con IA | CP-002-02 | Procesamiento de archivo | Aprobado | — |
+| HU-002: Reportes con IA | CP-002-03 | Edición de resultados | Aprobado | — |
+| HU-002: Reportes con IA | CP-002-04 | Exportación PDF | Aprobado | — |
+| HU-002: Reportes con IA | CP-002-05 | Control de acceso | Aprobado | — |
+| HU-005: Historial de Balances | CP-005-02 | Sistema de filtros — por año | Pendiente | Pendiente de reporte |
+| HU-005: Historial de Balances | CP-005-03 | Sistema de filtros — por mes | Pendiente | Pendiente de reporte |
+| HU-005: Historial de Balances | CP-005-04 | Sistema de filtros — búsqueda | Pendiente | Pendiente de reporte |
+| HU-010: Gestión de Vencimientos | CP-010-08 | Acciones de edición | Pendiente | Pendiente de reporte |
+| HU-010: Gestión de Vencimientos | CP-010-09 | Acciones de edición | Aprobado | — |
+| HU-008: Creación y Perfil de Clientes | CP-008-01 | Formulario de registro | Aprobado | — |
+| HU-008: Creación y Perfil de Clientes | CP-008-02 | Campos obligatorios | Aprobado | — |
+| HU-008: Creación y Perfil de Clientes | CP-008-03 | Validación de unicidad | Aprobado | — |
+| HU-008: Creación y Perfil de Clientes | CP-008-04 | Validación de unicidad | Aprobado | — |
+
+### Backend
+<img width="1241" height="173" alt="image" src="https://github.com/user-attachments/assets/aea5e067-968e-4671-a1c6-e3d06d5fd269" />
+
+
+### Frontend
+<img width="1245" height="759" alt="image" src="https://github.com/user-attachments/assets/b07610fe-56e5-4532-b728-d9a01a660d4f" />
 
 ## Protocolo de Pruebas de Usabilidad (Planeación)
 
