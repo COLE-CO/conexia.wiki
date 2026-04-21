@@ -173,10 +173,10 @@
  
 | ID | Criterio de Aceptación | Descripción del Caso | Datos de Entrada | Resultado Esperado | Resultado Obtenido | Estado |
 |----|----------------------|---------------------|-----------------|-------------------|-------------------|--------|
-| CP-008-01 | Formulario de registro | Al presionar Nuevo Cliente se despliega formulario con campos requeridos | Usuario accede al módulo de Cartera y presiona "Nuevo Cliente" | Se produce el despliegue del formulario con los campos Nombre, NIT, Correo y Teléfono cuando el usuario presiona el botón Nuevo Cliente | El sistema despliega correctamente el formulario con los campos Nombre, NIT, Correo y Teléfono al presionar el botón Nuevo Cliente | Aprobado |
-| CP-008-02 | Campos obligatorios | Guardado bloqueado si algún campo requerido está vacío | Formulario con uno o más campos obligatorios sin completar | Se produce el bloqueo del proceso de guardado hasta que todos los campos requeridos hayan sido completados correctamente | El sistema bloquea el guardado correctamente hasta que todos los campos requeridos han sido completados | Aprobado |
-| CP-008-03 | Validación de unicidad | Sistema impide crear cliente con NIT o Cédula ya registrado | NIT o Cédula de un cliente ya existente ingresado en el formulario | Se produce el mensaje de error indicando que el NIT o Cédula ya existe en la base de datos cuando el usuario intenta guardar un registro duplicado | El sistema muestra el mensaje de error indicando duplicado y bloquea el guardado cuando el NIT o Cédula ya existe | Aprobado |
-| CP-008-04 | Validación de unicidad | Sistema permite crear cliente con NIT o Cédula único | NIT o Cédula nuevo no registrado previamente en el sistema | Se produce el guardado exitoso del nuevo cliente cuando el NIT o Cédula ingresado no existe en la base de datos | El sistema guarda exitosamente el nuevo cliente cuando el NIT o Cédula ingresado no existe en la base de datos | Aprobado |
+| CP-008-01 | Formulario de registro | Al presionar Nuevo Cliente se despliega formulario con campos requeridos | Usuario accede al módulo de Cartera y presiona "Nuevo Cliente" | Se produce el despliegue del formulario con los campos Nombre, NIT, Correo y Teléfono cuando el usuario presiona el botón Nuevo Cliente | Pendiente de ejecución | Aprobado |
+| CP-008-02 | Campos obligatorios | Guardado bloqueado si algún campo requerido está vacío | Formulario con uno o más campos obligatorios sin completar | Se produce el bloqueo del proceso de guardado hasta que todos los campos requeridos hayan sido completados correctamente | Pendiente de ejecución | Pendiente |
+| CP-008-03 | Validación de unicidad | Sistema impide crear cliente con NIT o Cédula ya registrado | NIT o Cédula de un cliente ya existente ingresado en el formulario | Se produce el mensaje de error indicando que el NIT o Cédula ya existe en la base de datos cuando el usuario intenta guardar un registro duplicado | Pendiente de ejecución | Pendiente  |
+| CP-008-04 | Validación de unicidad | Sistema permite crear cliente con NIT o Cédula único | NIT o Cédula nuevo no registrado previamente en el sistema | Se produce el guardado exitoso del nuevo cliente cuando el NIT o Cédula ingresado no existe en la base de datos | Pendiente de ejecución | Pendiente  |
  
 ---
  
@@ -193,8 +193,8 @@
 | HU-002: Reportes con IA | 5 | 5 | 0 | 0 | 0 |
 | HU-005: Historial de Balances — Filtros | 3 | 0 | 0 | 3 | 0 |
 | HU-010: Gestión de Vencimientos — Edición | 2 | 1 | 0 | 1 | 0 |
-| HU-008: Creación y Perfil de Clientes | 4 | 4 | 0 | 0 | 0 |
-| **TOTAL** | **35** | **26** | **0** | **9** | **0** |
+| HU-008: Creación y Perfil de Clientes | 4 | 0 | 0 | 4 | 0 |
+| **TOTAL** | **35** | **22** | **0** | **13** | **0** |
  
 ---
  
@@ -235,10 +235,10 @@
 | HU-005: Historial de Balances | CP-005-04 | Sistema de filtros — búsqueda | Pendiente | Pendiente de reporte |
 | HU-010: Gestión de Vencimientos | CP-010-08 | Acciones de edición | Pendiente | Pendiente de reporte |
 | HU-010: Gestión de Vencimientos | CP-010-09 | Acciones de edición | Aprobado | — |
-| HU-008: Creación y Perfil de Clientes | CP-008-01 | Formulario de registro | Aprobado | — |
-| HU-008: Creación y Perfil de Clientes | CP-008-02 | Campos obligatorios | Aprobado | — |
-| HU-008: Creación y Perfil de Clientes | CP-008-03 | Validación de unicidad | Aprobado | — |
-| HU-008: Creación y Perfil de Clientes | CP-008-04 | Validación de unicidad | Aprobado | — |
+| HU-008: Creación y Perfil de Clientes | CP-008-01 | Formulario de registro | Pendiente| Pendiente de reporte|
+| HU-008: Creación y Perfil de Clientes | CP-008-02 | Campos obligatorios | Pendiente| Pendiente de reporte|
+| HU-008: Creación y Perfil de Clientes | CP-008-03 | Validación de unicidad | Pendiente| Pendiente de reporte|
+| HU-008: Creación y Perfil de Clientes | CP-008-04 | Validación de unicidad | Pendiente | Pendiente de reporte|
 
 ### Backend
 <img width="1241" height="173" alt="image" src="https://github.com/user-attachments/assets/aea5e067-968e-4671-a1c6-e3d06d5fd269" />
