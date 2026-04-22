@@ -50,5 +50,6 @@ Nos reunimos en la universidad un dia que coincidimos, miramos lo que habiamos h
 ### Reunion de Seguimiento
 El dia anterior a la entrega nos reunimos de manera virtual para revisar lo que tenemos y corregir detalles minimos del entregable. Tambien, preparamos la presentacion para la exposicion del sprint 2.
 
-#### Importante
-La empresa lamentablemente para este Sprint no tuvo tiempo de una reunion virtual con nosotros, la comunicación se hizo totalmente por chat.
+#### Reunion Pre-Entrega
+Se hizo con nuestro producto owner Duverney para validar avances y que sigamos por el mismo camino. Pendiente esta refinar algunas funcionalidades pero las HU estan en su gran mayoria cubiertas.
+<img width="1600" height="868" alt="image" src="https://github.com/user-attachments/assets/0b3fbf21-ff3c-4bb4-a4c1-e61e2681bc48" />
