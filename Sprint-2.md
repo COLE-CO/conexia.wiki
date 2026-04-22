@@ -364,6 +364,32 @@ Son costos asociados a la cantidad de productos o clientes.
 <img width="1245" height="759" alt="image" src="https://github.com/user-attachments/assets/b07610fe-56e5-4532-b728-d9a01a660d4f" />
 
 
+Funcionalidad | Archivos y Líneas | Casos Cubiertos | Completo | Observación
+-- | -- | -- | -- | --
+Login | LoginPage.test.tsx (line 57), LoginPage.test.tsx (line 73) | Inicio de sesión exitoso y redirección — Credenciales inválidas muestran error | Sí | Cumple bien
+Cambio de contraseña | ChangePasswordPage.test.tsx (line 51), ChangePasswordPage.test.tsx (line 72), ChangePasswordPage.test.tsx (line 89) | Actualiza contraseña y redirige al dashboard — Bloquea contraseñas distintas y muestra error del backend | Sí | Antes faltaba; ahora ya queda cubierta
+Protección por rol | ProtectedRoute.test.tsx (line 54), ProtectedRoute.test.tsx (line 61) | Usuario autorizado entra — Usuario sin permiso es redirigido | Sí | Cumple
+Dashboard | DashboardPage.test.tsx (line 150), DashboardPage.test.tsx (line 167) | Navega a crear obligación — Rol sin dashboard ve acceso restringido | Sí | Cumple
+Sidebar / navegación lateral | Sidebar.test.tsx (line 40), Sidebar.test.tsx (line 83) | Muestra opciones según rol — Oculta/muestra opciones según alertas y minimización | Sí | Tiene varios escenarios
+Family Office: eliminación de balances | FamilyOfficePage.test.tsx (line 209), FamilyOfficePage.test.tsx (line 226) | Confirma y elimina balance — Cancela y conserva balance | Sí | Buen ejemplo de happy path + alternativo
+Family Office: obligaciones | FamilyOfficePage.test.tsx (line 240), FamilyOfficePage.test.tsx (line 274) | Edita obligación — Elimina obligación | Parcial | Hay dos pruebas, pero no son la dupla clásica de la misma acción
+Family Office: reportes IA | FamilyOfficePage.test.tsx (line 294) | Genera y exporta PDF — No se ve caso alternativo explícito | No | Sigue faltando prueba de error/cancelación
+Family Office: carga de balances | FamilyOfficePage.test.tsx (line 324) | No se ve caso exitoso de carga — Rechaza formato no permitido | No | Sigue faltando el happy path
+Ajustes / perfil | SettingsPage.test.tsx (line 78), SettingsPage.test.tsx (line 147), SettingsPage.test.tsx (line 172) | Guarda cambios correctamente — Rango inválido y fallo al guardar | Sí | Muy bien cubierta
+Notificaciones | NotificationsPage.test.tsx (line 128), NotificationsPage.test.tsx (line 140) | Lista y ordena notificaciones — Marca como leída y cambia estado | Sí | Cumple
+Flujo de caja: registrar movimiento | CashFlowPage.test.tsx (line 160), CashFlowPage.test.tsx (line 186) | Guarda movimiento válido — Bloquea guardado por campos faltantes | Sí | Cumple
+Flujo de caja: cierre mensual | CashFlowPage.test.tsx (line 231), CashFlowPage.test.tsx (line 259) | Confirma cierre de mes — Cancela antes de confirmar | Sí | Ya quedó con happy path y alternativo
+Facturas | Ruta en App.tsx (line 76) | No se encontraron pruebas | No | Falta cobertura
+Reportes | Ruta en App.tsx (line 86) | No se encontraron pruebas | No | Falta cobertura
+Backend auth: actualizar perfil | test_auth_router.py (line 11), test_auth_router.py (line 30) | Actualiza perfil válido — Rechaza cambio de email | Sí | Cumple
+Backend balances: consulta con filtros | test_balance_service.py (line 20), test_balance_service.py (line 29) | Consulta base ordenada — Consulta con filtros | Sí | Aceptable para sustentar servicio
+Backend cash flow: creación de movimiento | test_cash_flow_service.py (line 31), test_cash_flow_service.py (line 46) | Crea movimiento válido y actualiza saldo — Rechaza egreso por saldo insuficiente | Sí | Mucho mejor que antes
+Backend cash flow: cierre mensual | test_cash_flow_service.py (line 79), test_cash_flow_service.py (line 110) | Cierra el mes correctamente — Rechaza si falta cerrar el mes anterior | Sí | Ya tiene la dupla esperada
+Backend cash flow: roles permitidos | test_cash_flow_router.py (line 7) | Valida roles permitidos — No hay alternativo | No | Sigue siendo una prueba puntual
+
+
+
+
 ## Protocolo de Pruebas de Usabilidad
 ### Conexia 
 
