@@ -132,20 +132,6 @@ Costos incurridos durante la fase de desarrollo del proyecto (3 meses).
 - Se requieren mínimo **9 clientes activos** para cubrir costos fijos mensuales
 - Según la proyección, el break-even se alcanza durante el **Año 2**
 
-### Recomendaciones
-1. **Financiamiento**: Cubrir el déficit del Año 1 ($13,734,000 COP) con
-   la inversión inicial del equipo fundador o un cliente ancla de mayor volumen
-2. **Pricing por volumen**: Ofrecer descuento a clientes con más de 50 usuarios
-   activos para acelerar el crecimiento en Año 2
-3. **Optimización de infraestructura**: Migrar a planes más económicos
-   conforme el volumen de datos lo permita
-
----
-
-**Fecha de elaboración**: Abril 2026
-**Equipo de desarrollo**: 4 desarrolladores
-**Versión del documento**: 1.0
-
 ---
 
 ### Riesgos
