@@ -3,80 +3,54 @@
 ---
 # Finanzas - Conexia
 
+---
+
 ## Presupuesto Pre-Operación
 
 Costos incurridos durante la fase de desarrollo del proyecto (3 meses).
 
-### Personal
-- 4 desarrolladores estudiantes trabajando aproximadamente 12 horas semanales
-  cada uno durante 3 meses (576 horas totales de desarrollo)
-- Registrado como inversión de capital humano del equipo fundador
-- **Subtotal Personal**: $0 COP
-
-### Equipos
-- Equipos propios de cada integrante del equipo
-- **Subtotal Equipos**: $0 COP
-
-### Licencias / Activos digitales
-- **GitHub Team**: $4 USD/usuario/mes × 4 usuarios × 3 meses = $48 USD
-  - Equivalente: $240,000 COP (TC: $5,000 COP/USD)
-- **Dominio (.com)**: $12 USD/año
-  - Equivalente: $60,000 COP
-- **Herramientas de desarrollo** (VS Code, Git, Figma Free): Gratis
-- **Subtotal Licencias**: $300,000 COP
-
-### Transporte
-- 3 reuniones presenciales × 4 personas × $15,000 COP promedio
-- La mayoría de reuniones fueron virtuales
-- **Subtotal Transporte**: $180,000 COP
-
-### Registro de propiedad intelectual
-- Registro de marca en Colombia (SIC): $1,200,000 COP
-- Asesoría legal para términos de servicio y privacidad: $2,000,000 COP
-- **Subtotal Propiedad Intelectual**: $3,200,000 COP
-
-### Publicidad
-- Diseño de branding (logo, identidad visual): $800,000 COP
-- Campaña inicial en redes sociales (LinkedIn): $1,500,000 COP
-- **Subtotal Publicidad**: $2,300,000 COP
-
-### Total Pre-Operación: $5,980,000 COP
+| RUBROS | UNIDAD | COSTO UNITARIO | CANTIDAD | SUBTOTAL |
+|--------|--------|----------------|----------|----------|
+| **PERSONAL** | Inversión de tiempo no remunerado | $0 | 4 desarrolladores × 3 meses | $0 COP |
+| **EQUIPOS** | Equipos propios | $0 | — | $0 COP |
+| **LICENCIAS / ACTIVOS DIGITALES** | GitHub Team | $20,000 COP/usuario/mes | 4 usuarios × 3 meses | $240,000 COP |
+| **LICENCIAS / ACTIVOS DIGITALES** | Dominio .com | $60,000 COP/año | 1 dominio | $60,000 COP |
+| **TRANSPORTE** | Reunión presencial | $15,000 COP/persona | 4 personas × 3 reuniones | $180,000 COP |
+| **REGISTRO DE PROPIEDAD INTELECTUAL** | Registro de marca (SIC) | $1,200,000 COP | 1 | $1,200,000 COP |
+| **REGISTRO DE PROPIEDAD INTELECTUAL** | Asesoría legal | $2,000,000 COP | 1 | $2,000,000 COP |
+| **PUBLICIDAD** | Diseño de branding | $800,000 COP | 1 | $800,000 COP |
+| **PUBLICIDAD** | Campaña redes sociales | $200,000 COP | 1 | $200,000 COP |
+| **TOTAL** | | | | **$4,680,000 COP** |
 
 ---
 
 ## Presupuesto de Operación
 
-### Costos Fijos (Mensuales)
+### Costos Fijos
 
-- **Personal**: 1 desarrollador de mantenimiento (medio tiempo)
-  — $1,750,000 COP/mes
-- **AWS S3** (almacenamiento de documentos, estimado 100 GB)
-  — $11,500 COP/mes
-- **Neon PostgreSQL** (Production Tier)
-  — $95,000 COP/mes
-- **Railway** (hosting backend)
-  — $50,000 COP/mes
-- **Vercel** (hosting frontend)
-  — $50,000 COP/mes
-- **GitHub Team** (4 usuarios)
-  — $80,000 COP/mes
-- **Dominio** (prorrateado anual)
-  — $5,000 COP/mes
-- **Monitoreo** (Sentry — free tier)
-  — $0 COP/mes
+Costos que se mantienen independientes del número de productos o clientes.
 
-**Total Costos Fijos Mensuales: $2,041,500 COP/mes**
+| Rubro | Valor mensual |
+|-------|---------------|
+| Personal — 1 desarrollador mantenimiento (medio tiempo) | $1,750,000 COP |
+| AWS S3 — almacenamiento de documentos (estimado 100 GB) | $11,500 COP |
+| Neon PostgreSQL — base de datos producción | $95,000 COP |
+| Railway — hosting backend | $50,000 COP |
+| Vercel — hosting frontend | $50,000 COP |
+| GitHub Team — 4 usuarios | $80,000 COP |
+| Dominio — prorrateado anual | $5,000 COP |
+| **Total Costos Fijos** | **$2,041,500 COP/mes** |
 
-### Costos Variables (Por cliente/producto)
+### Costos Variables
 
-- **Almacenamiento adicional en S3**: por cada 50 GB adicionales
-  — $5,750 COP/mes por cliente con alto volumen
-- **Transferencia de datos**: primeros 100 GB incluidos en fijo,
-  luego estimado — $10,000 COP/mes por cliente activo
-- **Soporte y atención al cliente**
-  — $10,000 COP/cliente/mes
+Son costos asociados a la cantidad de productos o clientes.
 
-**Costo Variable Estimado por Cliente: $25,750 COP/mes**
+| Rubro | Valor por unidad o cliente |
+|-------|---------------------------|
+| Almacenamiento adicional S3 (por cada 50 GB extra) | $5,750 COP/cliente/mes |
+| Transferencia de datos (egress S3) | $10,000 COP/cliente/mes |
+| Soporte y atención al cliente | $10,000 COP/cliente/mes |
+| **Total Costo Variable estimado** | **$25,750 COP/cliente/mes** |
 
 ---
 
@@ -122,7 +96,7 @@ Costos incurridos durante la fase de desarrollo del proyecto (3 meses).
 
 | Concepto | Monto (COP) |
 |----------|-------------|
-| Inversión Inicial (Pre-Operación) | $5,980,000 |
+| Inversión Inicial (Pre-Operación) | $4,680,000 |
 | Costo Operativo Mensual | $2,041,500 |
 | Proyección Total Ingresos 3 Años | $117,000,000 |
 | Proyección Total Costos 3 Años | $89,047,000 |
@@ -131,6 +105,7 @@ Costos incurridos durante la fase de desarrollo del proyecto (3 meses).
 ### Punto de Equilibrio (Break-even)
 - Se requieren mínimo **9 clientes activos** para cubrir costos fijos mensuales
 - Según la proyección, el break-even se alcanza durante el **Año 2**
+
 
 ---
 
