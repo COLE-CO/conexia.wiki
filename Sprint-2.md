@@ -1,9 +1,7 @@
 # Caso de Negocio (Versión 2)
 
 ---
-# Finanzas - Conexia
-
----
+## Finanzas - Conexia
 
 ## Presupuesto Pre-Operación
 
