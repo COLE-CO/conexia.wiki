@@ -1,3 +1,5 @@
+##  Ceremonias Sprint 0
+
 ### Primera ceremonia
 
 **Sesión 01 (Virtual) - Diagnóstico y Alcance:** * **Objetivo:** Identificación de problemáticas en la gestión de datos.
@@ -39,3 +41,14 @@ Se realizó una reunión con Cole&Co en la que se presentaron los avances del pr
 
 ### Reunion de Seguimiento
 Un dia antes de la entrega nos reunimos nuevamente para verificar que faltaba y corregir detalles minimos si los habia. Ademas, preparamos la presentacion para la exposicion con cole&co e hicimos retroalimentacion en que podiamos mejorar.
+
+##  Ceremonias Sprint 2
+
+### Reunion Presencial Feedback
+Nos reunimos en la universidad un dia que coincidimos, miramos lo que habiamos hecho y donde estabamos parados, esto con el fin de retroalimentar el progreso del proyecto y ver en que podiamos mejorar. Ademas, repartimos las HU para el Sprint 2.
+
+### Reunion de Seguimiento
+El dia anterior a la entrega nos reunimos de manera virtual para revisar lo que tenemos y corregir detalles minimos del entregable. Tambien, preparamos la presentacion para la exposicion del sprint 2.
+
+#### Importante
+La empresa lamentablemente para este Sprint no tuvo tiempo de una reunion virtual con nosotros, la comunicación se hizo totalmente por chat.
