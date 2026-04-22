@@ -357,11 +357,11 @@ Son costos asociados a la cantidad de productos o clientes.
 | HU-008: Creación y Perfil de Clientes | CP-008-04 | Validación de unicidad | Pendiente | Pendiente de reporte|
 
 ### Backend
-<img width="1241" height="173" alt="image" src="https://github.com/user-attachments/assets/aea5e067-968e-4671-a1c6-e3d06d5fd269" />
+<img width="1050" height="270" alt="image" src="https://github.com/user-attachments/assets/f6bbab62-0994-4a9b-8026-dab053f91256" />
 
 
 ### Frontend
-<img width="1245" height="759" alt="image" src="https://github.com/user-attachments/assets/b07610fe-56e5-4532-b728-d9a01a660d4f" />
+<img width="1048" height="742" alt="image" src="https://github.com/user-attachments/assets/a1f36a39-1534-43db-be44-43dfb4968c4c" />
 
 
 Funcionalidad | Archivos y Líneas | Casos Cubiertos | Completo | Observación
