@@ -106,26 +106,56 @@ Son costos asociados a la cantidad de productos o clientes.
 
 
 ---
+# Riesgos
 
-### Riesgos
+### Inventario de Riesgos
 
-#### Inventario de riesgos
-- R1:
-- R2:
+| Código | Riesgo | Descripción |
+|--------|--------|-------------|
+| R1 | Baja adquisición de clientes | No alcanzar el mínimo de 9 clientes necesarios para cubrir el punto de equilibrio, afectando la viabilidad financiera del proyecto. |
+| R2 | Funcionalidades incompletas | Existencia de casos de prueba pendientes en módulos críticos (notificaciones, clientes, filtros), lo que puede generar errores en producción. |
+| R3 | Dependencia de servicios externos | Fallas, cambios de precio o limitaciones en servicios cloud (hosting, base de datos, almacenamiento). |
+| R4 | Sobrecarga del equipo técnico | Limitación de recursos (1 desarrollador en operación), lo que puede retrasar mantenimiento y soporte. |
+| R5 | Riesgos de seguridad de la información | Posibles accesos no autorizados o filtración de datos financieros sensibles de clientes. |
 
-#### Matriz de Probabilidad e Impacto
-- (Ubicación de cada riesgo en la matriz)
 
-#### Matriz RACI
-- Actividad:
-  - PO:
-  - SM:
-  - TL:
-  - Stakeholders:
+### Matriz de Probabilidad e Impacto
 
-#### Estrategias de mitigación
-- Riesgo:
-  - Estrategia:
+| Riesgo | Probabilidad | Impacto | Nivel de Riesgo |
+|--------|-------------|---------|-----------------|
+| R1 | Muy Probable | Crítico | Riesgo Extremo |
+| R2 | Muy Probable | Moderado | Riesgo Moderado |
+| R3 | Posible | Crítico | Riesgo Alto |
+| R4 | Muy Probable | Moderado | Riesgo Moderado |
+| R5 | Poco Probable | Catastrófico | Riesgo Alto |
+
+
+### Matriz RACI
+
+| Actividad | PO | SM | TL | Stakeholders |
+|-----------|----|----|-----|--------------|
+| 1. Identificar riesgos | A | R | C | I |
+| 2. Analizar probabilidad e impacto | A | R | C | I |
+| 3. Definir estrategias de mitigación | A | R | R | C |
+| 4. Monitorear riesgos | I | R | R | C |
+| 5. Tomar decisiones ante riesgos críticos | A | C | R | C |
+
+**Leyenda:**
+- **R** (Responsible): Ejecuta la tarea
+- **A** (Accountable): Responsable final / toma decisiones
+- **C** (Consulted): Es consultado
+- **I** (Informed): Es informado
+
+
+### Estrategias de Mitigación
+
+| Riesgo | Estrategia |
+|--------|------------|
+| R1: Baja adquisición de clientes | Validar el producto con usuarios reales (buffet) mediante pilotos y ajustar la propuesta de valor antes de escalar comercialmente. |
+| R2: Funcionalidades incompletas | Priorizar el cierre de casos de prueba pendientes y asegurar pruebas en funcionalidades críticas antes del despliegue. |
+| R3: Dependencia de servicios externos | Seleccionar proveedores confiables y diseñar la arquitectura para permitir cambios de proveedor sin afectar el sistema. |
+| R4: Sobrecarga del equipo técnico | Documentar el sistema, automatizar procesos y planificar la ampliación del equipo según el crecimiento. |
+| R5: Seguridad de la información | Implementar autenticación robusta, control de acceso por roles, cifrado de datos y auditoría de acciones. |
 
 ---
 
