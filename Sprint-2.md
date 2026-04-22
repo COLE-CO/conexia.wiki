@@ -333,21 +333,282 @@ Son costos asociados a la cantidad de productos o clientes.
 ### Frontend
 <img width="1245" height="759" alt="image" src="https://github.com/user-attachments/assets/b07610fe-56e5-4532-b728-d9a01a660d4f" />
 
-## Protocolo de Pruebas de Usabilidad (Planeación)
 
-### Tareas
-- 
+## Protocolo de Pruebas de Usabilidad
+### Conexia 
 
-### Hipótesis
-- 
+### Objetivo Principal
 
-### Preguntas de investigación
-- 
-
-### Métricas
-- Tiempo:
-- Tasa de éxito:
-- Errores:
-- Satisfacción:
+Evaluar la usabilidad de la plataforma Conexia para garantizar una
+experiencia eficaz, eficiente y satisfactoria para los usuarios finales
+(administradores y contadores del módulo Family Office).
 
 ---
+
+### Logística de la Prueba
+
+- **Lugar**: Virtual (Google Meet) o presencial en instalaciones de la firma
+- **Fecha**: Sprint 3 — Mayo 2026
+- **Duración**: 20-25 minutos por sesión
+- **Personas**:
+  - 1 Facilitador — guía al usuario durante la sesión
+  - 1 Observador — toma notas de comportamiento y tiempos
+  - 1 Usuario por sesión (administrador o contador de la firma)
+- **Equipos**:
+  - Computador con acceso al sistema desplegado
+  - Cronómetro para registro de tiempos
+  - Formulario de registro de observaciones
+
+---
+
+### Flujo de Actividades de una Sesión
+
+1. Adecuación del equipo para la prueba
+2. Contextualización del usuario: explicar que se evalúa el sistema,
+   no al usuario, y solicitar que piense en voz alta durante la sesión
+3. Ejecución de la sesión (realización de tareas y preguntas)
+4. Aplicación del cuestionario SUS (System Usability Scale)
+5. Agradecimiento al usuario por su participación
+
+---
+
+## Hipótesis, Tareas y Preguntas
+
+---
+
+#### H1 — Registro de Empresa Cliente
+
+**Hipótesis**: Los usuarios podrán crear y gestionar una empresa cliente
+en el módulo Family Office sin asistencia, completando la tarea en menos
+de 3 minutos.
+
+**Fundamentación**: El sistema está diseñado con un flujo intuitivo de
+CRUD para entidades empresariales. Si la interfaz es clara y los campos
+están bien etiquetados, los usuarios deberían completar esta tarea sin
+dificultades.
+
+**Escenario**: Usted es un administrador del Family Office y necesita
+registrar una nueva empresa cliente que acaba de contratar los servicios
+de gestión patrimonial.
+
+**Tarea**:
+1. Ingresar al módulo Family Office
+2. Crear una nueva empresa cliente con los siguientes datos:
+   - Nombre: "Inversiones Delta S.A.S."
+   - NIT: 900.123.456-7
+3. Verificar que la empresa quedó registrada correctamente
+
+**Criterios de éxito**:
+- El usuario encuentra la opción para crear empresa en menos de 30 segundos
+- Completa el formulario sin errores de validación
+- La empresa aparece correctamente en el listado
+- Tiempo total menor a 3 minutos
+
+**Preguntas**:
+
+*Antes*: ¿Ha utilizado anteriormente sistemas de gestión empresarial o CRM?
+- Sí, frecuentemente
+- Sí, ocasionalmente
+- No, nunca
+
+*Después*: Del 1 al 5, ¿qué tan fácil fue completar esta tarea?
+- 1: Muy difícil — 2: Difícil — 3: Neutral — 4: Fácil — 5: Muy fácil
+
+---
+
+#### H2 — Carga de Balances Financieros
+
+**Hipótesis**: Los usuarios podrán cargar un balance financiero y
+clasificarlo correctamente (por empresa, año y mes) sin cometer errores,
+en menos de 4 minutos.
+
+**Fundamentación**: La carga de documentos es una funcionalidad crítica
+del sistema. Si los campos de clasificación están claramente identificados
+y el proceso de upload es estándar, los usuarios deberían completarlo sin
+dificultades aunque sea su primera vez.
+
+**Escenario**: Usted recibió el balance financiero de diciembre 2025 de
+"Inversiones Delta S.A.S." y necesita cargarlo al sistema para mantener
+la trazabilidad financiera.
+
+**Tarea**:
+1. Seleccionar la empresa "Inversiones Delta S.A.S."
+2. Cargar el archivo de balance financiero (se proporcionará un PDF de prueba)
+3. Clasificar el documento como balance mensual, año 2025, mes Diciembre
+4. Confirmar que el archivo quedó guardado y visible en el historial
+
+**Criterios de éxito**:
+- El usuario navega a la sección correcta de la empresa
+- Carga el archivo sin errores
+- Clasifica correctamente año y mes
+- El documento queda almacenado y visible
+- Tiempo total menor a 4 minutos
+
+**Preguntas**:
+
+*Antes*: ¿Con qué frecuencia trabaja con documentos financieros?
+- Diariamente
+- Semanalmente
+- Mensualmente
+- Rara vez
+
+*Después*: ¿Qué tan confiado está de que el documento quedó guardado
+correctamente?
+- Muy confiado
+- Moderadamente confiado
+- Poco confiado
+- Nada confiado
+
+---
+
+#### H3 — Búsqueda y Descarga de Documentos
+
+**Hipótesis**: Los usuarios podrán encontrar y descargar un balance
+financiero específico utilizando filtros de búsqueda en menos de
+2 minutos.
+
+**Fundamentación**: La búsqueda y recuperación de documentos es una de
+las principales razones de uso del sistema. Si los filtros son visibles
+e intuitivos, los usuarios deberían localizar documentos específicos
+rápidamente, demostrando la eficiencia del sistema frente a la gestión
+tradicional en hojas de cálculo.
+
+**Escenario**: El equipo legal necesita revisar el balance de diciembre
+2025 de "Inversiones Delta S.A.S." Necesita descargarlo para enviárselo
+por correo.
+
+**Tarea**:
+1. Buscar el balance de "Inversiones Delta S.A.S." de diciembre 2025
+2. Descargar el archivo
+3. Verificar que el archivo descargado es el correcto
+
+**Criterios de éxito**:
+- El usuario identifica dónde están los filtros de búsqueda
+- Aplica correctamente los filtros disponibles
+- Encuentra el documento en la primera búsqueda
+- Descarga exitosamente el archivo
+- Tiempo total menor a 2 minutos
+
+**Preguntas**:
+
+*Antes*: ¿Actualmente cómo busca documentos financieros en su trabajo?
+- En carpetas físicas
+- En carpetas del computador
+- En Google Drive / OneDrive
+- En un sistema especializado
+
+*Después*: Comparado con su método actual, este sistema es:
+- Mucho más rápido
+- Más rápido
+- Igual
+- Más lento
+
+---
+
+#### H4 — Control de Acceso por Roles
+
+**Hipótesis**: Los usuarios comprenderán las restricciones de acceso
+basadas en roles (RBAC) sin frustrarse, percibiendo las restricciones
+como una característica de seguridad positiva.
+
+**Fundamentación**: El sistema implementa aislamiento estricto entre
+módulos. Los usuarios deberían percibir claramente a qué secciones
+tienen acceso y entender por qué no pueden ver información de otras
+verticales.
+
+**Escenario**: Usted es un contador con permisos solo para el módulo
+Family Office. Explore el sistema libremente.
+
+**Tarea**:
+1. Navegar por las diferentes secciones disponibles
+2. Intentar acceder a módulos restringidos para su rol
+3. Observar qué información puede y no puede ver
+
+**Criterios de éxito**:
+- El usuario identifica claramente su nivel de acceso
+- Entiende por qué no puede acceder a ciertas secciones
+- No se frustra por las restricciones
+- Percibe las restricciones como una característica de seguridad
+
+**Preguntas**:
+
+*Antes*: ¿Qué tan importante es para usted que la información financiera
+esté protegida y segmentada por permisos?
+- Extremadamente importante
+- Muy importante
+- Moderadamente importante
+- Poco importante
+
+*Después*: ¿Las restricciones de acceso le generan confianza en la
+seguridad del sistema?
+- Sí, mucha confianza
+- Sí, algo de confianza
+- Es indiferente
+- No, me genera desconfianza
+
+---
+
+#### H5 — Creación de Vencimiento para una Empresa
+
+**Hipótesis**: Los usuarios podrán registrar un vencimiento fiscal
+asociado a una empresa cliente sin asistencia, completando la tarea
+en menos de 2 minutos.
+
+**Fundamentación**: El control de vencimientos es una funcionalidad
+crítica del módulo Family Office. Si el formulario de creación es claro
+y el flujo de selección de empresa es intuitivo, los usuarios deberían
+poder registrar una obligación fiscal sin dificultades.
+
+**Escenario**: Usted necesita registrar una obligación de declaración
+de renta para la empresa "Inversiones Delta S.A.S." con vencimiento
+el 30 de junio de 2026.
+
+**Tarea**:
+1. Seleccionar la empresa "Inversiones Delta S.A.S."
+2. Crear un nuevo vencimiento con los siguientes datos:
+   - Nombre: "Declaración de Renta 2025"
+   - Descripción: "Presentación y pago declaración de renta persona jurídica"
+   - Fecha de vencimiento: 30 de junio de 2026
+   - Correo del cliente: cliente@inversionesdelta.com
+3. Verificar que el vencimiento quedó registrado y aparece en el listado
+   ordenado por fecha
+
+**Criterios de éxito**:
+- El usuario encuentra la opción para crear vencimiento en menos de
+  30 segundos
+- Completa el formulario sin errores de validación
+- El vencimiento aparece correctamente en el listado
+- Tiempo total menor a 2 minutos
+
+**Preguntas**:
+
+*Antes*: ¿Actualmente cómo lleva el control de vencimientos fiscales
+de sus clientes?
+- En un calendario físico o digital
+- En hojas de cálculo (Excel, Google Sheets)
+- En un software especializado
+- No llevo un control formal
+
+*Después*: ¿Este sistema le parece más eficiente que su método actual
+para controlar vencimientos?
+- Definitivamente sí
+- Probablemente sí
+- No estoy seguro
+- Probablemente no
+
+---
+
+### Métricas a Recolectar
+
+**Cuantitativas**:
+- Tiempo de completación por tarea
+- Tasa de éxito (completó la tarea: Sí / No)
+- Número de errores cometidos
+- Número de veces que solicitó ayuda
+
+**Cualitativas**:
+- Satisfacción general (escala 1-5)
+- Comentarios espontáneos durante la prueba
+- Puntos de confusión y frustración observados
+- Sugerencias de mejora
+
