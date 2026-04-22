@@ -1,23 +1,150 @@
-## Caso de Negocio (Versión 2)
+# Caso de Negocio (Versión 2)
 
-### Finanzas
+---
+# Finanzas - Conexia
 
-#### Presupuesto Pre-Operación
-- Personal:
-- Equipos:
-- Licencias / Activos digitales:
-- Transporte:
-- Registro de propiedad intelectual:
-- Publicidad:
-- Total:
+## Presupuesto Pre-Operación
 
-#### Presupuesto de Operación
+Costos incurridos durante la fase de desarrollo del proyecto (3 meses).
 
-##### Costos fijos (mensuales)
-- 
+### Personal
+- 4 desarrolladores estudiantes trabajando aproximadamente 12 horas semanales
+  cada uno durante 3 meses (576 horas totales de desarrollo)
+- Registrado como inversión de capital humano del equipo fundador
+- **Subtotal Personal**: $0 COP
 
-##### Costos variables (por usuario/producto)
-- 
+### Equipos
+- Equipos propios de cada integrante del equipo
+- **Subtotal Equipos**: $0 COP
+
+### Licencias / Activos digitales
+- **GitHub Team**: $4 USD/usuario/mes × 4 usuarios × 3 meses = $48 USD
+  - Equivalente: $240,000 COP (TC: $5,000 COP/USD)
+- **Dominio (.com)**: $12 USD/año
+  - Equivalente: $60,000 COP
+- **Herramientas de desarrollo** (VS Code, Git, Figma Free): Gratis
+- **Subtotal Licencias**: $300,000 COP
+
+### Transporte
+- 3 reuniones presenciales × 4 personas × $15,000 COP promedio
+- La mayoría de reuniones fueron virtuales
+- **Subtotal Transporte**: $180,000 COP
+
+### Registro de propiedad intelectual
+- Registro de marca en Colombia (SIC): $1,200,000 COP
+- Asesoría legal para términos de servicio y privacidad: $2,000,000 COP
+- **Subtotal Propiedad Intelectual**: $3,200,000 COP
+
+### Publicidad
+- Diseño de branding (logo, identidad visual): $800,000 COP
+- Campaña inicial en redes sociales (LinkedIn): $1,500,000 COP
+- **Subtotal Publicidad**: $2,300,000 COP
+
+### Total Pre-Operación: $5,980,000 COP
+
+---
+
+## Presupuesto de Operación
+
+### Costos Fijos (Mensuales)
+
+- **Personal**: 1 desarrollador de mantenimiento (medio tiempo)
+  — $1,750,000 COP/mes
+- **AWS S3** (almacenamiento de documentos, estimado 100 GB)
+  — $11,500 COP/mes
+- **Neon PostgreSQL** (Production Tier)
+  — $95,000 COP/mes
+- **Railway** (hosting backend)
+  — $50,000 COP/mes
+- **Vercel** (hosting frontend)
+  — $50,000 COP/mes
+- **GitHub Team** (4 usuarios)
+  — $80,000 COP/mes
+- **Dominio** (prorrateado anual)
+  — $5,000 COP/mes
+- **Monitoreo** (Sentry — free tier)
+  — $0 COP/mes
+
+**Total Costos Fijos Mensuales: $2,041,500 COP/mes**
+
+### Costos Variables (Por cliente/producto)
+
+- **Almacenamiento adicional en S3**: por cada 50 GB adicionales
+  — $5,750 COP/mes por cliente con alto volumen
+- **Transferencia de datos**: primeros 100 GB incluidos en fijo,
+  luego estimado — $10,000 COP/mes por cliente activo
+- **Soporte y atención al cliente**
+  — $10,000 COP/cliente/mes
+
+**Costo Variable Estimado por Cliente: $25,750 COP/mes**
+
+---
+
+## Proyección Financiera a 3 Años
+
+### Supuestos
+- Precio de venta: $250,000 COP/cliente/mes
+- Año 1: 4 clientes
+- Año 2: 10 clientes
+- Año 3: 25 clientes
+- Costos operativos escalan con el crecimiento de clientes
+
+### Año 1
+
+| Concepto | Monto (COP) |
+|----------|-------------|
+| Ingresos (4 clientes × $250,000 × 12) | $12,000,000 |
+| Costos fijos (12 meses) | $24,498,000 |
+| Costos variables (4 clientes × $25,750 × 12) | $1,236,000 |
+| **Balance** | **-$13,734,000** |
+
+### Año 2
+
+| Concepto | Monto (COP) |
+|----------|-------------|
+| Ingresos (10 clientes × $250,000 × 12) | $30,000,000 |
+| Costos fijos (12 meses) | $24,498,000 |
+| Costos variables (10 clientes × $25,750 × 12) | $3,090,000 |
+| **Balance** | **+$2,412,000** |
+
+### Año 3
+
+| Concepto | Monto (COP) |
+|----------|-------------|
+| Ingresos (25 clientes × $250,000 × 12) | $75,000,000 |
+| Costos fijos (12 meses) | $28,000,000 |
+| Costos variables (25 clientes × $25,750 × 12) | $7,725,000 |
+| **Balance** | **+$39,275,000** |
+
+---
+
+## Resumen Ejecutivo
+
+| Concepto | Monto (COP) |
+|----------|-------------|
+| Inversión Inicial (Pre-Operación) | $5,980,000 |
+| Costo Operativo Mensual | $2,041,500 |
+| Proyección Total Ingresos 3 Años | $117,000,000 |
+| Proyección Total Costos 3 Años | $89,047,000 |
+| **Utilidad Proyectada 3 Años** | **+$27,953,000** |
+
+### Punto de Equilibrio (Break-even)
+- Se requieren mínimo **9 clientes activos** para cubrir costos fijos mensuales
+- Según la proyección, el break-even se alcanza durante el **Año 2**
+
+### Recomendaciones
+1. **Financiamiento**: Cubrir el déficit del Año 1 ($13,734,000 COP) con
+   la inversión inicial del equipo fundador o un cliente ancla de mayor volumen
+2. **Pricing por volumen**: Ofrecer descuento a clientes con más de 50 usuarios
+   activos para acelerar el crecimiento en Año 2
+3. **Optimización de infraestructura**: Migrar a planes más económicos
+   conforme el volumen de datos lo permita
+
+---
+
+**Fecha de elaboración**: Abril 2026
+**Equipo de desarrollo**: 4 desarrolladores
+**Versión del documento**: 1.0
 
 ---
 
