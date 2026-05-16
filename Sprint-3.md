@@ -9,12 +9,12 @@ Para asegurar la nota completa, cada sección debe cumplir con el peso asignado 
 
 | Entregable | Peso en la Nota (%) | Estado / Responsable |
 | :--- | :---: | :--- |
-| **Caso de Negocio** | 10% | ⏳ *Por asignar* |
-| **Resultados Pruebas de Usabilidad** | 20% | ⏳ *Por asignar* |
-| **Manual de Usuario** | 20% | ⏳ *Por asignar* |
-| **Despliegue de la Aplicación** | 10% | ⏳ *Por asignar* |
-| **Desarrollo Producto Final** | 20% | ⏳ *Por asignar* |
-| **Presentación** | 20% | ⏳ *Por asignar* |
+| **Caso de Negocio** | 10% | *Por asignar* |
+| **Resultados Pruebas de Usabilidad** | 20% | *Por asignar* |
+| **Manual de Usuario** | 20% | *Por asignar* |
+| **Despliegue de la Aplicación** | 10% | *Por asignar* |
+| **Desarrollo Producto Final** | 20% | *Por asignar* |
+| **Presentación** | 20% | *Por asignar* |
 
 > **Nota Crítica de Sustentación:** La sustentación de cada entrega es de carácter obligatorio. Si un integrante no asiste a la sustentación, tendrá 0.0 en la nota completa del sprint.
 
@@ -38,7 +38,7 @@ Para asegurar la nota completa, cada sección debe cumplir con el peso asignado 
 ## 4. Resultados Pruebas de Usabilidad
 *Ubicación: Ejecutar las pruebas con los usuarios finales que van a utilizar el sistema, usando como referencia el "Protocolo Pruebas de Usabilidad" planeado durante el pasado Sprint 2.*
 
-### 📝 Ejecución de pruebas de usabilidad
+### Ejecución de pruebas de usabilidad
 * **Protocolo:**
   * ¿Se aplicaron todas las tareas definidas en el protocolo tal como estaban planteadas?
   * ¿Se reclutaron y utilizaron participantes que representen al público objetivo definido?
