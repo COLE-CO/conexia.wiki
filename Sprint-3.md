@@ -67,11 +67,196 @@ Para asegurar la nota completa, cada sección debe cumplir con el peso asignado 
 *La aplicación debe estar desplegada en una nube pública ya sea de forma manual o automática, y el proceso debe estar documentado. Adjuntar el link a la aplicación en la Wiki y en el README.*
 
 * **URL de la Aplicación:** [Conexia](https://appconexia.vercel.app/)
+* **Documentación:** 
+## Despliegue de Conexia
 
-### Criterios de Evaluación del Despliegue
-* **Despliegue:** ¿La aplicación está desplegada correctamente en una nube pública? En caso de despliegue automático: ¿Es el proceso mantenible y escalable? En caso de despliegue manual: ¿Es el proceso seguro y resiliente a errores?
-* **Accesibilidad:** ¿La aplicación es accesible desde internet?
-* **Documentación:** [Insertar la documentación completa y clara del proceso de despliegue aquí].
+### Arquitectura
+
+```
+GitHub (monorepo)
+        |
+   ┌────┴────────────────────┐
+   │                         │
+Vercel                    EC2 (AWS Learner Lab)
+(React + Vite)            (FastAPI + Nginx + SSL)
+                               |
+                          NeonDB (PostgreSQL)
+```
+
+| Componente | Servicio | URL |
+|---|---|---|
+| Frontend | Vercel | https://appconexia.vercel.app |
+| Backend | AWS EC2 t3.micro | https://conexia.duckdns.org |
+| Base de datos | NeonDB | PostgreSQL en la nube |
+| SSL | Let's Encrypt + DuckDNS | Certificado gratuito |
+
+---
+
+### 1. Backend — AWS EC2
+
+#### 1.1 Requisitos
+- Instancia EC2 `t3.micro` con Ubuntu 22.04
+- Elastic IP asociada a la instancia
+- Puertos abiertos en el Security Group: `22`, `80`, `443`
+
+#### 1.2 Configuración inicial
+
+```bash
+sudo apt update && sudo apt install -y python3-pip python3-venv nginx git
+
+git clone https://github.com/tu-usuario/conexia.git
+cd conexia/backend
+
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+```
+
+#### 1.3 Variables de entorno
+
+Crear el archivo `.env` en `conexia/backend/`:
+
+```env
+DATABASE_URL=postgresql://...neon.tech/neondb
+SECRET_KEY=...
+CORS_ORIGINS=http://localhost:5173,https://appconexia.vercel.app
+AWS_ACCESS_KEY_ID=...
+AWS_SECRET_ACCESS_KEY=...
+AWS_REGION=us-east-2
+AWS_BUCKET_NAME=conexia-balances
+RESEND_API_KEY=...
+OPENAI_API_KEY=...
+```
+
+#### 1.4 Servicio systemd
+
+Crear `/etc/systemd/system/conexia.service`:
+
+```ini
+[Unit]
+Description=FastAPI Conexia Backend Service
+After=network.target
+
+[Service]
+User=ubuntu
+WorkingDirectory=/home/ubuntu/conexia/backend
+EnvironmentFile=/home/ubuntu/conexia/backend/.env
+ExecStart=/home/ubuntu/conexia/backend/.venv/bin/uvicorn src.main:app --host 127.0.0.1 --port 8000 --workers 2
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
+```
+
+```bash
+sudo systemctl daemon-reload
+sudo systemctl enable conexia
+sudo systemctl start conexia
+```
+
+#### 1.5 Nginx como reverse proxy
+
+Crear `/etc/nginx/sites-available/conexia`:
+
+```nginx
+server {
+    listen 80;
+    server_name conexia.duckdns.org;
+    return 301 https://$host$request_uri;
+}
+
+server {
+    listen 443 ssl;
+    server_name conexia.duckdns.org;
+
+    ssl_certificate /etc/letsencrypt/live/conexia.duckdns.org/fullchain.pem;
+    ssl_certificate_key /etc/letsencrypt/live/conexia.duckdns.org/privkey.pem;
+
+    location / {
+        proxy_pass http://127.0.0.1:8000;
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    }
+}
+```
+
+```bash
+sudo ln -s /etc/nginx/sites-available/conexia /etc/nginx/sites-enabled/
+sudo nginx -t
+sudo systemctl restart nginx
+```
+
+#### 1.6 Certificado SSL
+
+```bash
+sudo apt install -y certbot python3-certbot-nginx
+sudo certbot --nginx -d conexia.duckdns.org
+```
+
+El certificado se renueva automáticamente.
+
+---
+
+### 2. Frontend — Vercel
+
+#### 2.1 Configuración en Vercel
+
+1. Conectar el repositorio de GitHub en [vercel.com](https://vercel.com)
+2. Configurar:
+   - **Framework:** Vite
+   - **Root Directory:** `frontend`
+3. Agregar variable de entorno:
+   - `VITE_API_URL` = `https://conexia.duckdns.org`
+
+#### 2.2 Manejo de rutas SPA
+
+Crear `frontend/vercel.json`:
+
+```json
+{
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
+```
+
+Esto evita errores 404 al recargar la página en cualquier ruta.
+
+#### 2.3 CI/CD
+
+Vercel despliega automáticamente con cada push a la rama `main`. No requiere configuración adicional.
+
+---
+
+### 3. Actualizar el backend
+
+Cada vez que haya cambios en el backend:
+
+```bash
+cd /home/ubuntu/conexia
+git pull origin main
+source backend/.venv/bin/activate
+pip install -r backend/requirements.txt
+sudo systemctl restart conexia
+```
+
+---
+
+### 4. Criterios de evaluación
+
+**¿Está desplegada en una nube pública?**
+Sí. El frontend está en Vercel y el backend en AWS EC2, ambos accesibles desde internet con HTTPS.
+
+**¿Es el proceso mantenible y escalable?**
+El frontend es completamente automático: cada push a `main` despliega sin intervención gracias a Vercel. El backend es manual por limitaciones del Learner Lab (las credenciales AWS expiran), pero el proceso está documentado y es reproducible. En cuanto a escalabilidad, el `t3.micro` es suficiente para el alcance actual; si se necesitara escalar, AWS permite cambiar el tipo de instancia sin reconfigurar nada más.
+
+**¿Es el proceso seguro y resiliente a errores?**
+- Las variables sensibles están en `.env` en el servidor, nunca en el código ni en el repositorio
+- Nginx actúa como proxy: el puerto 8000 no está expuesto directamente a internet
+- HTTPS con certificado Let's Encrypt en el backend y Vercel en el frontend
+- `systemd` reinicia el servicio automáticamente si FastAPI falla (`Restart=always`)
+- CORS configurado para aceptar peticiones solo desde el dominio de Vercel
 
 ---
 
