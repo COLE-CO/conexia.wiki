@@ -20,9 +20,12 @@ Para asegurar la nota completa, cada sección debe cumplir con el peso asignado 
 
 ---
 
-## 2. Repositorio de Ceremonias y Gestión (Checklist Operativo)
-* [ ] **Evidencias del Sprint:** Repositorio interno de las ceremonias hechas al interior del equipo, con sus respectivas evidencias (grabaciones, fotos, actas de reuniones).
-* [ ] **Gestión del Backlog:** Backlog al día (¡Es necesario ir cerrando los Sprints!).
+## 2. Repositorio de Ceremonias y Gestión
+**Evidencias del Sprint:** 
+[Evidencias Ceremonias Sprint 3](https://github.com/COLE-CO/conexia/wiki/Evidencias-de-las-Ceremonias#ceremonias-sprint-3)
+
+**Gestión del Backlog:**
+[Backlog al día](https://github.com/orgs/COLE-CO/projects/4/views/1)
 
 ---
 
