@@ -1,22 +1,20 @@
 # Sprint 3 - Documentación Maestro & Entregables
 
-En este Sprint final nos centramos en concluir y pulir la implementación del producto. Se esperan avances menores a nivel de desarrollo de código, priorizando la estabilidad, usabilidad, documentación y el despliegue en la nube.
+En este Sprint final nos centramos en concluir y pulir la implementación del producto.
 
 ---
 
 ## 1. Resumen de Criterios y Pesos de Evaluación
 Para asegurar la nota completa, cada sección debe cumplir con el peso asignado en la rúbrica:
 
-| Entregable | Peso en la Nota (%) | Estado / Responsable |
-| :--- | :---: | :--- |
-| **Caso de Negocio** | 10% | *Por asignar* |
-| **Resultados Pruebas de Usabilidad** | 20% | *Por asignar* |
-| **Manual de Usuario** | 20% | *Por asignar* |
-| **Despliegue de la Aplicación** | 10% | *Por asignar* |
-| **Desarrollo Producto Final** | 20% | *Por asignar* |
-| **Presentación** | 20% | *Por asignar* |
-
-> **Nota Crítica de Sustentación:** La sustentación de cada entrega es de carácter obligatorio. Si un integrante no asiste a la sustentación, tendrá 0.0 en la nota completa del sprint.
+| Entregable | Peso en la Nota (%) |
+| :--- | :---: |
+| **Caso de Negocio** | 10% |
+| **Resultados Pruebas de Usabilidad** | 20% | 
+| **Manual de Usuario** | 20% | 
+| **Despliegue de la Aplicación** | 10% | 
+| **Desarrollo Producto Final** | 20% | 
+| **Presentación** | 20% |
 
 ---
 
