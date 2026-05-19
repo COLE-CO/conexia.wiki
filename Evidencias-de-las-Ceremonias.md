@@ -29,14 +29,14 @@
 
 ###  Planeación del Sprint
 Se realizó una reunión virtual por Discord donde se definió qué iba a hacer cada integrante del equipo. Se asignaron tareas y preguntas específicas para asegurar el desarrollo del sprint. Además, se hizo una lectura conjunta del enunciado del proyecto con el fin de comprender los objetivos y el alcance.
-<img width="2101" height="910" alt="Captura de pantalla 2026-03-24 194509" src="https://github.com/user-attachments/assets/e723db6c-5a88-4410-8187-abb977ceee3d" />
+<img width="700" height="300" alt="Captura de pantalla 2026-03-24 194509" src="https://github.com/user-attachments/assets/e723db6c-5a88-4410-8187-abb977ceee3d" />
 
 ###  Reunión de Seguimiento
 Se llevó a cabo una reunión virtual para aclarar cómo se iba a desarrollar el trabajo. Durante este espacio se alinearon las ideas del equipo y se definió una vista principal que todos los integrantes debían seguir como referencia en el desarrollo.
 
 ###  Revisión con Cliente
 Se realizó una reunión con Cole&Co en la que se presentaron los avances del proyecto. El objetivo fue validar si el enfoque del desarrollo era el adecuado y recibir retroalimentación para realizar los ajustes necesarios.
-<img width="342" height="516" alt="image" src="https://github.com/user-attachments/assets/1572967c-3a34-4e0f-8160-710f3e10e0a3" />
+<img width="200" height="400" alt="image" src="https://github.com/user-attachments/assets/1572967c-3a34-4e0f-8160-710f3e10e0a3" />
 
 
 ### Reunion de Seguimiento
@@ -52,7 +52,7 @@ El dia anterior a la entrega nos reunimos de manera virtual para revisar lo que 
 
 #### Reunion Pre-Entrega
 Se hizo con nuestro producto owner Duverney para validar avances y que sigamos por el mismo camino. Pendiente esta refinar algunas funcionalidades pero las HU estan en su gran mayoria cubiertas.
-<img width="1600" height="868" alt="image" src="https://github.com/user-attachments/assets/0b3fbf21-ff3c-4bb4-a4c1-e61e2681bc48" />
+<img width="500" height="250" alt="image" src="https://github.com/user-attachments/assets/0b3fbf21-ff3c-4bb4-a4c1-e61e2681bc48" />
 
 ##  Ceremonias Sprint 3
 
