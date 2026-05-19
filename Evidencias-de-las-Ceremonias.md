@@ -36,11 +36,13 @@ Se llevó a cabo una reunión virtual para aclarar cómo se iba a desarrollar el
 
 ###  Revisión con Cliente
 Se realizó una reunión con Cole&Co en la que se presentaron los avances del proyecto. El objetivo fue validar si el enfoque del desarrollo era el adecuado y recibir retroalimentación para realizar los ajustes necesarios.
+
 <img width="200" height="400" alt="image" src="https://github.com/user-attachments/assets/1572967c-3a34-4e0f-8160-710f3e10e0a3" />
 
 
 ### Reunion de Seguimiento
 Un dia antes de la entrega nos reunimos nuevamente para verificar que faltaba y corregir detalles minimos si los habia. Ademas, preparamos la presentacion para la exposicion con cole&co e hicimos retroalimentacion en que podiamos mejorar.
+
 
 ##  Ceremonias Sprint 2
 
@@ -58,6 +60,7 @@ Se hizo con nuestro producto owner Duverney para validar avances y que sigamos p
 
 ### Reunion de Seguimiento
 Se hizo una larga reunion de +1 hora sobre el seguimiento y estado actual del proyecto, se hablo de que se necesitaba refinar para la ultima entrega y se confirmo que ya todas las HU comprometidas al inicio del semestre se desarrollaron con exito. 
+
 <img width="320" height="420" alt="image" src="https://github.com/user-attachments/assets/74cfa7c8-7a27-4dfc-9adf-68d7802e3247" />
 <img width="320" height="420" alt="image" src="https://github.com/user-attachments/assets/db6dc0ac-f47f-4ab7-b40f-1a623dddfb5d" />
 
