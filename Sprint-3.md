@@ -66,7 +66,7 @@ Para asegurar la nota completa, cada sección debe cumplir con el peso asignado 
 ## 6. Despliegue de la Aplicación
 *La aplicación debe estar desplegada en una nube pública ya sea de forma manual o automática, y el proceso debe estar documentado. Adjuntar el link a la aplicación en la Wiki y en el README.*
 
-* **URL de la Aplicación:** [Insertar Link aquí]
+* **URL de la Aplicación:** [Conexia](https://appconexia.vercel.app/)
 
 ### Criterios de Evaluación del Despliegue
 * **Despliegue:** ¿La aplicación está desplegada correctamente en una nube pública? En caso de despliegue automático: ¿Es el proceso mantenible y escalable? En caso de despliegue manual: ¿Es el proceso seguro y resiliente a errores?
