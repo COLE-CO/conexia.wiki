@@ -53,3 +53,14 @@ El dia anterior a la entrega nos reunimos de manera virtual para revisar lo que 
 #### Reunion Pre-Entrega
 Se hizo con nuestro producto owner Duverney para validar avances y que sigamos por el mismo camino. Pendiente esta refinar algunas funcionalidades pero las HU estan en su gran mayoria cubiertas.
 <img width="1600" height="868" alt="image" src="https://github.com/user-attachments/assets/0b3fbf21-ff3c-4bb4-a4c1-e61e2681bc48" />
+
+##  Ceremonias Sprint 3
+
+### Reunion de Seguimiento
+Se hizo una larga reunion de +1 hora sobre el seguimiento y estado actual del proyecto, se hablo de que se necesitaba refinar para la ultima entrega y se confirmo que ya todas las HU comprometidas al inicio del semestre se desarrollaron con exito. 
+<img width="320" height="420" alt="image" src="https://github.com/user-attachments/assets/74cfa7c8-7a27-4dfc-9adf-68d7802e3247" />
+<img width="320" height="420" alt="image" src="https://github.com/user-attachments/assets/db6dc0ac-f47f-4ab7-b40f-1a623dddfb5d" />
+
+
+#### Reunion Pre-Entrega
+
