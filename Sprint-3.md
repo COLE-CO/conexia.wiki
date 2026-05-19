@@ -102,14 +102,15 @@ Vercel                    EC2 (AWS Learner Lab)
 #### 1.2 Configuración inicial
 
 ```bash
-sudo apt update && sudo apt install -y python3-pip python3-venv nginx git
+# Instalar uv
+curl -Lsf https://astral.sh/uv/install.sh | sh
 
-git clone https://github.com/tu-usuario/conexia.git
-cd conexia/backend
+# Crear el entorno virtual con Python 3.12
+uv venv /home/ubuntu/conexia/backend/.venv --python 3.12
+source /home/ubuntu/conexia/backend/.venv/bin/activate
 
-python3 -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt
+# Instalar dependencias
+uv pip install -r requirements.txt
 ```
 
 #### 1.3 Variables de entorno
@@ -237,7 +238,7 @@ Cada vez que haya cambios en el backend:
 cd /home/ubuntu/conexia
 git pull origin main
 source backend/.venv/bin/activate
-pip install -r backend/requirements.txt
+uv pip install -r backend/requirements.txt
 sudo systemctl restart conexia
 ```
 
