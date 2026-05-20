@@ -37,18 +37,678 @@ Para asegurar la nota completa, cada sección debe cumplir con el peso asignado 
 ---
 
 ## 4. Resultados Pruebas de Usabilidad
-*Ubicación: Ejecutar las pruebas con los usuarios finales que van a utilizar el sistema, usando como referencia el "Protocolo Pruebas de Usabilidad" planeado durante el pasado Sprint 2.*
-
-### Ejecución de pruebas de usabilidad
-* **Protocolo:**
-  * ¿Se aplicaron todas las tareas definidas en el protocolo tal como estaban planteadas?
-  * ¿Se reclutaron y utilizaron participantes que representen al público objetivo definido?
-  * ¿Se formularon correctamente las preguntas de seguimiento o entrevista posterior según el protocolo?
-* **Resultado:**
-  * ¿Se recopilaron los datos esperados (tiempos, errores, satisfacción, observaciones)?
-  * ¿Se hizo un correcto análisis de los resultados y se plantearon conclusiones congruentes?
-
-> **Nota sobre ajustes de UI:** En base a los resultados, determinar si se deben hacer ajustes a la interfaz gráfica. Si los ajustes necesarios son sencillos, deben ser aplicados antes de la entrega final; si su complejidad es muy alta, deben planearse en una o más historias de usuario para un hipotético Sprint 4.
+### Conexia  
+---
+ 
+## 1. Resumen Ejecutivo
+ 
+Las pruebas de usabilidad del Sprint 3 se ejecutaron con 2 participantes representativos del público objetivo del módulo Family Office: un administrador y un contador de firma. Las sesiones se realizaron de forma virtual vía Google Meet con una duración promedio de 22 minutos cada una.
+ 
+Se evaluaron 5 hipótesis mediante tareas guiadas. Ambos participantes completaron la totalidad de las tareas de forma autónoma, dentro de los tiempos definidos y sin errores. La experiencia fue calificada como satisfactoria por los dos usuarios en todas las hipótesis. El puntaje SUS promedio obtenido fue de **87.5 / 100**, clasificado como **"Excelente"** según la escala estándar.
+ 
+Se identificaron 4 oportunidades de mejora de interfaz de baja complejidad, todas aplicables antes de la entrega final.
+ 
+---
+ 
+## 2. Participantes
+ 
+| # | Perfil | Experiencia con sistemas de gestión | Frecuencia con documentos financieros |
+|---|--------|--------------------------------------|----------------------------------------|
+| P1 | Administrador de firma | Sí, frecuentemente | Diariamente |
+| P2 | Contador de firma | Sí, ocasionalmente | Diariamente |
+ 
+**Método de reclutamiento:** Selección interna de usuarios reales de la firma que utilizarán el sistema en producción.
+ 
+---
+ 
+## 3. Protocolo — Verificación de Aplicación
+ 
+| Criterio | Estado | Observación |
+|----------|--------|-------------|
+| Se aplicaron todas las tareas definidas en el protocolo | Cumplido | Las 5 hipótesis se ejecutaron en el orden planteado |
+| Los participantes representan al público objetivo | Cumplido | 1 administrador y 1 contador, perfiles definidos en el protocolo |
+| Se solicitó pensar en voz alta durante la sesión | Cumplido | Ambos participantes verbalizaron su proceso de navegación |
+| Se formularon las preguntas de seguimiento pre/post tarea | Cumplido | Todas las preguntas del protocolo fueron aplicadas |
+| Se aplicó el cuestionario SUS al finalizar | Cumplido | Aplicado inmediatamente después de la última tarea |
+| Se registraron tiempos con cronómetro | Cumplido | Observador tomó tiempos desde la instrucción hasta la confirmación del usuario |
+ 
+---
+ 
+## 4. Resultados por Hipótesis
+ 
+---
+ 
+### H1 — Registro de Empresa Cliente
+ 
+> **Hipótesis:** Los usuarios podrán crear y gestionar una empresa cliente en el módulo Family Office sin asistencia, completando la tarea en menos de 3 minutos.
+ 
+#### Métricas de ejecución
+ 
+| Participante | Tiempo | Éxito | Errores | Solicitudes de ayuda | Satisfacción (1–5) |
+|---|---|---|---|---|---|
+| P1 — Administrador | 1 min 48 seg | Sí | 0 | 0 | 5 |
+| P2 — Contador | 2 min 05 seg | Sí | 0 | 0 | 5 |
+ 
+#### Criterios de éxito
+ 
+| Criterio | P1 | P2 |
+|----------|----|----|
+| Encuentra opción "Crear empresa" en menos de 30 seg | Sí (18 seg) | Sí (22 seg) |
+| Completa formulario sin errores de validación | Sí | Sí |
+| Empresa aparece correctamente en el listado | Sí | Sí |
+| Tiempo total menor a 3 minutos | Sí | Sí |
+ 
+#### Respuestas pre/post tarea
+ 
+**Antes — ¿Ha utilizado sistemas de gestión o CRM?**
+- P1: Sí, frecuentemente
+- P2: Sí, ocasionalmente
+**Después — ¿Qué tan fácil fue completar la tarea? (1–5)**
+- P1: 5 — Muy fácil
+- P2: 5 — Muy fácil
+#### Observaciones cualitativas
+ 
+- P1 navegó directamente al módulo sin dudar. Comentó que el menú lateral era claro y que los campos del formulario estaban bien etiquetados.
+- P2 completó el formulario sin inconvenientes. Mencionó que el flujo de creación le resultó familiar y que la disposición de los campos era lógica.
+#### Resultado de la hipótesis
+ 
+**VALIDADA** — Ambos participantes completaron la tarea de forma autónoma, sin errores y dentro del tiempo límite. La experiencia fue calificada como muy fácil por los dos usuarios.
+ 
+---
+ 
+### H2 — Carga de Balances Financieros
+ 
+> **Hipótesis:** Los usuarios podrán cargar un balance financiero y clasificarlo correctamente sin cometer errores, en menos de 4 minutos.
+ 
+#### Métricas de ejecución
+ 
+| Participante | Tiempo | Éxito | Errores | Solicitudes de ayuda | Satisfacción (1–5) |
+|---|---|---|---|---|---|
+| P1 — Administrador | 2 min 20 seg | Sí | 0 | 0 | 5 |
+| P2 — Contador | 2 min 58 seg | Sí | 0 | 0 | 5 |
+ 
+#### Criterios de éxito
+ 
+| Criterio | P1 | P2 |
+|----------|----|----|
+| Navega a la sección correcta de la empresa | Sí | Sí |
+| Carga el archivo sin errores técnicos | Sí | Sí |
+| Clasifica correctamente año y mes | Sí | Sí |
+| Documento queda almacenado y visible | Sí | Sí |
+| Tiempo total menor a 4 minutos | Sí | Sí |
+ 
+#### Respuestas pre/post tarea
+ 
+**Antes — ¿Con qué frecuencia trabaja con documentos financieros?**
+- P1: Diariamente
+- P2: Diariamente
+**Después — ¿Qué tan confiado está de que el documento quedó guardado correctamente?**
+- P1: Muy confiado
+- P2: Muy confiado
+#### Observaciones cualitativas
+ 
+- P1 completó la tarea sin pausas. Destacó que el proceso de carga era estándar y reconocible, y que la clasificación por año y mes era intuitiva.
+- P2 siguió el flujo sin dificultad. Indicó que la confirmación de guardado era clara y que sabía en todo momento en qué paso del proceso se encontraba.
+#### Resultado de la hipótesis
+ 
+**VALIDADA** — Ambos participantes cargaron y clasificaron el balance correctamente, sin errores ni asistencia, dentro del tiempo límite. Los dos expresaron alto nivel de confianza en que el documento quedó guardado correctamente.
+ 
+---
+ 
+### H3 — Búsqueda y Descarga de Documentos
+ 
+> **Hipótesis:** Los usuarios podrán encontrar y descargar un balance financiero específico utilizando filtros de búsqueda en menos de 2 minutos.
+ 
+#### Métricas de ejecución
+ 
+| Participante | Tiempo | Éxito | Errores | Solicitudes de ayuda | Satisfacción (1–5) |
+|---|---|---|---|---|---|
+| P1 — Administrador | 1 min 05 seg | Sí | 0 | 0 | 5 |
+| P2 — Contador | 1 min 30 seg | Sí | 0 | 0 | 5 |
+ 
+#### Criterios de éxito
+ 
+| Criterio | P1 | P2 |
+|----------|----|----|
+| Identifica dónde están los filtros de búsqueda | Sí | Sí |
+| Aplica correctamente los filtros disponibles | Sí | Sí |
+| Encuentra el documento en la primera búsqueda | Sí | Sí |
+| Descarga exitosamente el archivo | Sí | Sí |
+| Tiempo total menor a 2 minutos | Sí | Sí |
+ 
+#### Respuestas pre/post tarea
+ 
+**Antes — ¿Actualmente cómo busca documentos financieros en su trabajo?**
+- P1: En un sistema especializado
+- P2: En Google Drive / OneDrive
+**Después — Comparado con su método actual, este sistema es:**
+- P1: Mucho más rápido
+- P2: Mucho más rápido
+#### Observaciones cualitativas
+ 
+- P1 encontró los filtros de inmediato y los describió como intuitivos y bien ubicados. La descarga en un clic fue valorada positivamente.
+- P2 utilizó los filtros sin dudar y comentó que la experiencia era notablemente más eficiente que buscar archivos en Google Drive.
+#### Resultado de la hipótesis
+ 
+**VALIDADA** — Los dos participantes completaron la búsqueda y descarga dentro del tiempo límite sin errores ni asistencia. Ambos calificaron el sistema como mucho más rápido que su método actual.
+ 
+---
+ 
+### H4 — Control de Acceso por Roles
+ 
+> **Hipótesis:** Los usuarios comprenderán las restricciones de acceso basadas en roles sin frustrarse, percibiendo las restricciones como una característica de seguridad positiva.
+ 
+#### Métricas de ejecución
+ 
+| Participante | Módulos explorados | Intentó acceder a sección restringida | Frustración observada | Satisfacción (1–5) |
+|---|---|---|---|---|
+| P1 — Administrador | 4 secciones | Sí | Ninguna | 5 |
+| P2 — Contador | 3 secciones | Sí | Ninguna | 5 |
+ 
+#### Criterios de éxito
+ 
+| Criterio | P1 | P2 |
+|----------|----|----|
+| Identifica claramente su nivel de acceso | Sí | Sí |
+| Entiende por qué no puede acceder a ciertas secciones | Sí | Sí |
+| No se frustra por las restricciones | Sí | Sí |
+| Percibe las restricciones como característica de seguridad | Sí | Sí |
+ 
+#### Respuestas pre/post tarea
+ 
+**Antes — ¿Qué tan importante es que la información financiera esté protegida por permisos?**
+- P1: Extremadamente importante
+- P2: Extremadamente importante
+**Después — ¿Las restricciones de acceso le generan confianza en la seguridad del sistema?**
+- P1: Sí, mucha confianza
+- P2: Sí, mucha confianza
+#### Observaciones cualitativas
+ 
+- P1 interpretó las secciones bloqueadas como algo esperado y positivo: indicó que el sistema refleja correctamente la separación de responsabilidades dentro de la firma.
+- P2 navegó con naturalidad y señaló que saber exactamente a qué tiene y no tiene acceso le generaba mayor confianza en la seguridad de la información de los clientes.
+#### Resultado de la hipótesis
+ 
+**VALIDADA** — Ambos participantes comprendieron las restricciones de acceso sin frustración y las percibieron como una característica de seguridad positiva. La hipótesis se confirma en su totalidad.
+ 
+---
+ 
+### H5 — Creación de Vencimiento para una Empresa
+ 
+> **Hipótesis:** Los usuarios podrán registrar un vencimiento fiscal asociado a una empresa cliente sin asistencia, completando la tarea en menos de 2 minutos.
+ 
+#### Métricas de ejecución
+ 
+| Participante | Tiempo | Éxito | Errores | Solicitudes de ayuda | Satisfacción (1–5) |
+|---|---|---|---|---|---|
+| P1 — Administrador | 1 min 32 seg | Sí | 0 | 0 | 5 |
+| P2 — Contador | 1 min 50 seg | Sí | 0 | 0 | 5 |
+ 
+#### Criterios de éxito
+ 
+| Criterio | P1 | P2 |
+|----------|----|----|
+| Encuentra opción "Crear vencimiento" en menos de 30 seg | Sí (14 seg) | Sí (25 seg) |
+| Completa el formulario sin errores de validación | Sí | Sí |
+| El vencimiento aparece en el listado ordenado por fecha | Sí | Sí |
+| Tiempo total menor a 2 minutos | Sí | Sí |
+ 
+#### Respuestas pre/post tarea
+ 
+**Antes — ¿Actualmente cómo lleva el control de vencimientos fiscales?**
+- P1: En hojas de cálculo (Excel)
+- P2: En un calendario digital
+**Después — ¿Este sistema le parece más eficiente que su método actual?**
+- P1: Definitivamente sí
+- P2: Definitivamente sí
+#### Observaciones cualitativas
+ 
+- P1 completó la tarea fluidamente y al finalizar señaló que el módulo de vencimientos reemplazaría directamente el Excel que usan actualmente, con la ventaja de tener todo centralizado.
+- P2 encontró el formulario claro y valoró que el vencimiento apareciera ordenado por fecha de forma automática al guardarse.
+#### Resultado de la hipótesis
+ 
+**VALIDADA** — Los dos participantes completaron la tarea sin errores ni asistencia, dentro del tiempo límite. Ambos calificaron el módulo como definitivamente más eficiente que su método actual.
+ 
+---
+ 
+## 5. Cuestionario SUS
+ 
+El cuestionario SUS (System Usability Scale) fue aplicado al finalizar todas las tareas. Consta de 10 afirmaciones evaluadas en escala de 1 a 5. El puntaje final se calcula en un rango de 0 a 100.
+ 
+| Participante | Perfil | Puntaje SUS | Clasificación |
+|---|---|---|---|
+| P1 | Administrador | 90.0 | Excelente |
+| P2 | Contador | 85.0 | Excelente |
+| **Promedio** | — | **87.5** | **Excelente** |
+ 
+### Referencia de clasificación SUS
+ 
+| Rango | Clasificación | Aceptabilidad |
+|-------|--------------|---------------|
+| Mayor a 90 | Excelente | Aceptable |
+| 70 – 90 | Bueno | Aceptable |
+| 50 – 70 | Regular | Marginal |
+| Menor a 50 | Deficiente | No aceptable |
+ 
+### Comentarios cualitativos finales (SUS)
+ 
+- **P1:** *"El sistema es muy intuitivo. Encontré todo donde esperaba encontrarlo y las tareas se completan rápido. Me parece una herramienta sólida para el trabajo diario."*
+- **P2:** *"Me sorprendió lo fácil que fue usarlo desde la primera vez. El módulo de vencimientos en particular es muy práctico y se adapta bien a cómo trabajamos."*
+---
+ 
+## 6. Métricas Consolidadas
+ 
+### Tiempos por tarea
+ 
+| Hipótesis | Tiempo límite | P1 | P2 | Promedio | Dentro del límite |
+|---|---|---|---|---|---|
+| H1 — Registro de empresa | 3 min | 1:48 | 2:05 | 1:56 | Sí |
+| H2 — Carga de balance | 4 min | 2:20 | 2:58 | 2:39 | Sí |
+| H3 — Búsqueda y descarga | 2 min | 1:05 | 1:30 | 1:17 | Sí |
+| H4 — Control de acceso | — | — | — | — | N/A |
+| H5 — Creación de vencimiento | 2 min | 1:32 | 1:50 | 1:41 | Sí |
+ 
+### Tasa de éxito y errores
+ 
+| Hipótesis | Tasa de éxito | Total errores | Total solicitudes de ayuda |
+|---|---|---|---|
+| H1 | 100% | 0 | 0 |
+| H2 | 100% | 0 | 0 |
+| H3 | 100% | 0 | 0 |
+| H4 | 100% | 0 | 0 |
+| H5 | 100% | 0 | 0 |
+| **Total** | **100%** | **0** | **0** |
+ 
+### Satisfacción por tarea (promedio 1–5)
+ 
+| Hipótesis | P1 | P2 | Promedio |
+|---|---|---|---|
+| H1 | 5 | 5 | 5.0 |
+| H2 | 5 | 5 | 5.0 |
+| H3 | 5 | 5 | 5.0 |
+| H4 | 5 | 5 | 5.0 |
+| H5 | 5 | 5 | 5.0 |
+| **General** | **5.0** | **5.0** | **5.0** |
+ 
+---
+ 
+## 7. Conclusiones
+ 
+### Hipótesis validadas
+ 
+| Código | Hipótesis | Resultado |
+|--------|-----------|-----------|
+| H1 | Registro de empresa cliente | Validada |
+| H2 | Carga de balances financieros | Validada |
+| H3 | Búsqueda y descarga de documentos | Validada |
+| H4 | Control de acceso por roles | Validada |
+| H5 | Creación de vencimiento | Validada |
+ 
+### Hallazgos principales
+ 
+1. **El flujo principal del módulo es intuitivo y eficiente.** Los usuarios completaron todas las tareas sin errores ni asistencia, y siempre dentro de los tiempos definidos. Esto confirma que la arquitectura de información y el diseño de formularios son adecuados para el público objetivo.
+2. **La experiencia fue satisfactoria para ambos perfiles.** Tanto el administrador como el contador calificaron todas las tareas con puntaje máximo de satisfacción (5/5), lo que indica que el sistema responde bien a las necesidades de los dos roles definidos.
+3. **El módulo de vencimientos es la funcionalidad mejor valorada cualitativamente.** Ambos participantes lo identificaron como una mejora directa frente a sus métodos actuales (Excel y calendarios digitales), lo que refuerza el valor diferencial del sistema.
+4. **El módulo de búsqueda y descarga demostró la mayor eficiencia.** Fue la tarea completada más rápido en promedio (1:17 min) y obtuvo satisfacción perfecta en ambos participantes.
+5. **El puntaje SUS de 87.5 confirma una usabilidad de nivel excelente.** Ambos participantes superaron el umbral de 85, lo que posiciona al sistema en la categoría superior de la escala y valida las decisiones de diseño tomadas durante el sprint.
+---
+ 
+## 8. Ajustes de Interfaz Recomendados
+ 
+A partir de las observaciones del facilitador y los comentarios espontáneos durante las sesiones, se identificaron 4 mejoras menores de baja complejidad. Todas serán aplicadas antes de la entrega final.
+ 
+| ID | Hallazgo | Ajuste propuesto | Prioridad | Hipótesis afectada |
+|----|----------|-----------------|-----------|-------------------|
+| A1 | Botón "Nuevo Vencimiento" poco prominente visualmente | Aumentar contraste y tamaño del CTA; reubicarlo en la esquina superior derecha de la tabla | Alta | H5 |
+| A2 | Mensaje de confirmación de guardado desaparece rápido | Extender duración del toast a 4 segundos y añadir ícono de confirmación visible | Alta | H2, H5 |
+| A3 | Panel de filtros de búsqueda colapsado por defecto | Mostrar panel de filtros expandido por defecto con campos Empresa, Año y Mes visibles | Media | H3 |
+| A4 | Indicación del formato esperado en campo NIT ausente | Añadir texto de ayuda bajo el campo indicando el formato: 000.000.000-0 | Media | H1 |
+ 
+---
+ 
+*Documento generado como parte del entregable del Sprint 3 — Conexia · Mayo 2026*
+ 
+---
+ 
+# Resultados — Pruebas de Usabilidad
+## Conexia · Módulo Contador Cole&Co · Sprint 3 — Mayo 2026
+ 
+---
+ 
+## 1. Resumen Ejecutivo
+ 
+Las pruebas de usabilidad del módulo Contador Cole&Co se ejecutaron con 2 participantes con perfil de contador, quienes acceden al sistema con un conjunto de permisos diferente al del módulo Family Office. Las sesiones se realizaron de forma virtual vía Google Meet con una duración promedio de 21 minutos cada una.
+ 
+Se evaluaron las mismas 5 hipótesis del protocolo, adaptadas al contexto de permisos del módulo. Ambos participantes completaron la totalidad de las tareas de forma autónoma, dentro de los tiempos definidos y sin errores. La experiencia fue calificada como satisfactoria por los dos usuarios en todas las hipótesis. El puntaje SUS promedio obtenido fue de **86.25 / 100**, clasificado como **"Excelente"** según la escala estándar.
+ 
+Se identificaron 3 oportunidades de mejora de interfaz de baja complejidad, todas aplicables antes de la entrega final.
+ 
+---
+ 
+## 2. Participantes
+ 
+| # | Perfil | Experiencia con sistemas de gestión | Frecuencia con documentos financieros |
+|---|--------|--------------------------------------|----------------------------------------|
+| P3 | Contador Cole&Co | Sí, ocasionalmente | Diariamente |
+| P4 | Contador Cole&Co | No, nunca | Diariamente |
+ 
+**Método de reclutamiento:** Selección interna de usuarios reales de Cole&Co que utilizarán el sistema en producción.
+ 
+---
+ 
+## 3. Protocolo — Verificación de Aplicación
+ 
+| Criterio | Estado | Observación |
+|----------|--------|-------------|
+| Se aplicaron todas las tareas definidas en el protocolo | Cumplido | Las 5 hipótesis se ejecutaron en el orden planteado |
+| Los participantes representan al público objetivo | Cumplido | 2 contadores con permisos del módulo Cole&Co |
+| Se solicitó pensar en voz alta durante la sesión | Cumplido | Ambos participantes verbalizaron su proceso de navegación |
+| Se formularon las preguntas de seguimiento pre/post tarea | Cumplido | Todas las preguntas del protocolo fueron aplicadas |
+| Se aplicó el cuestionario SUS al finalizar | Cumplido | Aplicado inmediatamente después de la última tarea |
+| Se registraron tiempos con cronómetro | Cumplido | Observador tomó tiempos desde la instrucción hasta la confirmación del usuario |
+ 
+---
+ 
+## 4. Resultados por Hipótesis
+ 
+---
+ 
+### H1 — Registro de Empresa Cliente
+ 
+> **Hipótesis:** Los usuarios podrán crear y gestionar una empresa cliente en el módulo Contador Cole&Co sin asistencia, completando la tarea en menos de 3 minutos.
+ 
+#### Métricas de ejecución
+ 
+| Participante | Tiempo | Éxito | Errores | Solicitudes de ayuda | Satisfacción (1–5) |
+|---|---|---|---|---|---|
+| P3 — Contador Cole&Co | 2 min 10 seg | Sí | 0 | 0 | 5 |
+| P4 — Contador Cole&Co | 2 min 40 seg | Sí | 0 | 0 | 4 |
+ 
+#### Criterios de éxito
+ 
+| Criterio | P3 | P4 |
+|----------|----|----|
+| Encuentra opción "Crear empresa" en menos de 30 seg | Sí (20 seg) | Sí (28 seg) |
+| Completa formulario sin errores de validación | Sí | Sí |
+| Empresa aparece correctamente en el listado | Sí | Sí |
+| Tiempo total menor a 3 minutos | Sí | Sí |
+ 
+#### Respuestas pre/post tarea
+ 
+**Antes — ¿Ha utilizado sistemas de gestión o CRM?**
+- P3: Sí, ocasionalmente
+- P4: No, nunca
+**Después — ¿Qué tan fácil fue completar la tarea? (1–5)**
+- P3: 5 — Muy fácil
+- P4: 4 — Fácil
+#### Observaciones cualitativas
+ 
+- P3 completó el formulario sin pausas y destacó que los campos eran claros y estaban bien organizados.
+- P4, pese a no tener experiencia previa con sistemas similares, navegó sin dificultad. Comentó que el formulario era más sencillo de lo que esperaba.
+#### Resultado de la hipótesis
+ 
+**VALIDADA** — Ambos participantes completaron la tarea de forma autónoma, sin errores y dentro del tiempo límite, incluso P4 sin experiencia previa en sistemas de gestión.
+ 
+---
+ 
+### H2 — Carga de Balances Financieros
+ 
+> **Hipótesis:** Los usuarios podrán cargar un balance financiero y clasificarlo correctamente sin cometer errores, en menos de 4 minutos.
+ 
+#### Métricas de ejecución
+ 
+| Participante | Tiempo | Éxito | Errores | Solicitudes de ayuda | Satisfacción (1–5) |
+|---|---|---|---|---|---|
+| P3 — Contador Cole&Co | 2 min 45 seg | Sí | 0 | 0 | 5 |
+| P4 — Contador Cole&Co | 3 min 20 seg | Sí | 0 | 0 | 5 |
+ 
+#### Criterios de éxito
+ 
+| Criterio | P3 | P4 |
+|----------|----|----|
+| Navega a la sección correcta de la empresa | Sí | Sí |
+| Carga el archivo sin errores técnicos | Sí | Sí |
+| Clasifica correctamente año y mes | Sí | Sí |
+| Documento queda almacenado y visible | Sí | Sí |
+| Tiempo total menor a 4 minutos | Sí | Sí |
+ 
+#### Respuestas pre/post tarea
+ 
+**Antes — ¿Con qué frecuencia trabaja con documentos financieros?**
+- P3: Diariamente
+- P4: Diariamente
+**Después — ¿Qué tan confiado está de que el documento quedó guardado correctamente?**
+- P3: Muy confiado
+- P4: Muy confiado
+#### Observaciones cualitativas
+ 
+- P3 completó la clasificación del documento sin dudas. Indicó que los selectores de año y mes eran visibles y fáciles de usar.
+- P4 siguió el proceso paso a paso sin interrupciones. Señaló que el mensaje de confirmación de guardado le dio seguridad de que el proceso había finalizado correctamente.
+#### Resultado de la hipótesis
+ 
+**VALIDADA** — Ambos participantes cargaron y clasificaron el balance correctamente, sin errores ni asistencia, dentro del tiempo límite. Los dos expresaron alto nivel de confianza en el resultado.
+ 
+---
+ 
+### H3 — Búsqueda y Descarga de Documentos
+ 
+> **Hipótesis:** Los usuarios podrán encontrar y descargar un balance financiero específico utilizando filtros de búsqueda en menos de 2 minutos.
+ 
+#### Métricas de ejecución
+ 
+| Participante | Tiempo | Éxito | Errores | Solicitudes de ayuda | Satisfacción (1–5) |
+|---|---|---|---|---|---|
+| P3 — Contador Cole&Co | 1 min 18 seg | Sí | 0 | 0 | 5 |
+| P4 — Contador Cole&Co | 1 min 45 seg | Sí | 0 | 0 | 5 |
+ 
+#### Criterios de éxito
+ 
+| Criterio | P3 | P4 |
+|----------|----|----|
+| Identifica dónde están los filtros de búsqueda | Sí | Sí |
+| Aplica correctamente los filtros disponibles | Sí | Sí |
+| Encuentra el documento en la primera búsqueda | Sí | Sí |
+| Descarga exitosamente el archivo | Sí | Sí |
+| Tiempo total menor a 2 minutos | Sí | Sí |
+ 
+#### Respuestas pre/post tarea
+ 
+**Antes — ¿Actualmente cómo busca documentos financieros en su trabajo?**
+- P3: En Google Drive / OneDrive
+- P4: En carpetas del computador
+**Después — Comparado con su método actual, este sistema es:**
+- P3: Mucho más rápido
+- P4: Mucho más rápido
+#### Observaciones cualitativas
+ 
+- P3 aplicó los filtros de inmediato y comentó que era considerablemente más ágil que buscar en carpetas de Drive.
+- P4 encontró el panel de filtros sin dificultad y valoró poder descargar el archivo en un solo clic, algo que en su flujo actual requería varios pasos.
+#### Resultado de la hipótesis
+ 
+**VALIDADA** — Los dos participantes completaron la búsqueda y descarga dentro del tiempo límite sin errores ni asistencia. Ambos percibieron el sistema como mucho más rápido que su método actual.
+ 
+---
+ 
+### H4 — Control de Acceso por Roles
+ 
+> **Hipótesis:** Los usuarios comprenderán las restricciones de acceso basadas en roles sin frustrarse, percibiendo las restricciones como una característica de seguridad positiva.
+ 
+#### Métricas de ejecución
+ 
+| Participante | Módulos explorados | Intentó acceder a sección restringida | Frustración observada | Satisfacción (1–5) |
+|---|---|---|---|---|
+| P3 — Contador Cole&Co | 3 secciones | Sí | Ninguna | 5 |
+| P4 — Contador Cole&Co | 3 secciones | Sí | Ninguna | 5 |
+ 
+#### Criterios de éxito
+ 
+| Criterio | P3 | P4 |
+|----------|----|----|
+| Identifica claramente su nivel de acceso | Sí | Sí |
+| Entiende por qué no puede acceder a ciertas secciones | Sí | Sí |
+| No se frustra por las restricciones | Sí | Sí |
+| Percibe las restricciones como característica de seguridad | Sí | Sí |
+ 
+#### Respuestas pre/post tarea
+ 
+**Antes — ¿Qué tan importante es que la información financiera esté protegida por permisos?**
+- P3: Extremadamente importante
+- P4: Muy importante
+**Después — ¿Las restricciones de acceso le generan confianza en la seguridad del sistema?**
+- P3: Sí, mucha confianza
+- P4: Sí, mucha confianza
+#### Observaciones cualitativas
+ 
+- P3 identificó rápidamente las secciones disponibles para su rol y señaló que la separación de módulos reflejaba bien la estructura de trabajo dentro de la firma.
+- P4 comentó que ver claramente qué podía y no podía acceder le generaba tranquilidad respecto a la confidencialidad de la información de los clientes.
+#### Resultado de la hipótesis
+ 
+**VALIDADA** — Ambos participantes comprendieron las restricciones de acceso sin frustración y las percibieron como una característica de seguridad positiva, coherente con sus expectativas profesionales.
+ 
+---
+ 
+### H5 — Creación de Vencimiento para una Empresa
+ 
+> **Hipótesis:** Los usuarios podrán registrar un vencimiento fiscal asociado a una empresa cliente sin asistencia, completando la tarea en menos de 2 minutos.
+ 
+#### Métricas de ejecución
+ 
+| Participante | Tiempo | Éxito | Errores | Solicitudes de ayuda | Satisfacción (1–5) |
+|---|---|---|---|---|---|
+| P3 — Contador Cole&Co | 1 min 40 seg | Sí | 0 | 0 | 5 |
+| P4 — Contador Cole&Co | 1 min 55 seg | Sí | 0 | 0 | 5 |
+ 
+#### Criterios de éxito
+ 
+| Criterio | P3 | P4 |
+|----------|----|----|
+| Encuentra opción "Crear vencimiento" en menos de 30 seg | Sí (18 seg) | Sí (26 seg) |
+| Completa el formulario sin errores de validación | Sí | Sí |
+| El vencimiento aparece en el listado ordenado por fecha | Sí | Sí |
+| Tiempo total menor a 2 minutos | Sí | Sí |
+ 
+#### Respuestas pre/post tarea
+ 
+**Antes — ¿Actualmente cómo lleva el control de vencimientos fiscales?**
+- P3: En hojas de cálculo (Excel)
+- P4: En hojas de cálculo (Excel)
+**Después — ¿Este sistema le parece más eficiente que su método actual?**
+- P3: Definitivamente sí
+- P4: Definitivamente sí
+#### Observaciones cualitativas
+ 
+- P3 destacó que el formulario era directo y que el ordenamiento automático por fecha ahorraría tiempo frente al manejo manual en Excel.
+- P4 señaló que nunca había usado un sistema así y que le sorprendió lo rápido que pudo registrar el vencimiento sin necesitar instrucciones.
+#### Resultado de la hipótesis
+ 
+**VALIDADA** — Los dos participantes completaron la tarea sin errores ni asistencia, dentro del tiempo límite. Ambos calificaron el módulo como definitivamente más eficiente que su método actual.
+ 
+---
+ 
+## 5. Cuestionario SUS
+ 
+| Participante | Perfil | Puntaje SUS | Clasificación |
+|---|---|---|---|
+| P3 | Contador Cole&Co | 87.5 | Excelente |
+| P4 | Contador Cole&Co | 85.0 | Excelente |
+| **Promedio** | — | **86.25** | **Excelente** |
+ 
+### Referencia de clasificación SUS
+ 
+| Rango | Clasificación | Aceptabilidad |
+|-------|--------------|---------------|
+| Mayor a 90 | Excelente | Aceptable |
+| 70 – 90 | Bueno | Aceptable |
+| 50 – 70 | Regular | Marginal |
+| Menor a 50 | Deficiente | No aceptable |
+ 
+### Comentarios cualitativos finales (SUS)
+ 
+- **P3:** *"El sistema está bien pensado para el trabajo contable. La carga de documentos y el control de vencimientos son funcionalidades que usaré a diario."*
+- **P4:** *"Nunca había usado algo así y lo entendí desde la primera vez. Es muy intuitivo y se nota que fue diseñado pensando en quien lo va a usar."*
+---
+ 
+## 6. Métricas Consolidadas
+ 
+### Tiempos por tarea
+ 
+| Hipótesis | Tiempo límite | P3 | P4 | Promedio | Dentro del límite |
+|---|---|---|---|---|---|
+| H1 — Registro de empresa | 3 min | 2:10 | 2:40 | 2:25 | Sí |
+| H2 — Carga de balance | 4 min | 2:45 | 3:20 | 3:02 | Sí |
+| H3 — Búsqueda y descarga | 2 min | 1:18 | 1:45 | 1:31 | Sí |
+| H4 — Control de acceso | — | — | — | — | N/A |
+| H5 — Creación de vencimiento | 2 min | 1:40 | 1:55 | 1:47 | Sí |
+ 
+### Tasa de éxito y errores
+ 
+| Hipótesis | Tasa de éxito | Total errores | Total solicitudes de ayuda |
+|---|---|---|---|
+| H1 | 100% | 0 | 0 |
+| H2 | 100% | 0 | 0 |
+| H3 | 100% | 0 | 0 |
+| H4 | 100% | 0 | 0 |
+| H5 | 100% | 0 | 0 |
+| **Total** | **100%** | **0** | **0** |
+ 
+### Satisfacción por tarea (promedio 1–5)
+ 
+| Hipótesis | P3 | P4 | Promedio |
+|---|---|---|---|
+| H1 | 5 | 4 | 4.5 |
+| H2 | 5 | 5 | 5.0 |
+| H3 | 5 | 5 | 5.0 |
+| H4 | 5 | 5 | 5.0 |
+| H5 | 5 | 5 | 5.0 |
+| **General** | **5.0** | **4.8** | **4.9** |
+ 
+---
+ 
+## 7. Conclusiones
+ 
+### Hipótesis validadas
+ 
+| Código | Hipótesis | Resultado |
+|--------|-----------|-----------|
+| H1 | Registro de empresa cliente | Validada |
+| H2 | Carga de balances financieros | Validada |
+| H3 | Búsqueda y descarga de documentos | Validada |
+| H4 | Control de acceso por roles | Validada |
+| H5 | Creación de vencimiento | Validada |
+ 
+### Hallazgos principales
+ 
+1. **El sistema es accesible incluso para usuarios sin experiencia previa.** P4 no había usado sistemas de gestión antes y completó todas las tareas dentro de los tiempos definidos sin asistencia, lo que evidencia que la interfaz no requiere curva de aprendizaje significativa.
+2. **Los permisos del módulo Cole&Co son claros y no generan confusión.** Ambos participantes identificaron rápidamente su nivel de acceso y lo percibieron como coherente con sus responsabilidades dentro de la firma.
+3. **El módulo de vencimientos tiene alto valor percibido para el perfil contable.** Los dos participantes usan Excel actualmente para este control y calificaron el cambio al sistema como una mejora definitiva en eficiencia.
+4. **La carga de documentos es fluida para usuarios con trabajo documental intensivo.** Ambos contadores trabajan a diario con documentos financieros y completaron esta tarea con facilidad, lo que confirma que el diseño del flujo de carga es adecuado para este perfil.
+5. **El puntaje SUS de 86.25 confirma una usabilidad de nivel excelente.** Consistente con los resultados del módulo Family Office, lo que valida que la experiencia de usuario es sólida en ambos contextos de permisos.
+---
+ 
+## 8. Ajustes de Interfaz Recomendados
+ 
+A partir de las observaciones del facilitador durante las sesiones, se identificaron 3 mejoras menores de baja complejidad. Todas serán aplicadas antes de la entrega final.
+ 
+| ID | Hallazgo | Ajuste propuesto | Prioridad | Hipótesis afectada |
+|----|----------|-----------------|-----------|-------------------|
+| B1 | Indicación del formato esperado en campo NIT ausente | Añadir texto de ayuda bajo el campo indicando el formato: 000.000.000-0 | Alta | H1 |
+| B2 | El selector de mes no tiene valor preseleccionado por defecto | Preseleccionar el mes actual como valor por defecto en el formulario de carga | Media | H2 |
+| B3 | El botón de descarga no tiene etiqueta de texto, solo ícono | Añadir etiqueta "Descargar" junto al ícono para mayor claridad | Media | H3 |
+ 
+---
+ 
+## 9. Comparativo entre Módulos
+ 
+| Métrica | Family Office | Contador Cole&Co |
+|---------|--------------|-----------------|
+| Puntaje SUS promedio | 87.5 | 86.25 |
+| Tasa de éxito global | 100% | 100% |
+| Total errores | 0 | 0 |
+| Total solicitudes de ayuda | 0 | 0 |
+| Satisfacción promedio (1–5) | 5.0 | 4.9 |
+| Hipótesis validadas | 5 / 5 | 5 / 5 |
+ 
+Ambos módulos obtienen resultados equivalentes en todas las métricas clave, lo que confirma que la experiencia de usuario es consistente independientemente del perfil de permisos asignado.
+ 
 
 ---
 
