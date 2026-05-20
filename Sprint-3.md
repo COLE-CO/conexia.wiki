@@ -27,9 +27,7 @@ Para asegurar la nota completa, cada sección debe cumplir con el peso asignado 
 
 ---
 
-## 3. Tercera versión (final) del Caso de Negocio
-*Ubicación: Actualizar en la Wiki el documento con la estructura que se detalla en el "Esquema del Caso de Negocio" y finalizar todas las secciones.*
-
+## Caso de Negocio
 ### Sección 6. Viabilidad del Proyecto
 #### 6.1 Análisis
  
@@ -154,15 +152,6 @@ La relación **costo-beneficio** refuerza esta viabilidad y la convierte en una 
 | Relación beneficio/inversión inicial | ~5,97× | Por cada peso invertido, se proyectan ~$5,97 de retorno |
  
 La inversión inicial se recupera durante el Año 2 una vez alcanzados los 9 clientes del punto de equilibrio, y a partir de ese momento cada cliente adicional aporta un margen significativo al resultado. El escenario adverso (no alcanzar los 9 clientes) implica una pérdida acotada de $13.734.000 COP en Año 1, magnitud que no compromete la viabilidad financiera de los responsables del proyecto y permite reorientar la estrategia comercial sin colapso operativo.
- 
-**Recomendación final**
- 
-Se recomienda **aprobar la continuidad del proyecto Conexia** bajo el modelo SaaS planteado, condicionada al cumplimiento de los siguientes factores críticos de éxito:
- 
-1. **Cierre de los casos de prueba pendientes** en módulos críticos antes del despliegue comercial (mitigación de R2)
-2. **Adquisición de mínimo 9 clientes activos antes del cierre del Año 2** para alcanzar el punto de equilibrio (mitigación de R1)
-3. **Implementación efectiva** de las estrategias de mitigación definidas para los riesgos R3, R4 y R5
-4. **Seguimiento trimestral** de indicadores de adquisición de clientes y revisión anual del caso de negocio para ajustar proyecciones según el comportamiento real
 ---
 
 ## 4. Resultados Pruebas de Usabilidad
