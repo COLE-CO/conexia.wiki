@@ -31,9 +31,138 @@ Para asegurar la nota completa, cada sección debe cumplir con el peso asignado 
 *Ubicación: Actualizar en la Wiki el documento con la estructura que se detalla en el "Esquema del Caso de Negocio" y finalizar todas las secciones.*
 
 ### Sección 6. Viabilidad del Proyecto
-* **Análisis:** [Insertar análisis que demuestre si el proyecto es viable técnica y operativamente según la información presentada].
-* **Conclusión:** [Insertar conclusión del Caso de Negocio, asegurando que sea coherente con el análisis de viabilidad y costo-beneficio del proyecto].
-
+#### 6.1 Análisis
+ 
+El análisis de viabilidad de **Conexia** se centra en dos dimensiones fundamentales: la **viabilidad técnica** (capacidad de construir, mantener y escalar la solución con el stack y arquitectura definidos) y la **viabilidad operativa** (capacidad del equipo y los procesos para sostener el producto en producción y atender a los clientes proyectados).
+ 
+---
+ 
+##### 6.1.1 Viabilidad Técnica
+ 
+Conexia es **técnicamente viable**. Esta afirmación se sustenta en cuatro evidencias concretas:
+ 
+**a) Stack tecnológico maduro, probado durante el desarrollo del MVP**
+ 
+Durante los 3 meses de desarrollo, el equipo validó que el stack seleccionado responde a los requisitos del producto:
+ 
+| Componente | Tecnología | Validación obtenida |
+|---|---|---|
+| Backend | Python 3.11 + FastAPI + SQLAlchemy | API funcional, documentación automática, rendimiento adecuado |
+| Frontend | React 18 + TypeScript + Vite + Tailwind CSS | Interfaz operativa, tipado estricto reduce errores en producción |
+| Base de datos | PostgreSQL (Neon) | Tier gratuito cubre desarrollo; escalamiento serverless sin migración |
+| Almacenamiento | AWS S3 | Manejo seguro de documentos sensibles validado en pruebas |
+| Hosting | Railway + Vercel | Despliegue automatizado funcionando en pipeline de CI/CD |
+ 
+**b) Arquitectura coherente con el alcance y el horizonte de crecimiento**
+ 
+Se adoptó un **monolito modular** en lugar de microservicios. Esta decisión es técnicamente apropiada porque:
+ 
+- El volumen de clientes proyectado (4 a 25 en 3 años) no justifica la complejidad operativa de microservicios
+- Un equipo de 4 desarrolladores junior puede mantener un monolito sin riesgo de fragmentación
+- La modularidad interna permite extraer servicios independientes en el futuro si el crecimiento lo demanda
+- La latencia entre módulos es nula (llamadas en memoria vs. red), simplificando el desarrollo
+**c) Requisitos de seguridad implementados por diseño**
+ 
+Dado que Conexia maneja información financiera y documental sensible, la seguridad fue un requisito técnico crítico. La implementación actual cubre:
+ 
+- Autenticación basada en **JWT** con expiración configurable
+- **Control de acceso por roles (RBAC)** aplicado a cada endpoint
+- **Aislamiento estricto** entre las verticales Cole&Co y Family Office (un usuario de una vertical no puede acceder a datos de la otra)
+- **Sistema cerrado**: solo el administrador crea usuarios, eliminando el riesgo de registro malicioso
+- **Almacenamiento seguro en S3** con políticas de acceso restringidas
+**d) Costos de infraestructura controlados y predecibles**
+ 
+El costo mensual de servicios técnicos (sin contar personal) es de **$291.500 COP**:
+ 
+| Servicio | Costo mensual |
+|---|---|
+| AWS S3 (100 GB) | $11.500 COP |
+| Neon PostgreSQL | $95.000 COP |
+| Railway (backend) | $50.000 COP |
+| Vercel (frontend) | $50.000 COP |
+| GitHub Team (4 usuarios) | $80.000 COP |
+| Dominio (prorrateado) | $5.000 COP |
+| **Total** | **$291.500 COP** |
+ 
+Estos costos escalan de forma lineal y predecible con el crecimiento de clientes (costo variable de $25.750 COP/cliente/mes), sin riesgos de saltos abruptos por arquitectura.
+ 
+> **Conclusión técnica:** Conexia es técnicamente viable. El stack está validado, la arquitectura responde al alcance proyectado, la seguridad cumple los requisitos del sector y los costos de infraestructura son controlables.
+ 
+---
+ 
+### 6.1.2 Viabilidad Operativa
+ 
+Conexia es **operativamente viable** bajo el modelo de operación planteado, con condiciones claramente identificadas.
+ 
+**a) Capacidad del equipo de mantenimiento**
+ 
+El presupuesto operativo contempla **1 desarrollador a medio tiempo** ($1.750.000 COP/mes) para sostener el producto en producción. Esta capacidad es suficiente porque:
+ 
+- En Año 1 hay **4 clientes activos** (Cole&Co + 3 empresas del Family Office), volumen manejable por una persona
+- Las tareas de mantenimiento (correcciones, soporte, ajustes menores) no requieren dedicación de tiempo completo en esta fase
+- El producto está diseñado como sistema cerrado, lo que reduce la superficie de incidencias por uso indebido
+**b) Estrategia de cliente piloto que reduce riesgo operativo**
+ 
+**Cole&Co opera como primer cliente del SaaS**, lo cual aporta ventajas operativas concretas:
+ 
+- Permite validar procesos de despliegue, soporte y atención antes de escalar a clientes externos
+- Genera retroalimentación directa para refinar el producto sin presión comercial
+- Sirve como **caso de éxito documentado** para la captación de los siguientes clientes del Family Office
+- Reduce el riesgo de adquisición (R1) al asegurar al menos un cliente comprometido desde el inicio
+**c) Procesos operativos definidos para mitigar riesgos**
+ 
+Los riesgos operativos identificados (R2, R3, R4) cuentan con **estrategias de mitigación accionables**:
+ 
+| Riesgo | Estrategia de mitigación operativa |
+|---|---|
+| R2 — Funcionalidades incompletas | Priorización y cierre de casos de prueba pendientes antes del despliegue comercial |
+| R3 — Dependencia de servicios externos | Selección de proveedores confiables (AWS, Neon, Railway, Vercel) con SLA documentados y arquitectura preparada para portabilidad |
+| R4 — Sobrecarga del equipo técnico | Documentación completa, automatización de procesos y plan de ampliación del equipo a partir del Año 3 |
+| R5 — Seguridad de la información | Autenticación robusta, control de acceso por roles, cifrado y auditoría de acciones implementados |
+ 
+**d) Escalamiento operativo planificado**
+ 
+El presupuesto contempla un incremento de costos fijos en Año 3 (de $24.498.000 a $28.000.000 COP anuales), lo que refleja la **planificación anticipada** del crecimiento del equipo de operación para sostener los 25 clientes proyectados. Esto demuestra que el modelo operativo no asume una capacidad estática sino que escala junto con el negocio.
+ 
+**e) Limitaciones operativas reconocidas**
+ 
+Se identifican dos limitaciones que deben gestionarse activamente:
+ 
+- La dependencia de **un único desarrollador** durante Año 1-2 representa un punto único de falla operativa. Se mitiga con documentación completa y, eventualmente, contratación de respaldo
+- La operación simultánea de **dos verticales** (Cole&Co + Family Office) con equipo reducido exige disciplina estricta en priorización de tareas
+> **Conclusión operativa:** Conexia es operativamente viable. La capacidad del equipo es adecuada al volumen proyectado, existen estrategias claras para mitigar los riesgos identificados y el modelo contempla un escalamiento progresivo del equipo alineado con el crecimiento del negocio.
+ 
+---
+ 
+#### 6.2 Conclusión
+ 
+**El proyecto Conexia es viable técnica y operativamente, y la relación costo-beneficio justifica su continuidad y despliegue comercial.**
+ 
+El análisis técnico demuestra que el equipo cuenta con un stack tecnológico maduro y validado durante los 3 meses de desarrollo del MVP, una arquitectura monolítica modular coherente con el alcance del proyecto, los requisitos de seguridad implementados por diseño y costos de infraestructura controlables ($291.500 COP/mes en servicios técnicos). El producto puede construirse, mantenerse y escalarse hasta el horizonte proyectado de 25 clientes sin requerir rediseños mayores ni inversiones técnicas no contempladas.
+ 
+El análisis operativo confirma que la capacidad del equipo de mantenimiento (1 desarrollador a medio tiempo) es suficiente para sostener el volumen de clientes de Año 1 y Año 2, con un plan explícito de ampliación del equipo a partir del Año 3 reflejado en el incremento de costos fijos. La estrategia de operar con Cole&Co como cliente fundador reduce significativamente el riesgo de adquisición y permite refinar el producto en condiciones reales antes de la expansión comercial. Los riesgos operativos identificados cuentan con estrategias de mitigación accionables.
+ 
+La relación **costo-beneficio** refuerza esta viabilidad y la convierte en una oportunidad financieramente atractiva:
+ 
+| Indicador | Valor | Lectura |
+|---|---|---|
+| Inversión inicial | $4.680.000 COP | Barrera de entrada muy baja |
+| Costo operativo mensual | $2.041.500 COP | Predecible y escalable |
+| Margen bruto por cliente | ~89,7% | Característico de SaaS B2B exitoso |
+| Punto de equilibrio | 9 clientes activos | Alcanzable durante Año 2 |
+| Utilidad proyectada a 3 años | +$27.953.000 COP | Retorno positivo confirmado |
+| Relación beneficio/inversión inicial | ~5,97× | Por cada peso invertido, se proyectan ~$5,97 de retorno |
+ 
+La inversión inicial se recupera durante el Año 2 una vez alcanzados los 9 clientes del punto de equilibrio, y a partir de ese momento cada cliente adicional aporta un margen significativo al resultado. El escenario adverso (no alcanzar los 9 clientes) implica una pérdida acotada de $13.734.000 COP en Año 1, magnitud que no compromete la viabilidad financiera de los responsables del proyecto y permite reorientar la estrategia comercial sin colapso operativo.
+ 
+**Recomendación final**
+ 
+Se recomienda **aprobar la continuidad del proyecto Conexia** bajo el modelo SaaS planteado, condicionada al cumplimiento de los siguientes factores críticos de éxito:
+ 
+1. **Cierre de los casos de prueba pendientes** en módulos críticos antes del despliegue comercial (mitigación de R2)
+2. **Adquisición de mínimo 9 clientes activos antes del cierre del Año 2** para alcanzar el punto de equilibrio (mitigación de R1)
+3. **Implementación efectiva** de las estrategias de mitigación definidas para los riesgos R3, R4 y R5
+4. **Seguimiento trimestral** de indicadores de adquisición de clientes y revisión anual del caso de negocio para ajustar proyecciones según el comportamiento real
 ---
 
 ## 4. Resultados Pruebas de Usabilidad
