@@ -27,7 +27,7 @@ Para asegurar la nota completa, cada sección debe cumplir con el peso asignado 
 
 ---
 
-## Caso de Negocio
+## 3. Caso de Negocio
 ### Sección 6. Viabilidad del Proyecto
 #### 6.1 Análisis
  
