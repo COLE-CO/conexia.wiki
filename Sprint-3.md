@@ -151,7 +151,7 @@ La relación **costo-beneficio** refuerza esta viabilidad y la convierte en una 
 | Utilidad proyectada a 3 años | +$27.953.000 COP | Retorno positivo confirmado |
 | Relación beneficio/inversión inicial | ~5,97× | Por cada peso invertido, se proyectan ~$5,97 de retorno |
  
-La inversión inicial se recupera durante el Año 2 una vez alcanzados los 9 clientes del punto de equilibrio, y a partir de ese momento cada cliente adicional aporta un margen significativo al resultado. El escenario adverso (no alcanzar los 9 clientes) implica una pérdida acotada de $13.734.000 COP en Año 1, magnitud que no compromete la viabilidad financiera de los responsables del proyecto y permite reorientar la estrategia comercial sin colapso operativo.
+##### La inversión inicial se recupera durante el Año 2 una vez alcanzados los 9 clientes del punto de equilibrio, y a partir de ese momento cada cliente adicional aporta un margen significativo al resultado. El escenario adverso (no alcanzar los 9 clientes) implica una pérdida acotada de $13.734.000 COP en Año 1, magnitud que no compromete la viabilidad financiera de los responsables del proyecto y permite reorientar la estrategia comercial sin colapso operativo.
 ---
 
 ## 4. Resultados Pruebas de Usabilidad
