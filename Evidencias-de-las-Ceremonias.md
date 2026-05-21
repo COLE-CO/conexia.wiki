@@ -66,4 +66,4 @@ Se hizo una larga reunion de +1 hora sobre el seguimiento y estado actual del pr
 
 
 #### Reunion Pre-Entrega
-
+El dia anterior a la revision del sprint, se le enseñó a nuestro Product Owner los avances que llevabamos y se dialogoó el como ibamos a continuar con el proyecto.
